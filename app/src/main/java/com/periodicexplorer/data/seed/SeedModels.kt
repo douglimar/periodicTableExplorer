@@ -27,6 +27,14 @@ data class ElementSeed(
     val electronConfiguration: String,
     val electronegativityPauling: Double? = null,
     val predicted: Boolean = false,
+    val densityGPerCm3: Double? = null,
+    val meltingPointK: Double? = null,
+    val boilingPointK: Double? = null,
+    val vanDerWaalsRadiusPm: Double? = null,
+    val oxidationStates: List<Int> = emptyList(),
+    val ionizationEnergyEv: Double? = null,
+    val electronAffinityEv: Double? = null,
+    val yearDiscovered: String? = null,
 )
 
 @Serializable
@@ -36,4 +44,13 @@ data class ElementTextsSeed(
 )
 
 @Serializable
-data class ElementTextSeed(val name: String)
+data class ElementTextSeed(
+    val name: String,
+    val appearance: String? = null,
+    val uses: String? = null,
+    val occurrence: String? = null,
+    val industry: String? = null,
+    val natureAndLife: String? = null,
+    val curiosity: String? = null,
+    val everyday: String? = null,
+)

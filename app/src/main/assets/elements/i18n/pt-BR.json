@@ -2,358 +2,1184 @@
  "locale": "pt-BR",
  "elements": {
   "1": {
-   "name": "Hidrogênio"
+   "name": "Hidrogênio",
+   "appearance": "Gás incolor, inodoro e altamente inflamável.",
+   "uses": "Produção de amônia para fertilizantes, refino de petróleo e combustível limpo em células a combustível.",
+   "occurrence": "É o elemento mais abundante do universo; na Terra aparece principalmente na água e em compostos orgânicos.",
+   "industry": "O hidrogênio é central na indústria química, sobretudo no processo Haber-Bosch, que produz amônia.",
+   "natureAndLife": "Está na água e em todas as moléculas orgânicas; estrelas como o Sol brilham fundindo hidrogênio em hélio.",
+   "curiosity": "Seu nome vem do grego e significa \"formador de água\", porque ao queimar no ar forma água.",
+   "everyday": "Faz parte da água que bebemos e das gorduras, açúcares e proteínas dos alimentos."
   },
   "2": {
-   "name": "Hélio"
+   "name": "Hélio",
+   "appearance": "Gás incolor, inodoro e inerte.",
+   "uses": "Resfriamento dos ímãs supercondutores de aparelhos de ressonância magnética, enchimento de balões e gás de proteção em soldagem.",
+   "occurrence": "Segundo elemento mais abundante do universo; na Terra é extraído de jazidas de gás natural.",
+   "industry": "O hélio líquido é essencial para a criogenia e para pesquisas em temperaturas muito baixas.",
+   "natureAndLife": "É formado nas estrelas e, na Terra, pelo decaimento radioativo do urânio e do tório nas rochas.",
+   "curiosity": "Foi detectado no espectro do Sol em 1868, antes de ser encontrado na Terra; o nome vem de \"helios\", Sol em grego.",
+   "everyday": "Faz os balões de festa flutuarem porque é muito mais leve que o ar."
   },
   "3": {
-   "name": "Lítio"
+   "name": "Lítio",
+   "appearance": "Metal macio, branco-prateado, o mais leve de todos os metais.",
+   "uses": "Baterias recarregáveis de íons de lítio, vidros e cerâmicas resistentes ao calor e medicamentos para o transtorno bipolar.",
+   "occurrence": "Encontrado em minerais como o espodumênio e em salmouras, como as dos desertos de sal da América do Sul.",
+   "industry": "A demanda cresceu com os veículos elétricos e os eletrônicos portáteis.",
+   "natureAndLife": "Está presente em traços na água e nos seres vivos; não tem função essencial conhecida no corpo humano.",
+   "curiosity": "É tão leve que flutua na água, embora reaja com ela.",
+   "everyday": "Alimenta celulares, notebooks e carros elétricos por meio das baterias de íons de lítio."
   },
   "4": {
-   "name": "Berílio"
+   "name": "Berílio",
+   "appearance": "Metal duro, leve e cinza-aço.",
+   "uses": "Ligas leves e rígidas para o setor aeroespacial, janelas de raios X e molas e contatos de cobre-berílio.",
+   "occurrence": "Encontrado principalmente nos minerais berilo e bertrandita.",
+   "industry": "Usado onde se precisa de leveza, rigidez e estabilidade térmica, como em satélites e telescópios.",
+   "natureAndLife": "Seus compostos são tóxicos quando inalados como poeira e ele não tem função biológica.",
+   "curiosity": "Esmeraldas e águas-marinhas são variedades do berilo, um mineral de berílio.",
+   "everyday": "Os espelhos principais do Telescópio Espacial James Webb são de berílio revestido de ouro."
   },
   "5": {
-   "name": "Boro"
+   "name": "Boro",
+   "appearance": "Semimetal duro, preto ou marrom-escuro.",
+   "uses": "Vidro borossilicato, isolamento de fibra de vidro, detergentes e barras absorvedoras de nêutrons em reatores nucleares.",
+   "occurrence": "Obtido principalmente de minerais boratos, como o bórax, encontrados em leitos de lagos secos.",
+   "industry": "Compostos de boro são usados em vidros, cerâmicas, agricultura e ímãs permanentes fortes (NdFeB).",
+   "natureAndLife": "É um micronutriente essencial para as plantas.",
+   "curiosity": "O nitreto de boro pode formar cristais quase tão duros quanto o diamante.",
+   "everyday": "Travessas de vidro resistentes ao forno costumam ser de vidro borossilicato."
   },
   "6": {
-   "name": "Carbono"
+   "name": "Carbono",
+   "appearance": "Ametal encontrado como grafite preto, diamante transparente e outras formas.",
+   "uses": "Combustíveis, produção de aço, plásticos, fibra de carbono, lápis (grafite) e ferramentas de corte (diamante).",
+   "occurrence": "Está no carvão, petróleo, gás natural, calcário, na atmosfera como CO₂ e em todos os seres vivos.",
+   "industry": "É a base da indústria petroquímica e da maioria dos materiais feitos de polímeros.",
+   "natureAndLife": "Toda molécula orgânica é construída sobre um esqueleto de carbono, o que o torna a base da vida.",
+   "curiosity": "Diamante e grafite são carbono puro; só muda a forma como os átomos estão organizados.",
+   "everyday": "O \"grafite\" do lápis é grafite misturado com argila."
   },
   "7": {
-   "name": "Nitrogênio"
+   "name": "Nitrogênio",
+   "appearance": "Gás incolor, inodoro e pouco reativo.",
+   "uses": "Fertilizantes (via amônia), explosivos, embalagem de alimentos e nitrogênio líquido para congelamento.",
+   "occurrence": "Compõe cerca de 78% da atmosfera da Terra.",
+   "industry": "Grandes quantidades são usadas para produzir amônia e como gás inerte nas indústrias química e eletrônica.",
+   "natureAndLife": "Faz parte das proteínas e do DNA; bactérias e raios o convertem em formas que as plantas aproveitam.",
+   "curiosity": "O nitrogênio líquido ferve a cerca de −196 °C.",
+   "everyday": "Pacotes de salgadinhos são preenchidos com nitrogênio para manter o alimento fresco e protegido."
   },
   "8": {
-   "name": "Oxigênio"
+   "name": "Oxigênio",
+   "appearance": "Gás incolor e inodoro; azul-claro quando líquido.",
+   "uses": "Oxigênio medicinal, produção de aço, soldagem e tratamento de água.",
+   "occurrence": "Cerca de 21% da atmosfera; é o elemento mais abundante da crosta terrestre, presente em rochas e na água.",
+   "industry": "É usado em grande volume na produção de aço e em processos químicos.",
+   "natureAndLife": "Necessário para a respiração celular da maioria dos seres vivos; é produzido pela fotossíntese.",
+   "curiosity": "O ozônio (O₃), forma do oxigênio na alta atmosfera, absorve grande parte da radiação ultravioleta do Sol.",
+   "everyday": "A cada respiração, levamos oxigênio às nossas células."
   },
   "9": {
-   "name": "Flúor"
+   "name": "Flúor",
+   "appearance": "Gás amarelo-claro, extremamente reativo.",
+   "uses": "Flúor em pastas de dente (fluoreto), revestimentos antiaderentes (PTFE), gases refrigerantes e enriquecimento de urânio.",
+   "occurrence": "Encontrado em minerais como a fluorita (fluoreto de cálcio).",
+   "industry": "Compostos de flúor são usados em plásticos, medicamentos e na fabricação de semicondutores.",
+   "natureAndLife": "O fluoreto ajuda a fortalecer o esmalte dos dentes.",
+   "curiosity": "É o elemento mais eletronegativo de todos.",
+   "everyday": "Frigideiras antiaderentes costumam ter revestimento de PTFE, um polímero de flúor."
   },
   "10": {
-   "name": "Neônio"
+   "name": "Neônio",
+   "appearance": "Gás incolor, inodoro e inerte que brilha em vermelho-alaranjado em tubos de descarga.",
+   "uses": "Letreiros de neon, lâmpadas indicadoras, indicadores de alta tensão e alguns lasers.",
+   "occurrence": "Presente em pequena quantidade na atmosfera, de onde é extraído.",
+   "industry": "É obtido como subproduto da separação do ar liquefeito.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Só os letreiros vermelho-alaranjados brilham por causa do neon; outras cores usam outros gases ou revestimentos.",
+   "everyday": "Os letreiros luminosos de lojas são chamados de \"neon\" por causa desse gás."
   },
   "11": {
-   "name": "Sódio"
+   "name": "Sódio",
+   "appearance": "Metal macio e prateado que pode ser cortado com uma faca.",
+   "uses": "Sal de cozinha (cloreto de sódio), bicarbonato de sódio, sabão, vidro e lâmpadas de vapor de sódio.",
+   "occurrence": "Encontrado na água do mar e em depósitos de sal; nunca aparece livre na natureza porque é muito reativo.",
+   "industry": "Compostos como a soda cáustica e o carbonato de sódio são matérias-primas básicas da indústria.",
+   "natureAndLife": "Essencial para os impulsos nervosos e o equilíbrio de água no corpo.",
+   "curiosity": "O metal reage violentamente com a água, liberando hidrogênio.",
+   "everyday": "O sal de cozinha tem cerca de 40% de sódio em massa."
   },
   "12": {
-   "name": "Magnésio"
+   "name": "Magnésio",
+   "appearance": "Metal leve, brilhante e branco-prateado.",
+   "uses": "Ligas leves para carros, aviões e eletrônicos, fogos de artifício e antiácidos.",
+   "occurrence": "Encontrado em minerais como a dolomita e a magnesita e dissolvido na água do mar.",
+   "industry": "Ligas de magnésio reduzem o peso de veículos e aparelhos.",
+   "natureAndLife": "Fica no centro da clorofila e é necessário para centenas de enzimas no corpo humano.",
+   "curiosity": "Queima com uma chama branca muito brilhante.",
+   "everyday": "O leite de magnésia, usado contra azia, é hidróxido de magnésio."
   },
   "13": {
-   "name": "Alumínio"
+   "name": "Alumínio",
+   "appearance": "Metal leve, branco-prateado e resistente à corrosão.",
+   "uses": "Latas, papel-alumínio, esquadrias, aviões, linhas de transmissão e panelas.",
+   "occurrence": "É o metal mais abundante da crosta terrestre, obtido do minério bauxita.",
+   "industry": "É produzido por eletrólise, que consome muita eletricidade; a reciclagem economiza a maior parte dessa energia.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "No século XIX o alumínio valia mais que o ouro, até a invenção da eletrólise barata.",
+   "everyday": "Latas de bebida e papel-alumínio são feitos de alumínio."
   },
   "14": {
-   "name": "Silício"
+   "name": "Silício",
+   "appearance": "Semimetal duro, quebradiço e cinza, com brilho metálico.",
+   "uses": "Chips de computador, células solares, vidro, concreto e silicones.",
+   "occurrence": "Segundo elemento mais abundante da crosta terrestre, principalmente como sílica (areia, quartzo) e silicatos.",
+   "industry": "O silício ultrapuro é a base da indústria de semicondutores.",
+   "natureAndLife": "Alguns organismos, como diatomáceas e certas plantas, usam sílica para construir suas estruturas.",
+   "curiosity": "O Vale do Silício, na Califórnia, tem esse nome por causa do silício usado nos chips.",
+   "everyday": "O vidro das janelas é feito principalmente de areia de sílica."
   },
   "15": {
-   "name": "Fósforo"
+   "name": "Fósforo",
+   "appearance": "Ametal que existe em várias formas, principalmente fósforo branco (ceroso) e vermelho.",
+   "uses": "Fertilizantes, lixa das caixas de fósforo, detergentes e aditivos alimentares.",
+   "occurrence": "Encontrado principalmente em rochas fosfáticas.",
+   "industry": "A maior parte do fosfato extraído é usada para produzir fertilizantes agrícolas.",
+   "natureAndLife": "Faz parte do DNA, do ATP (molécula de energia da célula), dos ossos e dos dentes.",
+   "curiosity": "O fósforo branco brilha no escuro em contato com o ar, o que deu nome ao elemento (\"portador de luz\").",
+   "everyday": "A lixa da caixa de fósforos contém fósforo vermelho."
   },
   "16": {
-   "name": "Enxofre"
+   "name": "Enxofre",
+   "appearance": "Ametal amarelo-vivo e quebradiço.",
+   "uses": "Ácido sulfúrico, fertilizantes, borracha vulcanizada, pólvora e fungicidas.",
+   "occurrence": "Encontrado perto de vulcões e fontes termais, em minerais de sulfeto e sulfato e em combustíveis fósseis.",
+   "industry": "O ácido sulfúrico é um dos produtos químicos mais fabricados no mundo.",
+   "natureAndLife": "Faz parte de alguns aminoácidos, como a cisteína e a metionina.",
+   "curiosity": "O cheiro de ovo podre vem do sulfeto de hidrogênio, um composto de enxofre.",
+   "everyday": "Pneus ficam resistentes graças à vulcanização da borracha com enxofre."
   },
   "17": {
-   "name": "Cloro"
+   "name": "Cloro",
+   "appearance": "Gás amarelo-esverdeado de cheiro forte e irritante.",
+   "uses": "Desinfecção da água, plástico PVC, alvejantes e muitos medicamentos.",
+   "occurrence": "Encontrado principalmente como cloreto na água do mar e em depósitos de sal.",
+   "industry": "É produzido pela eletrólise da água salgada, junto com a soda cáustica.",
+   "natureAndLife": "Os íons cloreto são essenciais para os fluidos do corpo e para o suco gástrico.",
+   "curiosity": "A cloração da água potável reduziu muito doenças como cólera e febre tifoide.",
+   "everyday": "Produtos para piscina e água sanitária usam compostos de cloro."
   },
   "18": {
-   "name": "Argônio"
+   "name": "Argônio",
+   "appearance": "Gás incolor, inodoro e inerte.",
+   "uses": "Gás de proteção em soldagem, enchimento de lâmpadas incandescentes e janelas de vidro duplo.",
+   "occurrence": "Terceiro gás mais abundante da atmosfera, cerca de 0,93%.",
+   "industry": "É obtido da separação do ar liquefeito.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Seu nome significa \"preguiçoso\" em grego, porque quase não reage com nada.",
+   "everyday": "Algumas janelas são preenchidas com argônio para melhorar o isolamento térmico."
   },
   "19": {
-   "name": "Potássio"
+   "name": "Potássio",
+   "appearance": "Metal macio e prateado que escurece rapidamente no ar.",
+   "uses": "Fertilizantes (potassa), sabão, vidro e alguns medicamentos.",
+   "occurrence": "Encontrado em minerais como a silvita e na água do mar.",
+   "industry": "A maior parte do potássio é usada em fertilizantes.",
+   "natureAndLife": "Essencial para os impulsos nervosos, a contração muscular e os batimentos do coração.",
+   "curiosity": "Seu símbolo K vem de \"kalium\", seu nome em latim.",
+   "everyday": "Banana, feijão e batata são boas fontes de potássio."
   },
   "20": {
-   "name": "Cálcio"
+   "name": "Cálcio",
+   "appearance": "Metal macio e cinza-prateado.",
+   "uses": "Cimento, cal, gesso, produção de aço e suplementos alimentares.",
+   "occurrence": "Muito comum no calcário, mármore, giz e gesso.",
+   "industry": "Calcário e cal são materiais básicos para a construção e a indústria química.",
+   "natureAndLife": "É o principal mineral dos ossos e dentes e essencial para os músculos e a coagulação do sangue.",
+   "curiosity": "Cascas de ovo e conchas são feitas principalmente de carbonato de cálcio.",
+   "everyday": "Leite e queijo são fontes conhecidas de cálcio."
   },
   "21": {
-   "name": "Escândio"
+   "name": "Escândio",
+   "appearance": "Metal macio, branco-prateado.",
+   "uses": "Ligas leves de alumínio-escândio para equipamentos esportivos e aeroespaciais, e lâmpadas de vapor metálico.",
+   "occurrence": "Está disperso em muitos minerais e raramente concentrado; é obtido como subproduto de outras mineradoras.",
+   "industry": "O preço alto limita seu uso a ligas especiais e iluminação.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Mendeleev previu sua existência antes da descoberta, chamando-o de \"eka-boro\".",
+   "everyday": "Alguns quadros de bicicleta e tacos de beisebol de alto desempenho usam ligas de escândio."
   },
   "22": {
-   "name": "Titânio"
+   "name": "Titânio",
+   "appearance": "Metal forte, leve, cinza-prateado e resistente à corrosão.",
+   "uses": "Aviões, implantes e próteses, e dióxido de titânio, um pigmento branco.",
+   "occurrence": "Encontrado em minerais como o rutilo e a ilmenita.",
+   "industry": "A maior parte do titânio é usada como dióxido de titânio em tintas, plásticos e papel.",
+   "natureAndLife": "É bem tolerado pelo corpo, por isso é usado em implantes.",
+   "curiosity": "É tão resistente quanto muitos aços, mas cerca de 45% mais leve.",
+   "everyday": "Tintas brancas e muitos protetores solares contêm dióxido de titânio."
   },
   "23": {
-   "name": "Vanádio"
+   "name": "Vanádio",
+   "appearance": "Metal duro e cinza-prateado.",
+   "uses": "Reforço de aços para ferramentas e molas, e baterias de fluxo de vanádio.",
+   "occurrence": "Encontrado em minerais como a vanadinita e em alguns petróleos.",
+   "industry": "Cerca de 90% do vanádio vai para ligas de aço.",
+   "natureAndLife": "Alguns animais marinhos, como as ascídias, concentram vanádio nas células do sangue.",
+   "curiosity": "Recebeu o nome de Vanadís, nome da deusa nórdica Freyja, por causa de seus compostos coloridos.",
+   "everyday": "Muitas chaves de boca são feitas de aço cromo-vanádio."
   },
   "24": {
-   "name": "Cromo"
+   "name": "Cromo",
+   "appearance": "Metal duro, brilhante e cinza-aço.",
+   "uses": "Aço inoxidável, cromagem e pigmentos.",
+   "occurrence": "Obtido do mineral cromita.",
+   "industry": "O cromo é o que faz o aço inoxidável resistir à ferrugem.",
+   "natureAndLife": "O cromo trivalente é um micronutriente; o cromo hexavalente é tóxico.",
+   "curiosity": "O verde da esmeralda e o vermelho do rubi vêm de pequenas quantidades de cromo.",
+   "everyday": "Torneiras e acabamentos brilhantes de carros costumam ser cromados."
   },
   "25": {
-   "name": "Manganês"
+   "name": "Manganês",
+   "appearance": "Metal duro, quebradiço e cinza-prateado.",
+   "uses": "Produção de aço, ligas de alumínio e pilhas alcalinas.",
+   "occurrence": "Encontrado em minerais como a pirolusita; nódulos ricos em manganês cobrem partes do fundo do oceano.",
+   "industry": "É essencial na siderurgia para remover enxofre e oxigênio e dar resistência.",
+   "natureAndLife": "Micronutriente necessário para enzimas, inclusive a que as plantas usam para quebrar a água na fotossíntese.",
+   "curiosity": "O Brasil é um dos produtores importantes de manganês no mundo.",
+   "everyday": "Pilhas alcalinas comuns contêm dióxido de manganês."
   },
   "26": {
-   "name": "Ferro"
+   "name": "Ferro",
+   "appearance": "Metal cinza-prateado e magnético que enferruja no ar úmido.",
+   "uses": "Aço para construções, carros, ferramentas e máquinas.",
+   "occurrence": "Quarto elemento mais abundante da crosta terrestre; minérios incluem hematita e magnetita. O núcleo da Terra é principalmente ferro.",
+   "industry": "É o metal mais usado no mundo, principalmente como aço.",
+   "natureAndLife": "Faz parte da hemoglobina, que transporta oxigênio no sangue.",
+   "curiosity": "O Brasil está entre os maiores exportadores de minério de ferro.",
+   "everyday": "Feijão, carne vermelha e folhas verde-escuras são fontes de ferro na alimentação."
   },
   "27": {
-   "name": "Cobalto"
+   "name": "Cobalto",
+   "appearance": "Metal duro, brilhante, cinza-azulado e magnético.",
+   "uses": "Cátodos de baterias recarregáveis, superligas para turbinas de avião, ímãs e pigmentos azuis.",
+   "occurrence": "Geralmente obtido como subproduto da mineração de cobre e níquel.",
+   "industry": "A produção de baterias é hoje o maior uso do cobalto.",
+   "natureAndLife": "Fica no centro da vitamina B12.",
+   "curiosity": "O \"azul-cobalto\" é usado para colorir vidro e cerâmica há séculos.",
+   "everyday": "Muitas baterias de celular e notebook contêm cobalto."
   },
   "28": {
-   "name": "Níquel"
+   "name": "Níquel",
+   "appearance": "Metal branco-prateado, duro e levemente magnético.",
+   "uses": "Aço inoxidável, baterias recarregáveis, moedas e niquelagem.",
+   "occurrence": "Encontrado em minérios lateríticos e sulfetados; o núcleo da Terra contém níquel junto com ferro.",
+   "industry": "Cerca de dois terços do níquel são usados para fazer aço inoxidável.",
+   "natureAndLife": "Algumas plantas e microrganismos precisam de níquel; algumas pessoas têm alergia a ele na pele.",
+   "curiosity": "Muitos meteoritos metálicos são ligas de ferro e níquel.",
+   "everyday": "Muitas moedas contêm níquel."
   },
   "29": {
-   "name": "Cobre"
+   "name": "Cobre",
+   "appearance": "Metal laranja-avermelhado e brilhante que fica esverdeado com o tempo.",
+   "uses": "Fios elétricos, encanamentos, motores e ligas como latão e bronze.",
+   "occurrence": "Encontrado em minérios como a calcopirita e, às vezes, como metal nativo.",
+   "industry": "Sua ótima condutividade elétrica o torna essencial para redes elétricas e eletrônicos.",
+   "natureAndLife": "Micronutriente necessário para enzimas da respiração e do metabolismo do ferro.",
+   "curiosity": "A Estátua da Liberdade é revestida de cobre; a cor verde é uma pátina formada com o tempo.",
+   "everyday": "Os fios dentro dos cabos elétricos geralmente são de cobre."
   },
   "30": {
-   "name": "Zinco"
+   "name": "Zinco",
+   "appearance": "Metal branco-azulado, de dureza moderada.",
+   "uses": "Galvanização do aço contra ferrugem, latão, fundição sob pressão e pilhas.",
+   "occurrence": "Encontrado principalmente no mineral esfalerita (sulfeto de zinco).",
+   "industry": "Cerca de metade do zinco é usada para proteger o aço por galvanização.",
+   "natureAndLife": "Essencial para o sistema imunológico e para muitas enzimas.",
+   "curiosity": "O latão é uma liga de cobre e zinco.",
+   "everyday": "O óxido de zinco é usado em alguns protetores solares e pomadas para assaduras."
   },
   "31": {
-   "name": "Gálio"
+   "name": "Gálio",
+   "appearance": "Metal macio e prateado que derrete na mão.",
+   "uses": "LEDs, células solares e eletrônicos de alta frequência (arseneto e nitreto de gálio).",
+   "occurrence": "Obtido como subproduto do refino de alumínio e zinco.",
+   "industry": "Importante para semicondutores usados em celulares e iluminação.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Funde a cerca de 30 °C, por isso vira líquido na palma da mão.",
+   "everyday": "LEDs azuis e brancos dependem do nitreto de gálio."
   },
   "32": {
-   "name": "Germânio"
+   "name": "Germânio",
+   "appearance": "Semimetal duro, branco-acinzentado e brilhante.",
+   "uses": "Fibras ópticas, óptica infravermelha e eletrônica.",
+   "occurrence": "Obtido principalmente como subproduto do processamento de zinco.",
+   "industry": "Os primeiros transistores eram feitos de germânio antes de o silício o substituir.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Mendeleev o previu como \"eka-silício\" anos antes da descoberta, em 1886.",
+   "everyday": "Câmeras de visão noturna e térmicas costumam usar lentes de germânio."
   },
   "33": {
-   "name": "Arsênio"
+   "name": "Arsênio",
+   "appearance": "Semimetal cinza e quebradiço.",
+   "uses": "Semicondutores (arseneto de gálio), preservação de madeira no passado e alguns medicamentos.",
+   "occurrence": "Encontrado em minerais como a arsenopirita e às vezes em águas subterrâneas.",
+   "industry": "Seu uso diminuiu por causa da toxicidade.",
+   "natureAndLife": "É tóxico para humanos; arsênio natural em água de poço é um problema de saúde em algumas regiões.",
+   "curiosity": "Sofre sublimação: aquecido à pressão normal, passa direto de sólido a gás.",
+   "everyday": "Alguns LEDs e componentes de celular usam arseneto de gálio."
   },
   "34": {
-   "name": "Selênio"
+   "name": "Selênio",
+   "appearance": "Ametal; a forma cinza tem aspecto metálico e conduz melhor a eletricidade na presença de luz.",
+   "uses": "Fabricação de vidro (para remover cor), eletrônica, pigmentos e suplementos alimentares.",
+   "occurrence": "Obtido como subproduto do refino de cobre.",
+   "industry": "Sua sensibilidade à luz foi usada nas primeiras fotocopiadoras.",
+   "natureAndLife": "É um micronutriente essencial, mas tóxico em excesso.",
+   "curiosity": "A castanha-do-pará está entre as fontes alimentares mais ricas em selênio.",
+   "everyday": "Alguns xampus anticaspa contêm sulfeto de selênio."
   },
   "35": {
-   "name": "Bromo"
+   "name": "Bromo",
+   "appearance": "Líquido vermelho-escuro que libera vapor marrom-avermelhado.",
+   "uses": "Retardantes de chama, tratamento de água, fluidos de perfuração e alguns medicamentos.",
+   "occurrence": "Encontrado como brometo na água do mar e em lagos salgados como o Mar Morto.",
+   "industry": "Usado principalmente para fabricar retardantes de chama.",
+   "natureAndLife": "Alguns caramujos marinhos produzem um corante roxo que contém bromo.",
+   "curiosity": "É um dos dois únicos elementos líquidos à temperatura ambiente; o outro é o mercúrio.",
+   "everyday": "Algumas piscinas e banheiras usam bromo em vez de cloro para desinfecção."
   },
   "36": {
-   "name": "Criptônio"
+   "name": "Criptônio",
+   "appearance": "Gás incolor, inodoro e inerte.",
+   "uses": "Janelas de alta eficiência energética, algumas lâmpadas e flashes fotográficos, e lasers.",
+   "occurrence": "Presente em quantidades mínimas na atmosfera.",
+   "industry": "Extraído do ar liquefeito.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Seu nome significa \"escondido\" em grego; de 1960 a 1983 o metro foi definido por um comprimento de onda da luz do criptônio.",
+   "everyday": "Algumas janelas de vidro duplo são preenchidas com criptônio para isolamento."
   },
   "37": {
-   "name": "Rubídio"
+   "name": "Rubídio",
+   "appearance": "Metal macio, branco-prateado, que reage violentamente com a água.",
+   "uses": "Relógios atômicos, pesquisa e alguns vidros especiais.",
+   "occurrence": "Encontrado em minerais como a lepidolita e a polucita.",
+   "industry": "Seu uso comercial é pequeno e especializado.",
+   "natureAndLife": "Não tem função biológica conhecida; o corpo o trata de forma parecida com o potássio.",
+   "curiosity": "Foi descoberto em 1861 por suas linhas espectrais vermelhas, que deram o nome (latim \"rubidus\", vermelho-escuro).",
+   "everyday": "Relógios atômicos de rubídio ajudam a marcar o tempo em satélites de navegação e redes de telecomunicação."
   },
   "38": {
-   "name": "Estrôncio"
+   "name": "Estrôncio",
+   "appearance": "Metal macio e prateado que fica amarelado no ar.",
+   "uses": "Fogos de artifício e sinalizadores vermelhos, e alguns ímãs cerâmicos.",
+   "occurrence": "Encontrado nos minerais celestita e estroncianita.",
+   "industry": "Usado em pirotecnia e em ímãs de ferrite.",
+   "natureAndLife": "O corpo o trata como o cálcio e o deposita nos ossos.",
+   "curiosity": "Recebeu o nome de Strontian, um vilarejo da Escócia onde seu mineral foi encontrado.",
+   "everyday": "O vermelho intenso dos fogos de artifício vem de sais de estrôncio."
   },
   "39": {
-   "name": "Ítrio"
+   "name": "Ítrio",
+   "appearance": "Metal prateado, relativamente estável no ar.",
+   "uses": "Fósforos vermelhos de telas antigas, LEDs, lasers (YAG) e supercondutores.",
+   "occurrence": "Encontrado junto com terras raras em minerais como a monazita e a xenotima.",
+   "industry": "Importante em iluminação, lasers e cerâmicas de alta tecnologia.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "É um dos quatro elementos com nome inspirado no vilarejo sueco de Ytterby.",
+   "everyday": "Muitos LEDs brancos usam um fósforo de granada de ítrio e alumínio."
   },
   "40": {
-   "name": "Zircônio"
+   "name": "Zircônio",
+   "appearance": "Metal forte, cinza-prateado e resistente à corrosão.",
+   "uses": "Revestimento de combustível nuclear, cerâmicas, gemas artificiais (zircônia cúbica) e implantes dentários.",
+   "occurrence": "Encontrado principalmente no mineral zircão.",
+   "industry": "Sua baixa absorção de nêutrons o torna ideal para reatores nucleares.",
+   "natureAndLife": "Não tem função biológica conhecida e tem baixa toxicidade.",
+   "curiosity": "Alguns cristais de zircão têm mais de 4 bilhões de anos, entre os materiais mais antigos da Terra.",
+   "everyday": "A zircônia cúbica, imitação de diamante, é óxido de zircônio."
   },
   "41": {
-   "name": "Nióbio"
+   "name": "Nióbio",
+   "appearance": "Metal macio, cinza e dúctil.",
+   "uses": "Aços de alta resistência para dutos e carros, ímãs supercondutores e ligas para turbinas.",
+   "occurrence": "Encontrado em minerais como o pirocloro e a columbita.",
+   "industry": "O Brasil produz a maior parte do nióbio do mundo, principalmente em Minas Gerais.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Fios de nióbio-titânio são usados nos ímãs supercondutores de ressonância magnética e aceleradores de partículas.",
+   "everyday": "Pequenas quantidades de nióbio reforçam o aço de pontes, carros e gasodutos."
   },
   "42": {
-   "name": "Molibdênio"
+   "name": "Molibdênio",
+   "appearance": "Metal cinza-prateado com ponto de fusão muito alto.",
+   "uses": "Aços de alta resistência e resistentes ao calor, catalisadores e lubrificantes (dissulfeto de molibdênio).",
+   "occurrence": "Obtido principalmente do mineral molibdenita e como subproduto da mineração de cobre.",
+   "industry": "A maior parte do molibdênio é usada em ligas de aço.",
+   "natureAndLife": "Micronutriente essencial; enzimas de bactérias que fixam nitrogênio dependem dele.",
+   "curiosity": "Seu nome vem da palavra grega para chumbo, porque seu minério era confundido com o de chumbo.",
+   "everyday": "Leguminosas como feijão e lentilha contêm molibdênio."
   },
   "43": {
-   "name": "Tecnécio"
+   "name": "Tecnécio",
+   "appearance": "Metal radioativo cinza-prateado.",
+   "uses": "O tecnécio-99m é o radioisótopo mais usado em exames de imagem médica.",
+   "occurrence": "Quase inexistente na natureza; é produzido em reatores nucleares.",
+   "industry": "É produzido para medicina nuclear a partir de geradores de molibdênio-99.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Foi o primeiro elemento produzido artificialmente, em 1937; seu nome significa \"artificial\" em grego.",
+   "everyday": "Milhões de cintilografias de ossos e coração por ano usam tecnécio-99m."
   },
   "44": {
-   "name": "Rutênio"
+   "name": "Rutênio",
+   "appearance": "Metal duro, branco-prateado.",
+   "uses": "Contatos elétricos, revestimentos de discos rígidos, catalisadores e ligas resistentes ao desgaste.",
+   "occurrence": "Encontrado junto com minérios de platina na Rússia, África do Sul e América do Norte.",
+   "industry": "Usado principalmente em eletrônica e na indústria química.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Seu nome vem de \"Rutênia\", nome latino da Rússia.",
+   "everyday": "Algumas pontas de canetas-tinteiro e joias usam ligas de rutênio."
   },
   "45": {
-   "name": "Ródio"
+   "name": "Ródio",
+   "appearance": "Metal duro, branco-prateado e muito reflexivo.",
+   "uses": "Catalisadores de automóveis, banho de joias e refletores.",
+   "occurrence": "Muito raro; obtido de minérios de platina e níquel.",
+   "industry": "A maior parte do ródio é usada em catalisadores para reduzir óxidos de nitrogênio.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "É um dos metais preciosos mais raros e caros.",
+   "everyday": "Joias de ouro branco costumam receber banho de ródio para brilhar."
   },
   "46": {
-   "name": "Paládio"
+   "name": "Paládio",
+   "appearance": "Metal branco-prateado, macio e dúctil.",
+   "uses": "Catalisadores de automóveis, eletrônica, odontologia e purificação de hidrogênio.",
+   "occurrence": "Obtido principalmente de minérios de níquel e platina na Rússia e na África do Sul.",
+   "industry": "A maior parte do paládio vai para catalisadores de carros a gasolina.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Pode absorver até cerca de 900 vezes o próprio volume em hidrogênio.",
+   "everyday": "O catalisador sob muitos carros contém paládio."
   },
   "47": {
-   "name": "Prata"
+   "name": "Prata",
+   "appearance": "Metal branco, brilhante e macio.",
+   "uses": "Joias, talheres, eletrônica, painéis solares, espelhos e produtos antibacterianos.",
+   "occurrence": "Encontrado como metal nativo e em minérios de chumbo, cobre e zinco.",
+   "industry": "É o metal com a maior condutividade elétrica.",
+   "natureAndLife": "Íons de prata são tóxicos para muitos microrganismos.",
+   "curiosity": "Seu símbolo Ag vem de \"argentum\", prata em latim; a Argentina recebeu esse nome por causa dela.",
+   "everyday": "A prata é usada em joias, talheres e alguns curativos."
   },
   "48": {
-   "name": "Cádmio"
+   "name": "Cádmio",
+   "appearance": "Metal macio, branco-azulado.",
+   "uses": "Baterias de níquel-cádmio, pigmentos, revestimentos e células solares (telureto de cádmio).",
+   "occurrence": "Obtido como subproduto do refino de zinco.",
+   "industry": "Seu uso é restrito em muitos países por causa da toxicidade.",
+   "natureAndLife": "É tóxico e se acumula nos rins. A fumaça do cigarro é uma fonte de exposição.",
+   "curiosity": "Pigmentos de cádmio dão os amarelos e vermelhos vivos usados por artistas.",
+   "everyday": "Algumas baterias recarregáveis antigas são de níquel-cádmio (NiCd)."
   },
   "49": {
-   "name": "Índio"
+   "name": "Índio",
+   "appearance": "Metal muito macio, branco-prateado.",
+   "uses": "Óxido de índio e estanho (ITO), condutor transparente em telas sensíveis ao toque e displays.",
+   "occurrence": "Obtido como subproduto do refino de zinco.",
+   "industry": "A maior parte do índio é usada em revestimentos de ITO em telas planas.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Uma barra de índio \"chora\", emitindo um som agudo quando é dobrada.",
+   "everyday": "A tela sensível ao toque de um celular tem uma camada fina e invisível que contém índio."
   },
   "50": {
-   "name": "Estanho"
+   "name": "Estanho",
+   "appearance": "Metal branco-prateado, macio e maleável.",
+   "uses": "Solda para eletrônica, folha de flandres para latas, bronze e estanho de artesanato.",
+   "occurrence": "Obtido principalmente do mineral cassiterita.",
+   "industry": "A solda para circuitos eletrônicos é o maior uso do estanho.",
+   "natureAndLife": "Não tem função biológica essencial conhecida.",
+   "curiosity": "O bronze, liga de cobre e estanho, deu nome à Idade do Bronze.",
+   "everyday": "As \"latas\" de conserva são de aço revestido com uma fina camada de estanho."
   },
   "51": {
-   "name": "Antimônio"
+   "name": "Antimônio",
+   "appearance": "Semimetal quebradiço, cinza-prateado.",
+   "uses": "Retardantes de chama, ligas de baterias de chumbo-ácido e alguns semicondutores.",
+   "occurrence": "Obtido principalmente do mineral estibnita.",
+   "industry": "A maior parte do antimônio é usada em retardantes de chama.",
+   "natureAndLife": "É tóxico em quantidades maiores e não tem função biológica.",
+   "curiosity": "No antigo Egito, a estibnita moída era usada como maquiagem preta para os olhos (kohl).",
+   "everyday": "Baterias de carro usam ligas de chumbo que podem conter antimônio."
   },
   "52": {
-   "name": "Telúrio"
+   "name": "Telúrio",
+   "appearance": "Semimetal quebradiço, branco-prateado.",
+   "uses": "Painéis solares (telureto de cádmio), dispositivos termoelétricos e ligas.",
+   "occurrence": "Raro; obtido como subproduto do refino de cobre.",
+   "industry": "Importante para células solares de filme fino.",
+   "natureAndLife": "A exposição pode deixar o hálito com cheiro de alho.",
+   "curiosity": "Seu nome vem de \"tellus\", Terra em latim.",
+   "everyday": "Algumas usinas solares usam painéis de telureto de cádmio."
   },
   "53": {
-   "name": "Iodo"
+   "name": "Iodo",
+   "appearance": "Sólido preto-violeta e brilhante que libera vapor violeta.",
+   "uses": "Sal iodado, antissépticos, contraste para exames de imagem e tratamento de doenças da tireoide.",
+   "occurrence": "Encontrado na água do mar, em algas e em depósitos no Chile.",
+   "industry": "Chile e Japão são os principais produtores.",
+   "natureAndLife": "Essencial para os hormônios da tireoide; a falta pode causar bócio.",
+   "curiosity": "Ao ser aquecido, sublima em um belo vapor violeta; seu nome vem do grego para violeta.",
+   "everyday": "O sal de cozinha em muitos países, inclusive no Brasil, é iodado por lei."
   },
   "54": {
-   "name": "Xenônio"
+   "name": "Xenônio",
+   "appearance": "Gás incolor, inodoro, denso e inerte.",
+   "uses": "Faróis de carro e lâmpadas de flash, anestesia e propulsores iônicos de naves espaciais.",
+   "occurrence": "Presente em quantidades muito pequenas na atmosfera.",
+   "industry": "Extraído do ar liquefeito; é caro por ser raro.",
+   "natureAndLife": "Não tem função biológica, mas pode atuar como anestésico.",
+   "curiosity": "Apesar de ser um gás nobre, forma compostos; o hexafluoroplatinato de xenônio foi obtido em 1962.",
+   "everyday": "Os faróis \"xenon\", de luz branco-azulada, de alguns carros usam esse gás."
   },
   "55": {
-   "name": "Césio"
+   "name": "Césio",
+   "appearance": "Metal macio, de cor dourada, que funde perto da temperatura ambiente.",
+   "uses": "Relógios atômicos, fluidos de perfuração de poços de petróleo e pesquisa.",
+   "occurrence": "Encontrado principalmente no mineral polucita.",
+   "industry": "Salmouras de formiato de césio são usadas na perfuração profunda de petróleo e gás.",
+   "natureAndLife": "Não tem função biológica. O césio-137 radioativo é uma preocupação após acidentes nucleares.",
+   "curiosity": "O segundo é definido por uma frequência do átomo de césio-133.",
+   "everyday": "Os sinais de hora usados por celulares e GPS têm origem em relógios atômicos de césio."
   },
   "56": {
-   "name": "Bário"
+   "name": "Bário",
+   "appearance": "Metal macio e prateado.",
+   "uses": "Lamas de perfuração de poços de petróleo, contraste para raios X (sulfato de bário) e fogos de artifício verdes.",
+   "occurrence": "Encontrado nos minerais barita e witherita.",
+   "industry": "A maior parte da barita é usada pela indústria de petróleo e gás.",
+   "natureAndLife": "Compostos solúveis de bário são tóxicos; o sulfato de bário, insolúvel, é seguro para ingerir em exames.",
+   "curiosity": "Seu nome vem do grego \"barys\", que significa pesado.",
+   "everyday": "Os fogos de artifício verdes devem sua cor a sais de bário."
   },
   "57": {
-   "name": "Lantânio"
+   "name": "Lantânio",
+   "appearance": "Metal macio, branco-prateado.",
+   "uses": "Lentes de câmeras, baterias de carros híbridos (níquel-hidreto metálico) e catalisadores de refino de petróleo.",
+   "occurrence": "Encontrado nos minerais de terras raras monazita e bastnasita.",
+   "industry": "O óxido de lantânio melhora a qualidade óptica de vidros de alto padrão.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Dá nome aos lantanídeos, a série que começa com ele.",
+   "everyday": "Muitas lentes de câmeras e telescópios contêm vidro de lantânio."
   },
   "58": {
-   "name": "Cério"
+   "name": "Cério",
+   "appearance": "Metal macio, dúctil e cinza-ferro.",
+   "uses": "Polimento de vidros, catalisadores de automóveis, pedras de isqueiro e fornos autolimpantes.",
+   "occurrence": "É a terra rara mais abundante, encontrada na monazita e na bastnasita.",
+   "industry": "O óxido de cério é o pó padrão para polir vidros e lentes.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Recebeu o nome do planeta anão Ceres, descoberto pouco antes.",
+   "everyday": "A faísca da pedra de isqueiro vem de uma liga rica em cério."
   },
   "59": {
-   "name": "Praseodímio"
+   "name": "Praseodímio",
+   "appearance": "Metal macio e prateado que forma uma camada verde de óxido.",
+   "uses": "Ímãs fortes (com neodímio), ligas de motores de avião e vidros e cerâmicas amarelo-esverdeados.",
+   "occurrence": "Encontrado na monazita e na bastnasita.",
+   "industry": "Costuma ser misturado ao neodímio em ímãs permanentes.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Seu nome significa \"gêmeo verde\" em grego, porque foi separado do neodímio.",
+   "everyday": "Óculos de soldador podem usar vidro com praseodímio e neodímio para filtrar a luz intensa."
   },
   "60": {
-   "name": "Neodímio"
+   "name": "Neodímio",
+   "appearance": "Metal prateado que escurece rapidamente no ar.",
+   "uses": "Os ímãs permanentes mais fortes (NdFeB), usados em motores, turbinas eólicas, fones de ouvido e discos rígidos.",
+   "occurrence": "Encontrado na monazita e na bastnasita.",
+   "industry": "A demanda cresce com os veículos elétricos e a energia eólica.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Um pequeno ímã de neodímio pode levantar mais de mil vezes o próprio peso.",
+   "everyday": "Fones de ouvido e alto-falantes de celular usam pequenos ímãs de neodímio."
   },
   "61": {
-   "name": "Promécio"
+   "name": "Promécio",
+   "appearance": "Metal radioativo; brilha fracamente por causa da radioatividade.",
+   "uses": "Tintas luminosas no passado, baterias nucleares e medidores de espessura.",
+   "occurrence": "Extremamente raro na natureza; é produzido em reatores nucleares.",
+   "industry": "Seus usos são pequenos e especializados por causa da radioatividade.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Prometeu, que roubou o fogo dos deuses na mitologia grega.",
+   "everyday": "Não aparece em produtos do dia a dia hoje."
   },
   "62": {
-   "name": "Samário"
+   "name": "Samário",
+   "appearance": "Metal prateado, razoavelmente estável no ar.",
+   "uses": "Ímãs de samário-cobalto que funcionam em altas temperaturas e tratamento de câncer (samário-153).",
+   "occurrence": "Encontrado na monazita e na bastnasita.",
+   "industry": "Ímãs de samário-cobalto são usados em equipamentos aeroespaciais e militares.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Foi o primeiro elemento com nome derivado de uma pessoa, pelo mineral samarskita, homenagem ao engenheiro de minas Vasili Samarsky-Bykhovets.",
+   "everyday": "Alguns captadores de guitarra elétrica de alta qualidade usam ímãs de samário-cobalto."
   },
   "63": {
-   "name": "Európio"
+   "name": "Európio",
+   "appearance": "Metal macio e prateado, o mais reativo dos lantanídeos.",
+   "uses": "Fósforos vermelhos e azuis em telas e lâmpadas, e marcas antifalsificação em cédulas.",
+   "occurrence": "Encontrado na monazita e na bastnasita.",
+   "industry": "Usado principalmente pela luminescência.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "As cédulas de euro contêm compostos de európio que brilham sob luz ultravioleta.",
+   "everyday": "Lâmpadas fluorescentes e algumas telas usam európio para produzir luz vermelha."
   },
   "64": {
-   "name": "Gadolínio"
+   "name": "Gadolínio",
+   "appearance": "Metal branco-prateado e maleável.",
+   "uses": "Contrastes para ressonância magnética, blindagem contra nêutrons e armazenamento de dados.",
+   "occurrence": "Encontrado na monazita e na bastnasita.",
+   "industry": "Absorve nêutrons muito bem, o que é útil em tecnologia nuclear.",
+   "natureAndLife": "Íons de gadolínio livres são tóxicos, por isso os contrastes médicos o prendem em moléculas seguras.",
+   "curiosity": "É magnético apenas abaixo de cerca de 20 °C, perto da temperatura ambiente.",
+   "everyday": "Muitos exames de ressonância magnética usam contraste à base de gadolínio para melhorar as imagens."
   },
   "65": {
-   "name": "Térbio"
+   "name": "Térbio",
+   "appearance": "Metal macio, cinza-prateado.",
+   "uses": "Fósforos verdes para telas e lâmpadas, ligas magnetostritivas (Terfenol-D) e células a combustível.",
+   "occurrence": "Encontrado na monazita, na xenotima e em algumas argilas.",
+   "industry": "Usado principalmente para emitir luz verde e em ímãs especiais.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "É mais um elemento com nome inspirado no vilarejo sueco de Ytterby.",
+   "everyday": "O verde de algumas lâmpadas fluorescentes vem do térbio."
   },
   "66": {
-   "name": "Disprósio"
+   "name": "Disprósio",
+   "appearance": "Metal prateado e brilhante.",
+   "uses": "Adicionado a ímãs de neodímio para que funcionem em temperaturas mais altas em motores elétricos.",
+   "occurrence": "Encontrado na xenotima e em argilas de adsorção iônica.",
+   "industry": "Importante para motores de veículos elétricos e turbinas eólicas.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Seu nome vem do grego \"dysprositos\", que significa \"difícil de obter\".",
+   "everyday": "Os motores de muitos carros elétricos contêm disprósio nos ímãs."
   },
   "67": {
-   "name": "Hólmio"
+   "name": "Hólmio",
+   "appearance": "Metal macio e prateado.",
+   "uses": "Lasers usados em medicina e odontologia, e peças polares magnéticas.",
+   "occurrence": "Encontrado na monazita e na gadolinita.",
+   "industry": "Tem o maior momento magnético entre os elementos naturais.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Recebeu o nome de Holmia, nome latino de Estocolmo.",
+   "everyday": "Lasers de hólmio são usados para quebrar pedras nos rins."
   },
   "68": {
-   "name": "Érbio"
+   "name": "Érbio",
+   "appearance": "Metal macio e prateado.",
+   "uses": "Amplificadores de fibra óptica para cabos de internet, lasers e vidro rosado.",
+   "occurrence": "Encontrado na xenotima e em outros minerais de terras raras.",
+   "industry": "Fibras dopadas com érbio amplificam sinais de luz em comunicações de longa distância.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "É um dos elementos com nome inspirado em Ytterby, na Suécia.",
+   "everyday": "O tráfego de internet entre continentes passa por cabos submarinos com amplificadores de érbio."
   },
   "69": {
-   "name": "Túlio"
+   "name": "Túlio",
+   "appearance": "Metal macio, cinza-prateado.",
+   "uses": "Fontes portáteis de raios X e alguns lasers.",
+   "occurrence": "Uma das terras raras mais escassas, encontrada na monazita.",
+   "industry": "Seu custo alto limita o uso.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Seu nome vem de Thule, nome antigo de uma terra no extremo norte.",
+   "everyday": "Raramente aparece em produtos do dia a dia."
   },
   "70": {
-   "name": "Itérbio"
+   "name": "Itérbio",
+   "appearance": "Metal macio e prateado.",
+   "uses": "Relógios atômicos ultraprecisos, lasers e melhoria de aços inoxidáveis.",
+   "occurrence": "Encontrado na monazita, na xenotima e na gadolinita.",
+   "industry": "Usado principalmente em pesquisa e aplicações especiais.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Seu nome também homenageia Ytterby, o vilarejo sueco famoso pelas descobertas de terras raras.",
+   "everyday": "Raramente aparece em produtos do dia a dia."
   },
   "71": {
-   "name": "Lutécio"
+   "name": "Lutécio",
+   "appearance": "Metal duro, denso e prateado.",
+   "uses": "Catalisadores no refino de petróleo, detectores de PET e terapia contra câncer (lutécio-177).",
+   "occurrence": "Encontrado na monazita e na xenotima.",
+   "industry": "O lutécio-177 é usado em radioterapia direcionada.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Seu nome vem de Lutetia, nome latino de Paris.",
+   "everyday": "Alguns aparelhos de PET usam cristais à base de lutécio para detectar radiação."
   },
   "72": {
-   "name": "Háfnio"
+   "name": "Háfnio",
+   "appearance": "Metal prateado, dúctil e resistente à corrosão.",
+   "uses": "Barras de controle de reatores nucleares, microchips e pontas de corte a plasma.",
+   "occurrence": "Sempre encontrado junto com o zircônio no zircão.",
+   "industry": "O óxido de háfnio é usado como camada isolante em processadores modernos.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Seu nome vem de Hafnia, nome latino de Copenhague, onde foi descoberto em 1923.",
+   "everyday": "O processador do seu celular pode conter óxido de háfnio."
   },
   "73": {
-   "name": "Tântalo"
+   "name": "Tântalo",
+   "appearance": "Metal duro, cinza-azulado e resistente à corrosão.",
+   "uses": "Capacitores de celulares e computadores, implantes cirúrgicos e equipamentos químicos.",
+   "occurrence": "Encontrado no coltan (columbita-tantalita) e em outros minerais.",
+   "industry": "A maior parte do tântalo vai para capacitores eletrônicos pequenos e confiáveis.",
+   "natureAndLife": "Não reage com os fluidos do corpo, por isso é usado em implantes.",
+   "curiosity": "Recebeu o nome de Tântalo, personagem da mitologia grega.",
+   "everyday": "Celulares contêm minúsculos capacitores de tântalo."
   },
   "74": {
-   "name": "Tungstênio"
+   "name": "Tungstênio",
+   "appearance": "Metal duro, cinza-aço, com o maior ponto de fusão entre os metais.",
+   "uses": "Ferramentas de corte (carboneto de tungstênio), filamentos de lâmpadas incandescentes, eletrodos e blindagem contra radiação.",
+   "occurrence": "Encontrado nos minerais volframita e scheelita.",
+   "industry": "O carboneto de tungstênio é um dos materiais mais duros usados em perfuração e usinagem.",
+   "natureAndLife": "Algumas bactérias usam tungstênio em enzimas.",
+   "curiosity": "Seu símbolo W vem de \"wolfram\", seu nome em alemão.",
+   "everyday": "Brocas e alguns anéis são feitos de carboneto de tungstênio."
   },
   "75": {
-   "name": "Rênio"
+   "name": "Rênio",
+   "appearance": "Metal denso, branco-prateado, com ponto de fusão muito alto.",
+   "uses": "Superligas para pás de turbinas de avião e catalisadores para gasolina de alta octanagem.",
+   "occurrence": "Um dos elementos mais raros; obtido como subproduto do molibdênio de minas de cobre.",
+   "industry": "A maior parte do rênio é usada em motores a jato.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Foi o último elemento estável a ser descoberto, em 1925; seu nome vem do rio Reno.",
+   "everyday": "Os motores de avião dependem de ligas de rênio para resistir a altas temperaturas."
   },
   "76": {
-   "name": "Ósmio"
+   "name": "Ósmio",
+   "appearance": "Metal duro, quebradiço e branco-azulado; o elemento natural mais denso.",
+   "uses": "Ligas duras para pontas de caneta, contatos elétricos e pivôs de instrumentos.",
+   "occurrence": "Encontrado junto com minérios de platina.",
+   "industry": "Usado em pequenas quantidades por ser raro.",
+   "natureAndLife": "Seu óxido, o tetróxido de ósmio, é muito tóxico.",
+   "curiosity": "Seu nome vem do grego \"osme\", cheiro, porque seu óxido tem odor forte.",
+   "everyday": "Algumas pontas de canetas-tinteiro de alta qualidade contêm ligas de ósmio."
   },
   "77": {
-   "name": "Irídio"
+   "name": "Irídio",
+   "appearance": "Metal duro, quebradiço e branco-prateado; o metal mais resistente à corrosão.",
+   "uses": "Velas de ignição, cadinhos para crescimento de cristais e ligas duras com platina.",
+   "occurrence": "Encontrado com minérios de platina e em meteoritos.",
+   "industry": "Usado onde se exige resistência extrema ao calor e à corrosão.",
+   "natureAndLife": "Não tem função biológica conhecida.",
+   "curiosity": "Uma camada fina rica em irídio, encontrada no mundo todo, apoia a teoria do impacto de um asteroide há 66 milhões de anos.",
+   "everyday": "Velas de ignição de longa duração costumam ter pontas de irídio."
   },
   "78": {
-   "name": "Platina"
+   "name": "Platina",
+   "appearance": "Metal precioso denso, maleável e branco-prateado.",
+   "uses": "Catalisadores de automóveis, joias, equipamentos de laboratório, remédios contra câncer (cisplatina) e células a combustível.",
+   "occurrence": "Extraído principalmente na África do Sul e na Rússia.",
+   "industry": "Seu poder catalítico é essencial nos carros e na indústria química.",
+   "natureAndLife": "Não tem função biológica, mas compostos de platina são usados para tratar câncer.",
+   "curiosity": "Seu nome vem do espanhol \"platina\", \"pratinha\".",
+   "everyday": "A platina é usada em joias e nos catalisadores de muitos carros."
   },
   "79": {
-   "name": "Ouro"
+   "name": "Ouro",
+   "appearance": "Metal amarelo, brilhante, macio e muito maleável.",
+   "uses": "Joias, investimento, conectores eletrônicos, odontologia e equipamentos espaciais.",
+   "occurrence": "Encontrado como metal nativo em rochas e sedimentos de rios.",
+   "industry": "A eletrônica usa ouro porque conduz bem e não sofre corrosão.",
+   "natureAndLife": "Não tem função biológica e é muito pouco reativo.",
+   "curiosity": "Um grama de ouro pode ser batido até formar uma folha de cerca de 1 metro quadrado.",
+   "everyday": "Conectores de celulares e computadores costumam ter um banho fino de ouro."
   },
   "80": {
-   "name": "Mercúrio"
+   "name": "Mercúrio",
+   "appearance": "Metal líquido, pesado e prateado.",
+   "uses": "Algumas lâmpadas fluorescentes, amálgama dentário no passado e produção de cloro-soda no passado.",
+   "occurrence": "Obtido principalmente do mineral cinábrio (sulfeto de mercúrio).",
+   "industry": "Seu uso está sendo reduzido no mundo pela Convenção de Minamata por causa da toxicidade.",
+   "natureAndLife": "É tóxico e se acumula em peixes como metilmercúrio.",
+   "curiosity": "É o único metal líquido à temperatura ambiente.",
+   "everyday": "Os termômetros de vidro antigos usavam mercúrio; hoje estão sendo trocados pelos digitais."
   },
   "81": {
-   "name": "Tálio"
+   "name": "Tálio",
+   "appearance": "Metal macio e cinza.",
+   "uses": "Óptica infravermelha, alguns eletrônicos e, no passado, veneno para ratos.",
+   "occurrence": "Encontrado em pequenas quantidades em minerais de potássio e zinco.",
+   "industry": "Seu uso é muito limitado por ser altamente tóxico.",
+   "natureAndLife": "É altamente tóxico e não tem função biológica.",
+   "curiosity": "Seu nome vem do grego \"thallos\", broto verde, por causa de uma linha verde brilhante em seu espectro.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "82": {
-   "name": "Chumbo"
+   "name": "Chumbo",
+   "appearance": "Metal macio, pesado e cinza-azulado.",
+   "uses": "Baterias de carro (chumbo-ácido), blindagem contra radiação e, no passado, tintas, canos e gasolina.",
+   "occurrence": "Obtido principalmente do mineral galena (sulfeto de chumbo).",
+   "industry": "A maior parte do chumbo hoje vai para baterias de chumbo-ácido, que são muito recicladas.",
+   "natureAndLife": "É tóxico, sobretudo para o sistema nervoso das crianças, e não tem função biológica.",
+   "curiosity": "Seu símbolo Pb vem de \"plumbum\", em latim; daí a palavra \"prumo\".",
+   "everyday": "Os aventais que protegem pacientes durante raios X contêm chumbo ou materiais equivalentes."
   },
   "83": {
-   "name": "Bismuto"
+   "name": "Bismuto",
+   "appearance": "Metal quebradiço e prateado que forma cristais de óxido coloridos e iridescentes.",
+   "uses": "Remédios para o estômago (subsalicilato de bismuto), cosméticos, ligas de baixo ponto de fusão e solda sem chumbo.",
+   "occurrence": "Obtido como subproduto do refino de chumbo, cobre e estanho.",
+   "industry": "Costuma ser usado como substituto não tóxico do chumbo.",
+   "natureAndLife": "Tem baixa toxicidade para um metal pesado e não tem função biológica.",
+   "curiosity": "É levemente radioativo, com meia-vida cerca de um bilhão de vezes maior que a idade do universo.",
+   "everyday": "Alguns remédios rosados para o estômago contêm bismuto."
   },
   "84": {
-   "name": "Polônio"
+   "name": "Polônio",
+   "appearance": "Metal prateado e altamente radioativo.",
+   "uses": "Eliminadores de estática na indústria e fonte de calor em algumas sondas espaciais.",
+   "occurrence": "Muito raro em minérios de urânio; é produzido em reatores nucleares.",
+   "industry": "Usado apenas em quantidades mínimas em equipamentos especiais.",
+   "natureAndLife": "É extremamente tóxico por causa da radioatividade.",
+   "curiosity": "Descoberto por Marie e Pierre Curie em 1898 e batizado em homenagem à Polônia, terra natal de Marie Curie.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "85": {
-   "name": "Astato"
+   "name": "Astato",
+   "appearance": "Elemento radioativo; nunca foi visto em quantidade porque decai muito rápido.",
+   "uses": "Pesquisa em terapia direcionada contra o câncer (astato-211).",
+   "occurrence": "Está entre os elementos naturais mais raros; é produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Seu nome vem do grego \"astatos\", que significa instável.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "86": {
-   "name": "Radônio"
+   "name": "Radônio",
+   "appearance": "Gás nobre incolor, inodoro e radioativo.",
+   "uses": "Usado no passado em radioterapia; hoje é principalmente estudado e monitorado.",
+   "occurrence": "Produzido pelo decaimento do urânio em rochas e solos; pode se acumular em porões.",
+   "industry": "Não tem uso industrial significativo.",
+   "natureAndLife": "Respirar radônio por muitos anos aumenta o risco de câncer de pulmão.",
+   "curiosity": "É o gás mais denso nas condições ambientes entre os elementos naturais.",
+   "everyday": "Em alguns países as casas são testadas para radônio e ventiladas se necessário."
   },
   "87": {
-   "name": "Frâncio"
+   "name": "Frâncio",
+   "appearance": "Metal alcalino altamente radioativo; nunca visto em quantidade visível.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Existe apenas em traços mínimos em minérios de urânio e tório.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Descoberto em 1939 por Marguerite Perey e batizado em homenagem à França.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "88": {
-   "name": "Rádio"
+   "name": "Rádio",
+   "appearance": "Metal radioativo branco-prateado que brilha levemente em azul.",
+   "uses": "Tratamento de câncer (rádio-223); no passado, tinta luminosa para relógios.",
+   "occurrence": "Encontrado em quantidades muito pequenas em minérios de urânio.",
+   "industry": "Seus antigos usos industriais foram abandonados por causa do perigo.",
+   "natureAndLife": "O corpo o trata como cálcio e o armazena nos ossos, o que o torna perigoso.",
+   "curiosity": "Descoberto por Marie e Pierre Curie em 1898; seu nome vem do latim \"radius\", raio.",
+   "everyday": "Relógios luminosos de rádio do início do século XX hoje são tratados como objetos radioativos."
   },
   "89": {
-   "name": "Actínio"
+   "name": "Actínio",
+   "appearance": "Metal radioativo prateado que brilha em azul-claro no escuro.",
+   "uses": "Pesquisa e terapia direcionada contra o câncer (actínio-225).",
+   "occurrence": "Encontrado em quantidades mínimas em minérios de urânio.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Dá nome aos actinídeos, a série que começa com ele.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "90": {
-   "name": "Tório"
+   "name": "Tório",
+   "appearance": "Metal prateado e fracamente radioativo.",
+   "uses": "Camisas de lampiões a gás no passado, lentes de alta qualidade no passado e pesquisa em reatores nucleares de tório.",
+   "occurrence": "É cerca de três vezes mais abundante que o urânio na crosta terrestre e aparece na areia monazítica.",
+   "industry": "É considerado um possível combustível nuclear do futuro.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Thor, o deus nórdico do trovão.",
+   "everyday": "Algumas praias brasileiras, como as de Guarapari, têm areia monazítica que contém tório."
   },
   "91": {
-   "name": "Protactínio"
+   "name": "Protactínio",
+   "appearance": "Metal radioativo prateado e brilhante.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Um dos elementos naturais mais raros, encontrado em minérios de urânio.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica e é altamente tóxico.",
+   "curiosity": "Seu nome significa \"antes do actínio\", porque decai em actínio.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "92": {
-   "name": "Urânio"
+   "name": "Urânio",
+   "appearance": "Metal denso, cinza-prateado e fracamente radioativo.",
+   "uses": "Combustível para usinas nucleares e, historicamente, armas nucleares.",
+   "occurrence": "Encontrado em minerais como a uraninita (pechblenda).",
+   "industry": "Usinas nucleares, como as de Angra no Brasil, usam urânio enriquecido.",
+   "natureAndLife": "É quimicamente tóxico e fracamente radioativo.",
+   "curiosity": "Recebeu o nome do planeta Urano, descoberto alguns anos antes.",
+   "everyday": "Parte da eletricidade de muitos países vem do urânio em usinas nucleares."
   },
   "93": {
-   "name": "Netúnio"
+   "name": "Netúnio",
+   "appearance": "Metal radioativo prateado.",
+   "uses": "Usado para produzir plutônio-238 e em detectores de nêutrons.",
+   "occurrence": "Produzido em reatores nucleares; há traços em minérios de urânio.",
+   "industry": "Não tem uso industrial comum.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Foi o primeiro elemento transurânico produzido, em 1940, e recebeu o nome do planeta Netuno.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "94": {
-   "name": "Plutônio"
+   "name": "Plutônio",
+   "appearance": "Metal radioativo prateado que escurece no ar.",
+   "uses": "Combustível de reatores (MOX), armas nucleares e fonte de energia para sondas espaciais (plutônio-238).",
+   "occurrence": "Produzido em reatores nucleares a partir do urânio.",
+   "industry": "Seu manuseio é rigidamente controlado por acordos internacionais.",
+   "natureAndLife": "É altamente tóxico e radioativo.",
+   "curiosity": "O plutônio-238 alimenta as sondas Voyager, que viajam desde 1977.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "95": {
-   "name": "Amerício"
+   "name": "Amerício",
+   "appearance": "Metal radioativo branco-prateado.",
+   "uses": "Detectores de fumaça por ionização (amerício-241).",
+   "occurrence": "Produzido em reatores nucleares.",
+   "industry": "Pequenas quantidades são usadas em detectores de fumaça.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome das Américas, assim como o európio recebeu o nome da Europa.",
+   "everyday": "Muitos detectores de fumaça residenciais contêm uma pequena quantidade selada de amerício."
   },
   "96": {
-   "name": "Cúrio"
+   "name": "Cúrio",
+   "appearance": "Metal radioativo duro, denso e prateado.",
+   "uses": "Fontes de partículas alfa para espectrômetros de raios X de robôs em Marte, e pesquisa.",
+   "occurrence": "Produzido em reatores nucleares.",
+   "industry": "Não tem uso industrial comum.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome em homenagem a Marie e Pierre Curie.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "97": {
-   "name": "Berquélio"
+   "name": "Berquélio",
+   "appearance": "Metal radioativo prateado.",
+   "uses": "Apenas pesquisa científica, inclusive para produzir elementos mais pesados.",
+   "occurrence": "Produzido em reatores nucleares em quantidades mínimas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Berkeley, na Califórnia, onde foi produzido pela primeira vez em 1949.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "98": {
-   "name": "Califórnio"
+   "name": "Califórnio",
+   "appearance": "Metal radioativo prateado.",
+   "uses": "Fonte forte de nêutrons para dar partida em reatores e para detectar ouro, petróleo e explosivos.",
+   "occurrence": "Produzido em reatores nucleares.",
+   "industry": "O califórnio-252 é usado em fontes especiais de nêutrons.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome da Califórnia, estado onde foi produzido em 1950.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "99": {
-   "name": "Einstênio"
+   "name": "Einstênio",
+   "appearance": "Metal radioativo macio e prateado.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Produzido em reatores nucleares em quantidades de microgramas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Foi identificado pela primeira vez nos resíduos do primeiro teste de bomba de hidrogênio, em 1952, e recebeu o nome de Albert Einstein.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "100": {
-   "name": "Férmio"
+   "name": "Férmio",
+   "appearance": "Metal radioativo; nunca produzido em quantidade visível.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em reatores e aceleradores.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Encontrado junto com o einstênio nos resíduos da bomba de hidrogênio de 1952 e batizado em homenagem a Enrico Fermi.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "101": {
-   "name": "Mendelévio"
+   "name": "Mendelévio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido poucos átomos por vez em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Dmitri Mendeleev, criador da tabela periódica; foi produzido em 1955 com apenas 17 átomos.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "102": {
-   "name": "Nobélio"
+   "name": "Nobélio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Alfred Nobel, inventor da dinamite e criador do Prêmio Nobel.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "103": {
-   "name": "Laurêncio"
+   "name": "Laurêncio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Ernest Lawrence, inventor do acelerador de partículas cíclotron.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "104": {
-   "name": "Rutherfórdio"
+   "name": "Rutherfórdio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido poucos átomos por vez em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Ernest Rutherford, que descobriu o núcleo atômico.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "105": {
-   "name": "Dúbnio"
+   "name": "Dúbnio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Dubna, cidade russa onde foi produzido no Instituto Conjunto de Pesquisa Nuclear.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "106": {
-   "name": "Seabórgio"
+   "name": "Seabórgio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Glenn Seaborg, que ainda estava vivo quando o nome foi aprovado.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "107": {
-   "name": "Bóhrio"
+   "name": "Bóhrio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Niels Bohr, pioneiro da estrutura atômica e da teoria quântica.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "108": {
-   "name": "Hássio"
+   "name": "Hássio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Hesse, estado alemão onde fica o centro de pesquisa GSI, que o produziu.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "109": {
-   "name": "Meitnério"
+   "name": "Meitnério",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Lise Meitner, física que ajudou a explicar a fissão nuclear.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "110": {
-   "name": "Darmstádtio"
+   "name": "Darmstádtio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Darmstadt, cidade alemã onde foi produzido pela primeira vez em 1994.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "111": {
-   "name": "Roentgênio"
+   "name": "Roentgênio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Wilhelm Röntgen, descobridor dos raios X.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "112": {
-   "name": "Copernício"
+   "name": "Copernício",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome de Nicolau Copérnico, que propôs que a Terra gira em torno do Sol.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "113": {
-   "name": "Nihônio"
+   "name": "Nihônio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Primeiro elemento descoberto na Ásia, no RIKEN, no Japão; seu nome vem de \"Nihon\", Japão.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "114": {
-   "name": "Fleróvio"
+   "name": "Fleróvio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome do Laboratório Flerov de Reações Nucleares, em Dubna, na Rússia.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "115": {
-   "name": "Moscóvio"
+   "name": "Moscóvio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome da região de Moscou, onde fica o instituto de pesquisa de Dubna.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "116": {
-   "name": "Livermório"
+   "name": "Livermório",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome do Laboratório Nacional Lawrence Livermore, na Califórnia.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "117": {
-   "name": "Tenesso"
+   "name": "Tenesso",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; produzido em aceleradores de partículas.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "Recebeu o nome do estado americano do Tennessee, sede de centros de pesquisa que participaram da descoberta.",
+   "everyday": "Não aparece em produtos do dia a dia."
   },
   "118": {
-   "name": "Oganessônio"
+   "name": "Oganessônio",
+   "appearance": "Elemento radioativo sintético; sua aparência é desconhecida.",
+   "uses": "Apenas pesquisa científica.",
+   "occurrence": "Sintético; apenas alguns poucos átomos foram produzidos até hoje.",
+   "industry": "Não tem uso industrial.",
+   "natureAndLife": "Não tem função biológica.",
+   "curiosity": "É o elemento mais pesado conhecido; recebeu o nome de Yuri Oganessian, o segundo elemento batizado em homenagem a uma pessoa viva.",
+   "everyday": "Não aparece em produtos do dia a dia."
   }
  }
 }

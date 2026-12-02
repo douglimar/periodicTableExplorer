@@ -19,6 +19,16 @@ data class ElementEntity(
     val electronConfiguration: String,
     val electronegativityPauling: Double?,
     val isPredicted: Boolean,
+    val densityGPerCm3: Double? = null,
+    val meltingPointK: Double? = null,
+    val boilingPointK: Double? = null,
+    val vanDerWaalsRadiusPm: Double? = null,
+    /** Estados de oxidação separados por vírgula, ex.: "3,2". */
+    val oxidationStates: String = "",
+    val ionizationEnergyEv: Double? = null,
+    val electronAffinityEv: Double? = null,
+    /** Ano de descoberta, "ancient" para elementos conhecidos desde a Antiguidade, ou nulo. */
+    val yearDiscovered: String? = null,
 )
 
 /** Textos traduzíveis de um elemento, um registro por idioma. */
@@ -39,6 +49,13 @@ data class ElementTextEntity(
     val atomicNumber: Int,
     val locale: String,
     val name: String,
+    val appearance: String? = null,
+    val uses: String? = null,
+    val occurrence: String? = null,
+    val industry: String? = null,
+    val natureAndLife: String? = null,
+    val curiosity: String? = null,
+    val everyday: String? = null,
 )
 
 /** Versão do conteúdo científico gravado (linha única, id = 0). */

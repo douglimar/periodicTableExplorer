@@ -1,5 +1,5 @@
 {
- "dataVersion": 1,
+ "dataVersion": 2,
  "sources": [
   {
    "id": "iupac-ciaaw",
@@ -21,7 +21,15 @@
   "atomicMass": "iupac-ciaaw",
   "electronConfiguration": "nist-asd",
   "electronegativityPauling": "pubchem",
-  "standardState": "pubchem"
+  "standardState": "pubchem",
+  "densityGPerCm3": "pubchem",
+  "meltingPointK": "pubchem",
+  "boilingPointK": "pubchem",
+  "vanDerWaalsRadiusPm": "pubchem",
+  "oxidationStates": "pubchem",
+  "ionizationEnergyEv": "pubchem",
+  "electronAffinityEv": "pubchem",
+  "yearDiscovered": "pubchem"
  },
  "elements": [
   {
@@ -36,7 +44,18 @@
    "standardState": "gas",
    "electronConfiguration": "1s1",
    "electronegativityPauling": 2.2,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 8.988e-05,
+   "meltingPointK": 13.81,
+   "boilingPointK": 20.28,
+   "oxidationStates": [
+    1,
+    -1
+   ],
+   "ionizationEnergyEv": 13.598,
+   "electronAffinityEv": 0.754,
+   "yearDiscovered": "1766",
+   "vanDerWaalsRadiusPm": 120.0
   },
   {
    "atomicNumber": 2,
@@ -50,7 +69,17 @@
    "standardState": "gas",
    "electronConfiguration": "1s2",
    "electronegativityPauling": null,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.0001785,
+   "meltingPointK": 0.95,
+   "boilingPointK": 4.22,
+   "oxidationStates": [
+    0
+   ],
+   "ionizationEnergyEv": 24.587,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1868",
+   "vanDerWaalsRadiusPm": 140.0
   },
   {
    "atomicNumber": 3,
@@ -64,7 +93,17 @@
    "standardState": "solid",
    "electronConfiguration": "[He] 2s1",
    "electronegativityPauling": 0.98,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.534,
+   "meltingPointK": 453.65,
+   "boilingPointK": 1615.0,
+   "oxidationStates": [
+    1
+   ],
+   "ionizationEnergyEv": 5.392,
+   "electronAffinityEv": 0.618,
+   "yearDiscovered": "1817",
+   "vanDerWaalsRadiusPm": 182.0
   },
   {
    "atomicNumber": 4,
@@ -78,7 +117,17 @@
    "standardState": "solid",
    "electronConfiguration": "[He] 2s2",
    "electronegativityPauling": 1.57,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 1.85,
+   "meltingPointK": 1560.0,
+   "boilingPointK": 2744.0,
+   "oxidationStates": [
+    2
+   ],
+   "ionizationEnergyEv": 9.323,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1798",
+   "vanDerWaalsRadiusPm": 153.0
   },
   {
    "atomicNumber": 5,
@@ -92,7 +141,17 @@
    "standardState": "solid",
    "electronConfiguration": "[He] 2s2 2p1",
    "electronegativityPauling": 2.04,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 2.37,
+   "meltingPointK": 2348.0,
+   "boilingPointK": 4273.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 8.298,
+   "electronAffinityEv": 0.277,
+   "yearDiscovered": "1808",
+   "vanDerWaalsRadiusPm": 192.0
   },
   {
    "atomicNumber": 6,
@@ -106,7 +165,19 @@
    "standardState": "solid",
    "electronConfiguration": "[He] 2s2 2p2",
    "electronegativityPauling": 2.55,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 2.267,
+   "meltingPointK": 3823.0,
+   "boilingPointK": 4098.0,
+   "oxidationStates": [
+    4,
+    2,
+    -4
+   ],
+   "ionizationEnergyEv": 11.26,
+   "electronAffinityEv": 1.263,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 170.0
   },
   {
    "atomicNumber": 7,
@@ -120,7 +191,24 @@
    "standardState": "gas",
    "electronConfiguration": "[He] 2s2 2p3",
    "electronegativityPauling": 3.04,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.0012506,
+   "meltingPointK": 63.15,
+   "boilingPointK": 77.36,
+   "oxidationStates": [
+    5,
+    4,
+    3,
+    2,
+    1,
+    -1,
+    -2,
+    -3
+   ],
+   "ionizationEnergyEv": 14.534,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1772",
+   "vanDerWaalsRadiusPm": 155.0
   },
   {
    "atomicNumber": 8,
@@ -134,7 +222,17 @@
    "standardState": "gas",
    "electronConfiguration": "[He] 2s2 2p4",
    "electronegativityPauling": 3.44,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.001429,
+   "meltingPointK": 54.36,
+   "boilingPointK": 90.2,
+   "oxidationStates": [
+    -2
+   ],
+   "ionizationEnergyEv": 13.618,
+   "electronAffinityEv": 1.461,
+   "yearDiscovered": "1774",
+   "vanDerWaalsRadiusPm": 152.0
   },
   {
    "atomicNumber": 9,
@@ -148,7 +246,17 @@
    "standardState": "gas",
    "electronConfiguration": "[He] 2s2 2p5",
    "electronegativityPauling": 3.98,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.001696,
+   "meltingPointK": 53.53,
+   "boilingPointK": 85.03,
+   "oxidationStates": [
+    -1
+   ],
+   "ionizationEnergyEv": 17.423,
+   "electronAffinityEv": 3.339,
+   "yearDiscovered": "1670",
+   "vanDerWaalsRadiusPm": 135.0
   },
   {
    "atomicNumber": 10,
@@ -162,7 +270,17 @@
    "standardState": "gas",
    "electronConfiguration": "[He] 2s2 2p6",
    "electronegativityPauling": null,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.0008999,
+   "meltingPointK": 24.56,
+   "boilingPointK": 27.07,
+   "oxidationStates": [
+    0
+   ],
+   "ionizationEnergyEv": 21.565,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1898",
+   "vanDerWaalsRadiusPm": 154.0
   },
   {
    "atomicNumber": 11,
@@ -176,7 +294,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Ne] 3s1",
    "electronegativityPauling": 0.93,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.97,
+   "meltingPointK": 370.95,
+   "boilingPointK": 1156.0,
+   "oxidationStates": [
+    1
+   ],
+   "ionizationEnergyEv": 5.139,
+   "electronAffinityEv": 0.548,
+   "yearDiscovered": "1807",
+   "vanDerWaalsRadiusPm": 227.0
   },
   {
    "atomicNumber": 12,
@@ -190,7 +318,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Ne] 3s2",
    "electronegativityPauling": 1.31,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 1.74,
+   "meltingPointK": 923.0,
+   "boilingPointK": 1363.0,
+   "oxidationStates": [
+    2
+   ],
+   "ionizationEnergyEv": 7.646,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1808",
+   "vanDerWaalsRadiusPm": 173.0
   },
   {
    "atomicNumber": 13,
@@ -204,7 +342,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Ne] 3s2 3p1",
    "electronegativityPauling": 1.61,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 2.7,
+   "meltingPointK": 933.437,
+   "boilingPointK": 2792.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.986,
+   "electronAffinityEv": 0.441,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 184.0
   },
   {
    "atomicNumber": 14,
@@ -218,7 +366,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Ne] 3s2 3p2",
    "electronegativityPauling": 1.9,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 2.3296,
+   "meltingPointK": 1687.0,
+   "boilingPointK": 3538.0,
+   "oxidationStates": [
+    4,
+    2,
+    -4
+   ],
+   "ionizationEnergyEv": 8.152,
+   "electronAffinityEv": 1.385,
+   "yearDiscovered": "1854",
+   "vanDerWaalsRadiusPm": 210.0
   },
   {
    "atomicNumber": 15,
@@ -232,7 +392,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Ne] 3s2 3p3",
    "electronegativityPauling": 2.19,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 1.82,
+   "meltingPointK": 317.3,
+   "boilingPointK": 553.65,
+   "oxidationStates": [
+    5,
+    3,
+    -3
+   ],
+   "ionizationEnergyEv": 10.487,
+   "electronAffinityEv": 0.746,
+   "yearDiscovered": "1669",
+   "vanDerWaalsRadiusPm": 180.0
   },
   {
    "atomicNumber": 16,
@@ -246,7 +418,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Ne] 3s2 3p4",
    "electronegativityPauling": 2.58,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 2.067,
+   "meltingPointK": 388.36,
+   "boilingPointK": 717.75,
+   "oxidationStates": [
+    6,
+    4,
+    -2
+   ],
+   "ionizationEnergyEv": 10.36,
+   "electronAffinityEv": 2.077,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 180.0
   },
   {
    "atomicNumber": 17,
@@ -260,7 +444,20 @@
    "standardState": "gas",
    "electronConfiguration": "[Ne] 3s2 3p5",
    "electronegativityPauling": 3.16,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.003214,
+   "meltingPointK": 171.65,
+   "boilingPointK": 239.11,
+   "oxidationStates": [
+    7,
+    5,
+    1,
+    -1
+   ],
+   "ionizationEnergyEv": 12.968,
+   "electronAffinityEv": 3.617,
+   "yearDiscovered": "1774",
+   "vanDerWaalsRadiusPm": 175.0
   },
   {
    "atomicNumber": 18,
@@ -274,7 +471,17 @@
    "standardState": "gas",
    "electronConfiguration": "[Ne] 3s2 3p6",
    "electronegativityPauling": null,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.0017837,
+   "meltingPointK": 83.8,
+   "boilingPointK": 87.3,
+   "oxidationStates": [
+    0
+   ],
+   "ionizationEnergyEv": 15.76,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1894",
+   "vanDerWaalsRadiusPm": 188.0
   },
   {
    "atomicNumber": 19,
@@ -288,7 +495,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 4s1",
    "electronegativityPauling": 0.82,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.89,
+   "meltingPointK": 336.53,
+   "boilingPointK": 1032.0,
+   "oxidationStates": [
+    1
+   ],
+   "ionizationEnergyEv": 4.341,
+   "electronAffinityEv": 0.501,
+   "yearDiscovered": "1807",
+   "vanDerWaalsRadiusPm": 275.0
   },
   {
    "atomicNumber": 20,
@@ -302,7 +519,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 4s2",
    "electronegativityPauling": 1.0,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 1.54,
+   "meltingPointK": 1115.0,
+   "boilingPointK": 1757.0,
+   "oxidationStates": [
+    2
+   ],
+   "ionizationEnergyEv": 6.113,
+   "electronAffinityEv": null,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 231.0
   },
   {
    "atomicNumber": 21,
@@ -316,7 +543,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d1 4s2",
    "electronegativityPauling": 1.36,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 2.99,
+   "meltingPointK": 1814.0,
+   "boilingPointK": 3109.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.561,
+   "electronAffinityEv": 0.188,
+   "yearDiscovered": "1879",
+   "vanDerWaalsRadiusPm": 211.0
   },
   {
    "atomicNumber": 22,
@@ -330,7 +567,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d2 4s2",
    "electronegativityPauling": 1.54,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 4.5,
+   "meltingPointK": 1941.0,
+   "boilingPointK": 3560.0,
+   "oxidationStates": [
+    4,
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 6.828,
+   "electronAffinityEv": 0.079,
+   "yearDiscovered": "1791",
+   "vanDerWaalsRadiusPm": 187.0
   },
   {
    "atomicNumber": 23,
@@ -344,7 +593,20 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d3 4s2",
    "electronegativityPauling": 1.63,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 6.0,
+   "meltingPointK": 2183.0,
+   "boilingPointK": 3680.0,
+   "oxidationStates": [
+    5,
+    4,
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 6.746,
+   "electronAffinityEv": 0.525,
+   "yearDiscovered": "1801",
+   "vanDerWaalsRadiusPm": 179.0
   },
   {
    "atomicNumber": 24,
@@ -358,7 +620,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d5 4s1",
    "electronegativityPauling": 1.66,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.15,
+   "meltingPointK": 2180.0,
+   "boilingPointK": 2944.0,
+   "oxidationStates": [
+    6,
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 6.767,
+   "electronAffinityEv": 0.666,
+   "yearDiscovered": "1797",
+   "vanDerWaalsRadiusPm": 189.0
   },
   {
    "atomicNumber": 25,
@@ -372,7 +646,20 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d5 4s2",
    "electronegativityPauling": 1.55,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.3,
+   "meltingPointK": 1519.0,
+   "boilingPointK": 2334.0,
+   "oxidationStates": [
+    7,
+    4,
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 7.434,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1774",
+   "vanDerWaalsRadiusPm": 197.0
   },
   {
    "atomicNumber": 26,
@@ -386,7 +673,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d6 4s2",
    "electronegativityPauling": 1.83,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.874,
+   "meltingPointK": 1811.0,
+   "boilingPointK": 3134.0,
+   "oxidationStates": [
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 7.902,
+   "electronAffinityEv": 0.163,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 194.0
   },
   {
    "atomicNumber": 27,
@@ -400,7 +698,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d7 4s2",
    "electronegativityPauling": 1.88,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 8.86,
+   "meltingPointK": 1768.0,
+   "boilingPointK": 3200.0,
+   "oxidationStates": [
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 7.881,
+   "electronAffinityEv": 0.661,
+   "yearDiscovered": "1735",
+   "vanDerWaalsRadiusPm": 192.0
   },
   {
    "atomicNumber": 28,
@@ -414,7 +723,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d8 4s2",
    "electronegativityPauling": 1.91,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 8.912,
+   "meltingPointK": 1728.0,
+   "boilingPointK": 3186.0,
+   "oxidationStates": [
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 7.64,
+   "electronAffinityEv": 1.156,
+   "yearDiscovered": "1751",
+   "vanDerWaalsRadiusPm": 163.0
   },
   {
    "atomicNumber": 29,
@@ -428,7 +748,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d10 4s1",
    "electronegativityPauling": 1.9,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 8.933,
+   "meltingPointK": 1357.77,
+   "boilingPointK": 2835.0,
+   "oxidationStates": [
+    2,
+    1
+   ],
+   "ionizationEnergyEv": 7.726,
+   "electronAffinityEv": 1.228,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 140.0
   },
   {
    "atomicNumber": 30,
@@ -442,7 +773,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d10 4s2",
    "electronegativityPauling": 1.65,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.134,
+   "meltingPointK": 692.68,
+   "boilingPointK": 1180.0,
+   "oxidationStates": [
+    2
+   ],
+   "ionizationEnergyEv": 9.394,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1746",
+   "vanDerWaalsRadiusPm": 139.0
   },
   {
    "atomicNumber": 31,
@@ -456,7 +797,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d10 4s2 4p1",
    "electronegativityPauling": 1.81,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 5.91,
+   "meltingPointK": 302.91,
+   "boilingPointK": 2477.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.999,
+   "electronAffinityEv": 0.3,
+   "yearDiscovered": "1875",
+   "vanDerWaalsRadiusPm": 187.0
   },
   {
    "atomicNumber": 32,
@@ -470,7 +821,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d10 4s2 4p2",
    "electronegativityPauling": 2.01,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 5.323,
+   "meltingPointK": 1211.4,
+   "boilingPointK": 3106.0,
+   "oxidationStates": [
+    4,
+    2
+   ],
+   "ionizationEnergyEv": 7.9,
+   "electronAffinityEv": 1.35,
+   "yearDiscovered": "1886",
+   "vanDerWaalsRadiusPm": 211.0
   },
   {
    "atomicNumber": 33,
@@ -484,7 +846,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d10 4s2 4p3",
    "electronegativityPauling": 2.18,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 5.776,
+   "meltingPointK": 1090.0,
+   "boilingPointK": 887.0,
+   "oxidationStates": [
+    5,
+    3,
+    -3
+   ],
+   "ionizationEnergyEv": 9.815,
+   "electronAffinityEv": 0.81,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 185.0
   },
   {
    "atomicNumber": 34,
@@ -498,7 +872,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Ar] 3d10 4s2 4p4",
    "electronegativityPauling": 2.55,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 4.809,
+   "meltingPointK": 493.65,
+   "boilingPointK": 958.0,
+   "oxidationStates": [
+    6,
+    4,
+    -2
+   ],
+   "ionizationEnergyEv": 9.752,
+   "electronAffinityEv": 2.021,
+   "yearDiscovered": "1817",
+   "vanDerWaalsRadiusPm": 190.0
   },
   {
    "atomicNumber": 35,
@@ -512,7 +898,19 @@
    "standardState": "liquid",
    "electronConfiguration": "[Ar] 3d10 4s2 4p5",
    "electronegativityPauling": 2.96,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 3.11,
+   "meltingPointK": 265.95,
+   "boilingPointK": 331.95,
+   "oxidationStates": [
+    5,
+    1,
+    -1
+   ],
+   "ionizationEnergyEv": 11.814,
+   "electronAffinityEv": 3.365,
+   "yearDiscovered": "1826",
+   "vanDerWaalsRadiusPm": 183.0
   },
   {
    "atomicNumber": 36,
@@ -526,7 +924,17 @@
    "standardState": "gas",
    "electronConfiguration": "[Ar] 3d10 4s2 4p6",
    "electronegativityPauling": 3.0,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.003733,
+   "meltingPointK": 115.79,
+   "boilingPointK": 119.93,
+   "oxidationStates": [
+    0
+   ],
+   "ionizationEnergyEv": 14.0,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1898",
+   "vanDerWaalsRadiusPm": 202.0
   },
   {
    "atomicNumber": 37,
@@ -540,7 +948,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 5s1",
    "electronegativityPauling": 0.82,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 1.53,
+   "meltingPointK": 312.46,
+   "boilingPointK": 961.0,
+   "oxidationStates": [
+    1
+   ],
+   "ionizationEnergyEv": 4.177,
+   "electronAffinityEv": 0.468,
+   "yearDiscovered": "1861",
+   "vanDerWaalsRadiusPm": 303.0
   },
   {
    "atomicNumber": 38,
@@ -554,7 +972,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 5s2",
    "electronegativityPauling": 0.95,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 2.64,
+   "meltingPointK": 1050.0,
+   "boilingPointK": 1655.0,
+   "oxidationStates": [
+    2
+   ],
+   "ionizationEnergyEv": 5.695,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1790",
+   "vanDerWaalsRadiusPm": 249.0
   },
   {
    "atomicNumber": 39,
@@ -568,7 +996,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d1 5s2",
    "electronegativityPauling": 1.22,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 4.47,
+   "meltingPointK": 1795.0,
+   "boilingPointK": 3618.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.217,
+   "electronAffinityEv": 0.307,
+   "yearDiscovered": "1794",
+   "vanDerWaalsRadiusPm": 219.0
   },
   {
    "atomicNumber": 40,
@@ -582,7 +1020,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d2 5s2",
    "electronegativityPauling": 1.33,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 6.52,
+   "meltingPointK": 2128.0,
+   "boilingPointK": 4682.0,
+   "oxidationStates": [
+    4
+   ],
+   "ionizationEnergyEv": 6.634,
+   "electronAffinityEv": 0.426,
+   "yearDiscovered": "1789",
+   "vanDerWaalsRadiusPm": 186.0
   },
   {
    "atomicNumber": 41,
@@ -596,7 +1044,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d4 5s1",
    "electronegativityPauling": 1.6,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 8.57,
+   "meltingPointK": 2750.0,
+   "boilingPointK": 5017.0,
+   "oxidationStates": [
+    5,
+    3
+   ],
+   "ionizationEnergyEv": 6.759,
+   "electronAffinityEv": 0.893,
+   "yearDiscovered": "1801",
+   "vanDerWaalsRadiusPm": 207.0
   },
   {
    "atomicNumber": 42,
@@ -610,7 +1069,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d5 5s1",
    "electronegativityPauling": 2.16,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 10.2,
+   "meltingPointK": 2896.0,
+   "boilingPointK": 4912.0,
+   "oxidationStates": [
+    6
+   ],
+   "ionizationEnergyEv": 7.092,
+   "electronAffinityEv": 0.746,
+   "yearDiscovered": "1778",
+   "vanDerWaalsRadiusPm": 209.0
   },
   {
    "atomicNumber": 43,
@@ -624,7 +1093,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d5 5s2",
    "electronegativityPauling": 1.9,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 11.0,
+   "meltingPointK": 2430.0,
+   "boilingPointK": 4538.0,
+   "oxidationStates": [
+    7,
+    6,
+    4
+   ],
+   "ionizationEnergyEv": 7.28,
+   "electronAffinityEv": 0.55,
+   "yearDiscovered": "1937",
+   "vanDerWaalsRadiusPm": 209.0
   },
   {
    "atomicNumber": 44,
@@ -638,7 +1119,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d7 5s1",
    "electronegativityPauling": 2.2,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 12.1,
+   "meltingPointK": 2607.0,
+   "boilingPointK": 4423.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 7.361,
+   "electronAffinityEv": 1.05,
+   "yearDiscovered": "1827",
+   "vanDerWaalsRadiusPm": 207.0
   },
   {
    "atomicNumber": 45,
@@ -652,7 +1143,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d8 5s1",
    "electronegativityPauling": 2.28,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 12.4,
+   "meltingPointK": 2237.0,
+   "boilingPointK": 3968.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 7.459,
+   "electronAffinityEv": 1.137,
+   "yearDiscovered": "1803",
+   "vanDerWaalsRadiusPm": 195.0
   },
   {
    "atomicNumber": 46,
@@ -666,7 +1167,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d10",
    "electronegativityPauling": 2.2,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 12.0,
+   "meltingPointK": 1828.05,
+   "boilingPointK": 3236.0,
+   "oxidationStates": [
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 8.337,
+   "electronAffinityEv": 0.557,
+   "yearDiscovered": "1803",
+   "vanDerWaalsRadiusPm": 202.0
   },
   {
    "atomicNumber": 47,
@@ -680,7 +1192,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d10 5s1",
    "electronegativityPauling": 1.93,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 10.501,
+   "meltingPointK": 1234.93,
+   "boilingPointK": 2435.0,
+   "oxidationStates": [
+    1
+   ],
+   "ionizationEnergyEv": 7.576,
+   "electronAffinityEv": 1.302,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 172.0
   },
   {
    "atomicNumber": 48,
@@ -694,7 +1216,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d10 5s2",
    "electronegativityPauling": 1.69,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 8.69,
+   "meltingPointK": 594.22,
+   "boilingPointK": 1040.0,
+   "oxidationStates": [
+    2
+   ],
+   "ionizationEnergyEv": 8.994,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1817",
+   "vanDerWaalsRadiusPm": 158.0
   },
   {
    "atomicNumber": 49,
@@ -708,7 +1240,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d10 5s2 5p1",
    "electronegativityPauling": 1.78,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.31,
+   "meltingPointK": 429.75,
+   "boilingPointK": 2345.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.786,
+   "electronAffinityEv": 0.3,
+   "yearDiscovered": "1863",
+   "vanDerWaalsRadiusPm": 193.0
   },
   {
    "atomicNumber": 50,
@@ -722,7 +1264,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d10 5s2 5p2",
    "electronegativityPauling": 1.96,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.287,
+   "meltingPointK": 505.08,
+   "boilingPointK": 2875.0,
+   "oxidationStates": [
+    4,
+    2
+   ],
+   "ionizationEnergyEv": 7.344,
+   "electronAffinityEv": 1.2,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 217.0
   },
   {
    "atomicNumber": 51,
@@ -736,7 +1289,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d10 5s2 5p3",
    "electronegativityPauling": 2.05,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 6.685,
+   "meltingPointK": 903.78,
+   "boilingPointK": 1860.0,
+   "oxidationStates": [
+    5,
+    3,
+    -3
+   ],
+   "ionizationEnergyEv": 8.64,
+   "electronAffinityEv": 1.07,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 206.0
   },
   {
    "atomicNumber": 52,
@@ -750,7 +1315,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d10 5s2 5p4",
    "electronegativityPauling": 2.1,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 6.232,
+   "meltingPointK": 722.66,
+   "boilingPointK": 1261.0,
+   "oxidationStates": [
+    6,
+    4,
+    -2
+   ],
+   "ionizationEnergyEv": 9.01,
+   "electronAffinityEv": 1.971,
+   "yearDiscovered": "1782",
+   "vanDerWaalsRadiusPm": 206.0
   },
   {
    "atomicNumber": 53,
@@ -764,7 +1341,20 @@
    "standardState": "solid",
    "electronConfiguration": "[Kr] 4d10 5s2 5p5",
    "electronegativityPauling": 2.66,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 4.93,
+   "meltingPointK": 386.85,
+   "boilingPointK": 457.55,
+   "oxidationStates": [
+    7,
+    5,
+    1,
+    -1
+   ],
+   "ionizationEnergyEv": 10.451,
+   "electronAffinityEv": 3.059,
+   "yearDiscovered": "1811",
+   "vanDerWaalsRadiusPm": 198.0
   },
   {
    "atomicNumber": 54,
@@ -778,7 +1368,17 @@
    "standardState": "gas",
    "electronConfiguration": "[Kr] 4d10 5s2 5p6",
    "electronegativityPauling": 2.6,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.005887,
+   "meltingPointK": 161.36,
+   "boilingPointK": 165.03,
+   "oxidationStates": [
+    0
+   ],
+   "ionizationEnergyEv": 12.13,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1898",
+   "vanDerWaalsRadiusPm": 216.0
   },
   {
    "atomicNumber": 55,
@@ -792,7 +1392,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 6s1",
    "electronegativityPauling": 0.79,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 1.93,
+   "meltingPointK": 301.59,
+   "boilingPointK": 944.0,
+   "oxidationStates": [
+    1
+   ],
+   "ionizationEnergyEv": 3.894,
+   "electronAffinityEv": 0.472,
+   "yearDiscovered": "1860",
+   "vanDerWaalsRadiusPm": 343.0
   },
   {
    "atomicNumber": 56,
@@ -806,7 +1416,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 6s2",
    "electronegativityPauling": 0.89,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 3.62,
+   "meltingPointK": 1000.0,
+   "boilingPointK": 2170.0,
+   "oxidationStates": [
+    2
+   ],
+   "ionizationEnergyEv": 5.212,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1808",
+   "vanDerWaalsRadiusPm": 268.0
   },
   {
    "atomicNumber": 57,
@@ -820,7 +1440,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 5d1 6s2",
    "electronegativityPauling": 1.1,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 6.15,
+   "meltingPointK": 1191.0,
+   "boilingPointK": 3737.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.577,
+   "electronAffinityEv": 0.5,
+   "yearDiscovered": "1839",
+   "vanDerWaalsRadiusPm": 240.0
   },
   {
    "atomicNumber": 58,
@@ -834,7 +1464,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f1 5d1 6s2",
    "electronegativityPauling": 1.12,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 6.77,
+   "meltingPointK": 1071.0,
+   "boilingPointK": 3697.0,
+   "oxidationStates": [
+    4,
+    3
+   ],
+   "ionizationEnergyEv": 5.539,
+   "electronAffinityEv": 0.5,
+   "yearDiscovered": "1803",
+   "vanDerWaalsRadiusPm": 235.0
   },
   {
    "atomicNumber": 59,
@@ -848,7 +1489,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f3 6s2",
    "electronegativityPauling": 1.13,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 6.77,
+   "meltingPointK": 1204.0,
+   "boilingPointK": 3793.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.464,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1885",
+   "vanDerWaalsRadiusPm": 239.0
   },
   {
    "atomicNumber": 60,
@@ -862,7 +1513,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f4 6s2",
    "electronegativityPauling": 1.14,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.01,
+   "meltingPointK": 1294.0,
+   "boilingPointK": 3347.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.525,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1885",
+   "vanDerWaalsRadiusPm": 229.0
   },
   {
    "atomicNumber": 61,
@@ -876,7 +1537,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f5 6s2",
    "electronegativityPauling": null,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.26,
+   "meltingPointK": 1315.0,
+   "boilingPointK": 3273.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.55,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1945",
+   "vanDerWaalsRadiusPm": 236.0
   },
   {
    "atomicNumber": 62,
@@ -890,7 +1561,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f6 6s2",
    "electronegativityPauling": 1.17,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.52,
+   "meltingPointK": 1347.0,
+   "boilingPointK": 2067.0,
+   "oxidationStates": [
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 5.644,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1879",
+   "vanDerWaalsRadiusPm": 229.0
   },
   {
    "atomicNumber": 63,
@@ -904,7 +1586,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f7 6s2",
    "electronegativityPauling": null,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 5.24,
+   "meltingPointK": 1095.0,
+   "boilingPointK": 1802.0,
+   "oxidationStates": [
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 5.67,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1901",
+   "vanDerWaalsRadiusPm": 233.0
   },
   {
    "atomicNumber": 64,
@@ -918,7 +1611,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f7 5d1 6s2",
    "electronegativityPauling": 1.2,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.9,
+   "meltingPointK": 1586.0,
+   "boilingPointK": 3546.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.15,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1880",
+   "vanDerWaalsRadiusPm": 237.0
   },
   {
    "atomicNumber": 65,
@@ -932,7 +1635,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f9 6s2",
    "electronegativityPauling": null,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 8.23,
+   "meltingPointK": 1629.0,
+   "boilingPointK": 3503.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.864,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1843",
+   "vanDerWaalsRadiusPm": 221.0
   },
   {
    "atomicNumber": 66,
@@ -946,7 +1659,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f10 6s2",
    "electronegativityPauling": 1.22,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 8.55,
+   "meltingPointK": 1685.0,
+   "boilingPointK": 2840.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.939,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1886",
+   "vanDerWaalsRadiusPm": 229.0
   },
   {
    "atomicNumber": 67,
@@ -960,7 +1683,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f11 6s2",
    "electronegativityPauling": 1.23,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 8.8,
+   "meltingPointK": 1747.0,
+   "boilingPointK": 2973.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.022,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1878",
+   "vanDerWaalsRadiusPm": 216.0
   },
   {
    "atomicNumber": 68,
@@ -974,7 +1707,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f12 6s2",
    "electronegativityPauling": 1.24,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 9.07,
+   "meltingPointK": 1802.0,
+   "boilingPointK": 3141.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.108,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1843",
+   "vanDerWaalsRadiusPm": 235.0
   },
   {
    "atomicNumber": 69,
@@ -988,7 +1731,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f13 6s2",
    "electronegativityPauling": 1.25,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 9.32,
+   "meltingPointK": 1818.0,
+   "boilingPointK": 2223.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.184,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1879",
+   "vanDerWaalsRadiusPm": 227.0
   },
   {
    "atomicNumber": 70,
@@ -1002,7 +1755,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 6s2",
    "electronegativityPauling": null,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 6.9,
+   "meltingPointK": 1092.0,
+   "boilingPointK": 1469.0,
+   "oxidationStates": [
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 6.254,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1878",
+   "vanDerWaalsRadiusPm": 242.0
   },
   {
    "atomicNumber": 71,
@@ -1016,7 +1780,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d1 6s2",
    "electronegativityPauling": 1.27,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 9.84,
+   "meltingPointK": 1936.0,
+   "boilingPointK": 3675.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.426,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1907",
+   "vanDerWaalsRadiusPm": 221.0
   },
   {
    "atomicNumber": 72,
@@ -1030,7 +1804,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d2 6s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 13.3,
+   "meltingPointK": 2506.0,
+   "boilingPointK": 4876.0,
+   "oxidationStates": [
+    4
+   ],
+   "ionizationEnergyEv": 6.825,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1923",
+   "vanDerWaalsRadiusPm": 212.0
   },
   {
    "atomicNumber": 73,
@@ -1044,7 +1828,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d3 6s2",
    "electronegativityPauling": 1.5,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 16.4,
+   "meltingPointK": 3290.0,
+   "boilingPointK": 5731.0,
+   "oxidationStates": [
+    5
+   ],
+   "ionizationEnergyEv": 7.89,
+   "electronAffinityEv": 0.322,
+   "yearDiscovered": "1802",
+   "vanDerWaalsRadiusPm": 217.0
   },
   {
    "atomicNumber": 74,
@@ -1058,7 +1852,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d4 6s2",
    "electronegativityPauling": 2.36,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 19.3,
+   "meltingPointK": 3695.0,
+   "boilingPointK": 5828.0,
+   "oxidationStates": [
+    6
+   ],
+   "ionizationEnergyEv": 7.98,
+   "electronAffinityEv": 0.815,
+   "yearDiscovered": "1783",
+   "vanDerWaalsRadiusPm": 210.0
   },
   {
    "atomicNumber": 75,
@@ -1072,7 +1876,19 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d5 6s2",
    "electronegativityPauling": 1.9,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 20.8,
+   "meltingPointK": 3459.0,
+   "boilingPointK": 5869.0,
+   "oxidationStates": [
+    7,
+    6,
+    4
+   ],
+   "ionizationEnergyEv": 7.88,
+   "electronAffinityEv": 0.15,
+   "yearDiscovered": "1925",
+   "vanDerWaalsRadiusPm": 217.0
   },
   {
    "atomicNumber": 76,
@@ -1086,7 +1902,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d6 6s2",
    "electronegativityPauling": 2.2,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 22.57,
+   "meltingPointK": 3306.0,
+   "boilingPointK": 5285.0,
+   "oxidationStates": [
+    4,
+    3
+   ],
+   "ionizationEnergyEv": 8.7,
+   "electronAffinityEv": 1.1,
+   "yearDiscovered": "1803",
+   "vanDerWaalsRadiusPm": 216.0
   },
   {
    "atomicNumber": 77,
@@ -1100,7 +1927,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d7 6s2",
    "electronegativityPauling": 2.2,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 22.42,
+   "meltingPointK": 2719.0,
+   "boilingPointK": 4701.0,
+   "oxidationStates": [
+    4,
+    3
+   ],
+   "ionizationEnergyEv": 9.1,
+   "electronAffinityEv": 1.565,
+   "yearDiscovered": "1803",
+   "vanDerWaalsRadiusPm": 202.0
   },
   {
    "atomicNumber": 78,
@@ -1114,7 +1952,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d9 6s1",
    "electronegativityPauling": 2.28,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 21.46,
+   "meltingPointK": 2041.55,
+   "boilingPointK": 4098.0,
+   "oxidationStates": [
+    4,
+    2
+   ],
+   "ionizationEnergyEv": 9.0,
+   "electronAffinityEv": 2.128,
+   "yearDiscovered": "1735",
+   "vanDerWaalsRadiusPm": 209.0
   },
   {
    "atomicNumber": 79,
@@ -1128,7 +1977,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d10 6s1",
    "electronegativityPauling": 2.54,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 19.282,
+   "meltingPointK": 1337.33,
+   "boilingPointK": 3129.0,
+   "oxidationStates": [
+    3,
+    1
+   ],
+   "ionizationEnergyEv": 9.226,
+   "electronAffinityEv": 2.309,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 166.0
   },
   {
    "atomicNumber": 80,
@@ -1142,7 +2002,18 @@
    "standardState": "liquid",
    "electronConfiguration": "[Xe] 4f14 5d10 6s2",
    "electronegativityPauling": 2.0,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 13.5336,
+   "meltingPointK": 234.32,
+   "boilingPointK": 629.88,
+   "oxidationStates": [
+    2,
+    1
+   ],
+   "ionizationEnergyEv": 10.438,
+   "electronAffinityEv": null,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 209.0
   },
   {
    "atomicNumber": 81,
@@ -1156,7 +2027,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p1",
    "electronegativityPauling": 1.62,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 11.8,
+   "meltingPointK": 577.0,
+   "boilingPointK": 1746.0,
+   "oxidationStates": [
+    3,
+    1
+   ],
+   "ionizationEnergyEv": 6.108,
+   "electronAffinityEv": 0.2,
+   "yearDiscovered": "1861",
+   "vanDerWaalsRadiusPm": 196.0
   },
   {
    "atomicNumber": 82,
@@ -1170,7 +2052,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p2",
    "electronegativityPauling": 2.33,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 11.342,
+   "meltingPointK": 600.61,
+   "boilingPointK": 2022.0,
+   "oxidationStates": [
+    4,
+    2
+   ],
+   "ionizationEnergyEv": 7.417,
+   "electronAffinityEv": 0.36,
+   "yearDiscovered": "ancient",
+   "vanDerWaalsRadiusPm": 202.0
   },
   {
    "atomicNumber": 83,
@@ -1184,7 +2077,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p3",
    "electronegativityPauling": 2.02,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 9.807,
+   "meltingPointK": 544.55,
+   "boilingPointK": 1837.0,
+   "oxidationStates": [
+    5,
+    3
+   ],
+   "ionizationEnergyEv": 7.289,
+   "electronAffinityEv": 0.946,
+   "yearDiscovered": "1753",
+   "vanDerWaalsRadiusPm": 207.0
   },
   {
    "atomicNumber": 84,
@@ -1198,7 +2102,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p4",
    "electronegativityPauling": 2.0,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 9.32,
+   "meltingPointK": 527.0,
+   "boilingPointK": 1235.0,
+   "oxidationStates": [
+    4,
+    2
+   ],
+   "ionizationEnergyEv": 8.417,
+   "electronAffinityEv": 1.9,
+   "yearDiscovered": "1898",
+   "vanDerWaalsRadiusPm": 197.0
   },
   {
    "atomicNumber": 85,
@@ -1212,7 +2127,21 @@
    "standardState": "solid",
    "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p5",
    "electronegativityPauling": 2.2,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 7.0,
+   "meltingPointK": 575.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    7,
+    5,
+    3,
+    1,
+    -1
+   ],
+   "ionizationEnergyEv": 9.5,
+   "electronAffinityEv": 2.8,
+   "yearDiscovered": "1940",
+   "vanDerWaalsRadiusPm": 202.0
   },
   {
    "atomicNumber": 86,
@@ -1226,7 +2155,17 @@
    "standardState": "gas",
    "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p6",
    "electronegativityPauling": null,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 0.00973,
+   "meltingPointK": 202.0,
+   "boilingPointK": 211.45,
+   "oxidationStates": [
+    0
+   ],
+   "ionizationEnergyEv": 10.745,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1900",
+   "vanDerWaalsRadiusPm": 220.0
   },
   {
    "atomicNumber": 87,
@@ -1240,7 +2179,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 7s1",
    "electronegativityPauling": 0.7,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": null,
+   "meltingPointK": 300.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    1
+   ],
+   "ionizationEnergyEv": 3.9,
+   "electronAffinityEv": 0.47,
+   "yearDiscovered": "1939",
+   "vanDerWaalsRadiusPm": 348.0
   },
   {
    "atomicNumber": 88,
@@ -1254,7 +2203,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 7s2",
    "electronegativityPauling": 0.9,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 5.0,
+   "meltingPointK": 973.0,
+   "boilingPointK": 1413.0,
+   "oxidationStates": [
+    2
+   ],
+   "ionizationEnergyEv": 5.279,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1898",
+   "vanDerWaalsRadiusPm": 283.0
   },
   {
    "atomicNumber": 89,
@@ -1268,7 +2227,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 6d1 7s2",
    "electronegativityPauling": 1.1,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 10.07,
+   "meltingPointK": 1324.0,
+   "boilingPointK": 3471.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 5.17,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1899",
+   "vanDerWaalsRadiusPm": 260.0
   },
   {
    "atomicNumber": 90,
@@ -1282,7 +2251,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 6d2 7s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 11.72,
+   "meltingPointK": 2023.0,
+   "boilingPointK": 5061.0,
+   "oxidationStates": [
+    4
+   ],
+   "ionizationEnergyEv": 6.08,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1828",
+   "vanDerWaalsRadiusPm": 237.0
   },
   {
    "atomicNumber": 91,
@@ -1296,7 +2275,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 5f2 6d1 7s2",
    "electronegativityPauling": 1.5,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 15.37,
+   "meltingPointK": 1845.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    5,
+    4
+   ],
+   "ionizationEnergyEv": 5.89,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1913",
+   "vanDerWaalsRadiusPm": 243.0
   },
   {
    "atomicNumber": 92,
@@ -1310,7 +2300,20 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 5f3 6d1 7s2",
    "electronegativityPauling": 1.38,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 18.95,
+   "meltingPointK": 1408.0,
+   "boilingPointK": 4404.0,
+   "oxidationStates": [
+    6,
+    5,
+    4,
+    3
+   ],
+   "ionizationEnergyEv": 6.194,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1789",
+   "vanDerWaalsRadiusPm": 240.0
   },
   {
    "atomicNumber": 93,
@@ -1324,7 +2327,20 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 5f4 6d1 7s2",
    "electronegativityPauling": 1.36,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 20.25,
+   "meltingPointK": 917.0,
+   "boilingPointK": 4175.0,
+   "oxidationStates": [
+    6,
+    5,
+    4,
+    3
+   ],
+   "ionizationEnergyEv": 6.266,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1940",
+   "vanDerWaalsRadiusPm": 221.0
   },
   {
    "atomicNumber": 94,
@@ -1338,7 +2354,20 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 5f6 7s2",
    "electronegativityPauling": 1.28,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 19.84,
+   "meltingPointK": 913.0,
+   "boilingPointK": 3501.0,
+   "oxidationStates": [
+    6,
+    5,
+    4,
+    3
+   ],
+   "ionizationEnergyEv": 6.06,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1940",
+   "vanDerWaalsRadiusPm": 243.0
   },
   {
    "atomicNumber": 95,
@@ -1352,7 +2381,20 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 5f7 7s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 13.69,
+   "meltingPointK": 1449.0,
+   "boilingPointK": 2284.0,
+   "oxidationStates": [
+    6,
+    5,
+    4,
+    3
+   ],
+   "ionizationEnergyEv": 5.993,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1944",
+   "vanDerWaalsRadiusPm": 244.0
   },
   {
    "atomicNumber": 96,
@@ -1366,7 +2408,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 5f7 6d1 7s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 13.51,
+   "meltingPointK": 1618.0,
+   "boilingPointK": 3400.0,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.02,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1944",
+   "vanDerWaalsRadiusPm": 245.0
   },
   {
    "atomicNumber": 97,
@@ -1380,7 +2432,18 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 5f9 7s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": 14.0,
+   "meltingPointK": 1323.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    4,
+    3
+   ],
+   "ionizationEnergyEv": 6.23,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1949",
+   "vanDerWaalsRadiusPm": 244.0
   },
   {
    "atomicNumber": 98,
@@ -1394,7 +2457,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 5f10 7s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": null,
+   "meltingPointK": 1173.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.3,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1950",
+   "vanDerWaalsRadiusPm": 245.0
   },
   {
    "atomicNumber": 99,
@@ -1408,7 +2481,17 @@
    "standardState": "solid",
    "electronConfiguration": "[Rn] 5f11 7s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": null,
+   "meltingPointK": 1133.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.42,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1952",
+   "vanDerWaalsRadiusPm": 245.0
   },
   {
    "atomicNumber": 100,
@@ -1422,7 +2505,17 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f12 7s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": null,
+   "meltingPointK": 1800.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": 6.5,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1952",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 101,
@@ -1436,7 +2529,18 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f13 7s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": null,
+   "meltingPointK": 1100.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 6.58,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1955",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 102,
@@ -1450,7 +2554,18 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 7s2",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": null,
+   "meltingPointK": 1100.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    3,
+    2
+   ],
+   "ionizationEnergyEv": 6.65,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1957",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 103,
@@ -1464,7 +2579,17 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 7s2 7p1",
    "electronegativityPauling": 1.3,
-   "predicted": false
+   "predicted": false,
+   "densityGPerCm3": null,
+   "meltingPointK": 1900.0,
+   "boilingPointK": null,
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1961",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 104,
@@ -1478,7 +2603,17 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d2 7s2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    4
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1964",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 105,
@@ -1492,7 +2627,19 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d3 7s2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    5,
+    4,
+    3
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1967",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 106,
@@ -1506,7 +2653,21 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d4 7s2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    6,
+    5,
+    4,
+    3,
+    0
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1974",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 107,
@@ -1520,7 +2681,20 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d5 7s2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    7,
+    5,
+    4,
+    3
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1976",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 108,
@@ -1534,7 +2708,22 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d6 7s2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    8,
+    6,
+    5,
+    4,
+    3,
+    2
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1984",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 109,
@@ -1548,7 +2737,22 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d7 7s2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    9,
+    8,
+    6,
+    4,
+    3,
+    1
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1982",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 110,
@@ -1562,7 +2766,21 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d8 7s2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    8,
+    6,
+    4,
+    2,
+    0
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1994",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 111,
@@ -1576,7 +2794,20 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d9 7s2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    5,
+    3,
+    1,
+    -1
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1994",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 112,
@@ -1590,7 +2821,19 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d10 7s2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    2,
+    1,
+    0
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1996",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 113,
@@ -1604,7 +2847,15 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p1",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "2004",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 114,
@@ -1618,7 +2869,21 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p2",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    6,
+    4,
+    2,
+    1,
+    0
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "1998",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 115,
@@ -1632,7 +2897,18 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p3",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    3,
+    1
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "2003",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 116,
@@ -1646,7 +2922,19 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p4",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    4,
+    2,
+    -2
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "2000",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 117,
@@ -1660,7 +2948,20 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p5",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    5,
+    3,
+    1,
+    -1
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "2010",
+   "vanDerWaalsRadiusPm": null
   },
   {
    "atomicNumber": 118,
@@ -1674,7 +2975,22 @@
    "standardState": "unknown",
    "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p6",
    "electronegativityPauling": null,
-   "predicted": true
+   "predicted": true,
+   "densityGPerCm3": null,
+   "meltingPointK": null,
+   "boilingPointK": null,
+   "oxidationStates": [
+    6,
+    4,
+    2,
+    1,
+    0,
+    -1
+   ],
+   "ionizationEnergyEv": null,
+   "electronAffinityEv": null,
+   "yearDiscovered": "2006",
+   "vanDerWaalsRadiusPm": null
   }
  ]
 }

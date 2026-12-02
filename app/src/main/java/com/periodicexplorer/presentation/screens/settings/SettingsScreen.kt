@@ -9,14 +9,17 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
@@ -44,9 +47,48 @@ fun SettingsScreen(viewModel: SettingsViewModel = hiltViewModel()) {
             ThemeOption(ThemeMode.DARK, R.string.settings_theme_dark, state.themeMode, viewModel::setThemeMode)
         }
 
+        SectionTitle(stringResource(R.string.settings_quiz))
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .heightIn(min = 56.dp)
+                .toggleable(
+                    value = state.quizTimerEnabled,
+                    onValueChange = viewModel::setQuizTimerEnabled,
+                    role = Role.Switch,
+                ),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.settings_timer))
+                Text(
+                    stringResource(R.string.settings_timer_description),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Switch(checked = state.quizTimerEnabled, onCheckedChange = null, modifier = Modifier.testTag("timer_switch"))
+        }
+
         SectionTitle(stringResource(R.string.settings_about))
         Text(stringResource(R.string.settings_version, BuildConfig.VERSION_NAME))
         Text(stringResource(R.string.settings_data_version, state.dataVersion))
+        Text(stringResource(R.string.settings_offline_note), modifier = Modifier.padding(top = 8.dp))
+
+        SectionTitle(stringResource(R.string.settings_sources))
+        Text(stringResource(R.string.settings_sources_text))
+        listOf(
+            "IUPAC CIAAW" to "https://www.ciaaw.org/abridged-atomic-weights.htm",
+            "NIST Atomic Spectra Database" to "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
+            "PubChem Periodic Table" to "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+        ).forEach { (name, url) ->
+            Text(
+                "$name — $url",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(top = 4.dp),
+            )
+        }
     }
 }
 

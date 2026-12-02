@@ -2,358 +2,1184 @@
  "locale": "en",
  "elements": {
   "1": {
-   "name": "Hydrogen"
+   "name": "Hydrogen",
+   "appearance": "Colorless, odorless and highly flammable gas.",
+   "uses": "Making ammonia for fertilizers, refining petroleum and as a clean fuel in fuel cells.",
+   "occurrence": "The most abundant element in the universe; on Earth it is mostly bound in water and organic compounds.",
+   "industry": "Hydrogen is central to the chemical industry, especially the Haber-Bosch process that produces ammonia.",
+   "natureAndLife": "Present in water and in every organic molecule; stars like the Sun shine by fusing hydrogen into helium.",
+   "curiosity": "Its name comes from Greek words meaning \"water former\", because it burns in air to form water.",
+   "everyday": "It is part of the water we drink and of the fats, sugars and proteins in our food."
   },
   "2": {
-   "name": "Helium"
+   "name": "Helium",
+   "appearance": "Colorless, odorless, inert gas.",
+   "uses": "Cooling the superconducting magnets of MRI scanners, filling balloons and as a protective gas in welding.",
+   "occurrence": "Second most abundant element in the universe; on Earth it is extracted from natural gas deposits.",
+   "industry": "Liquid helium is essential for cryogenics and research at very low temperatures.",
+   "natureAndLife": "Formed in stars and, on Earth, by the radioactive decay of uranium and thorium in rocks.",
+   "curiosity": "It was detected in the Sun's spectrum in 1868, before being found on Earth; its name comes from \"helios\", Greek for Sun.",
+   "everyday": "It makes party balloons float because it is much lighter than air."
   },
   "3": {
-   "name": "Lithium"
+   "name": "Lithium",
+   "appearance": "Soft, silvery-white metal, the lightest of all metals.",
+   "uses": "Rechargeable lithium-ion batteries, heat-resistant glass and ceramics, and medicines for bipolar disorder.",
+   "occurrence": "Found in minerals such as spodumene and in salt brines, such as those in South American salt flats.",
+   "industry": "Demand has grown with electric vehicles and portable electronics.",
+   "natureAndLife": "Present in trace amounts in water and living organisms; it has no known essential role in the human body.",
+   "curiosity": "It is so light that it floats on water, although it reacts with it.",
+   "everyday": "It powers mobile phones, laptops and electric cars through lithium-ion batteries."
   },
   "4": {
-   "name": "Beryllium"
+   "name": "Beryllium",
+   "appearance": "Hard, light, steel-gray metal.",
+   "uses": "Light, stiff alloys for aerospace, X-ray windows and copper-beryllium springs and contacts.",
+   "occurrence": "Found mainly in the minerals beryl and bertrandite.",
+   "industry": "Used where low weight, stiffness and heat stability are needed, such as satellites and telescopes.",
+   "natureAndLife": "Its compounds are toxic when inhaled as dust and it has no biological role.",
+   "curiosity": "Emeralds and aquamarines are varieties of beryl, a beryllium mineral.",
+   "everyday": "The primary mirrors of the James Webb Space Telescope are made of gold-coated beryllium."
   },
   "5": {
-   "name": "Boron"
+   "name": "Boron",
+   "appearance": "Hard, black or dark-brown metalloid.",
+   "uses": "Borosilicate glass, fiberglass insulation, detergents and neutron-absorbing rods in nuclear reactors.",
+   "occurrence": "Obtained mainly from borate minerals such as borax, found in dry lake beds.",
+   "industry": "Boron compounds are used in glass, ceramics, agriculture and strong permanent magnets (NdFeB).",
+   "natureAndLife": "It is an essential micronutrient for plants.",
+   "curiosity": "Boron nitride can form crystals almost as hard as diamond.",
+   "everyday": "Heat-resistant kitchen glassware is often borosilicate glass."
   },
   "6": {
-   "name": "Carbon"
+   "name": "Carbon",
+   "appearance": "Nonmetal found as black graphite, transparent diamond and other forms.",
+   "uses": "Fuels, steelmaking, plastics, carbon fiber, pencils (graphite) and cutting tools (diamond).",
+   "occurrence": "Found in coal, oil, natural gas, limestone, the atmosphere as CO₂ and in all living things.",
+   "industry": "The basis of the petrochemical industry and of most materials made from polymers.",
+   "natureAndLife": "Every organic molecule is built on a carbon skeleton, making it the backbone of life.",
+   "curiosity": "Diamond and graphite are both pure carbon; only the arrangement of the atoms differs.",
+   "everyday": "Pencil \"lead\" is actually graphite mixed with clay."
   },
   "7": {
-   "name": "Nitrogen"
+   "name": "Nitrogen",
+   "appearance": "Colorless, odorless and fairly unreactive gas.",
+   "uses": "Fertilizers (via ammonia), explosives, food packaging and liquid nitrogen for freezing.",
+   "occurrence": "Makes up about 78% of Earth's atmosphere.",
+   "industry": "Large amounts are used to make ammonia and as an inert gas in the chemical and electronics industries.",
+   "natureAndLife": "An essential part of proteins and DNA; bacteria and lightning convert it into forms plants can use.",
+   "curiosity": "Liquid nitrogen boils at about −196 °C.",
+   "everyday": "Bags of chips are filled with nitrogen to keep the food fresh and protected."
   },
   "8": {
-   "name": "Oxygen"
+   "name": "Oxygen",
+   "appearance": "Colorless, odorless gas; pale blue as a liquid.",
+   "uses": "Medical oxygen, steelmaking, welding and water treatment.",
+   "occurrence": "About 21% of the atmosphere; the most abundant element in Earth's crust, bound in rocks and water.",
+   "industry": "Used in large volumes in steel production and in chemical processes.",
+   "natureAndLife": "Needed for cellular respiration in most living things; produced by photosynthesis.",
+   "curiosity": "Ozone (O₃), a form of oxygen in the upper atmosphere, absorbs much of the Sun's ultraviolet radiation.",
+   "everyday": "Every breath we take brings oxygen to our cells."
   },
   "9": {
-   "name": "Fluorine"
+   "name": "Fluorine",
+   "appearance": "Pale yellow gas, extremely reactive.",
+   "uses": "Fluoride in toothpaste, nonstick coatings (PTFE), refrigerants and uranium enrichment.",
+   "occurrence": "Found in minerals such as fluorite (calcium fluoride).",
+   "industry": "Fluorine chemicals are used in plastics, medicines and semiconductor manufacturing.",
+   "natureAndLife": "Fluoride helps strengthen tooth enamel.",
+   "curiosity": "It is the most electronegative element of all.",
+   "everyday": "Nonstick frying pans are often coated with PTFE, a fluorine polymer."
   },
   "10": {
-   "name": "Neon"
+   "name": "Neon",
+   "appearance": "Colorless, odorless, inert gas that glows red-orange in a discharge tube.",
+   "uses": "Neon signs, indicator lamps, high-voltage indicators and some lasers.",
+   "occurrence": "Present in small amounts in the atmosphere, from which it is extracted.",
+   "industry": "Obtained as a by-product of separating liquid air.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Only the red-orange signs actually glow because of neon; other colors use other gases or coatings.",
+   "everyday": "Classic bright shop signs are called \"neon signs\" because of this gas."
   },
   "11": {
-   "name": "Sodium"
+   "name": "Sodium",
+   "appearance": "Soft, silvery metal that can be cut with a knife.",
+   "uses": "Table salt (sodium chloride), baking soda, soap, glass and sodium-vapor street lamps.",
+   "occurrence": "Found in seawater and in salt deposits; never free in nature because it is very reactive.",
+   "industry": "Sodium compounds such as caustic soda and sodium carbonate are basic raw materials for industry.",
+   "natureAndLife": "Essential for nerve signals and for controlling water balance in the body.",
+   "curiosity": "The metal reacts violently with water, releasing hydrogen.",
+   "everyday": "Table salt is about 40% sodium by mass."
   },
   "12": {
-   "name": "Magnesium"
+   "name": "Magnesium",
+   "appearance": "Light, shiny, silvery-white metal.",
+   "uses": "Light alloys for cars, aircraft and electronics, fireworks and antacids.",
+   "occurrence": "Found in minerals such as dolomite and magnesite, and dissolved in seawater.",
+   "industry": "Magnesium alloys reduce the weight of vehicles and devices.",
+   "natureAndLife": "At the center of chlorophyll and needed for hundreds of enzymes in the human body.",
+   "curiosity": "It burns with a very bright white flame.",
+   "everyday": "Milk of magnesia, used against heartburn, is magnesium hydroxide."
   },
   "13": {
-   "name": "Aluminium"
+   "name": "Aluminium",
+   "appearance": "Light, silvery-white metal that resists corrosion.",
+   "uses": "Cans, foil, window frames, aircraft, power lines and cookware.",
+   "occurrence": "The most abundant metal in Earth's crust, obtained from bauxite ore.",
+   "industry": "Produced by electrolysis, which uses a lot of electricity; recycling saves most of that energy.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "In the 19th century aluminium was more valuable than gold, until cheap electrolysis was invented.",
+   "everyday": "Drink cans and kitchen foil are made of aluminium."
   },
   "14": {
-   "name": "Silicon"
+   "name": "Silicon",
+   "appearance": "Hard, brittle, gray metalloid with a metallic luster.",
+   "uses": "Computer chips, solar cells, glass, concrete and silicones.",
+   "occurrence": "Second most abundant element in Earth's crust, mainly as silica (sand, quartz) and silicates.",
+   "industry": "Ultrapure silicon is the foundation of the semiconductor industry.",
+   "natureAndLife": "Some organisms, such as diatoms and certain plants, use silica to build their structures.",
+   "curiosity": "Silicon Valley in California is named after the silicon used in chips.",
+   "everyday": "Window glass is made mostly from silica sand."
   },
   "15": {
-   "name": "Phosphorus"
+   "name": "Phosphorus",
+   "appearance": "Nonmetal that exists in several forms, mainly white (waxy) and red phosphorus.",
+   "uses": "Fertilizers, match strikers, detergents and food additives.",
+   "occurrence": "Found mainly in phosphate rocks.",
+   "industry": "Most mined phosphate is used to make agricultural fertilizers.",
+   "natureAndLife": "Part of DNA, ATP (the cell's energy molecule), bones and teeth.",
+   "curiosity": "White phosphorus glows in the dark when exposed to air, which gave the element its name (\"light bearer\").",
+   "everyday": "The striking strip on a matchbox contains red phosphorus."
   },
   "16": {
-   "name": "Sulfur"
+   "name": "Sulfur",
+   "appearance": "Bright yellow, brittle nonmetal.",
+   "uses": "Sulfuric acid, fertilizers, vulcanized rubber, gunpowder and fungicides.",
+   "occurrence": "Found near volcanoes and hot springs, in sulfide and sulfate minerals and in fossil fuels.",
+   "industry": "Sulfuric acid is one of the most produced chemicals in the world.",
+   "natureAndLife": "Part of some amino acids, such as cysteine and methionine.",
+   "curiosity": "The smell of rotten eggs comes from hydrogen sulfide, a sulfur compound.",
+   "everyday": "Car tires are made durable by vulcanizing rubber with sulfur."
   },
   "17": {
-   "name": "Chlorine"
+   "name": "Chlorine",
+   "appearance": "Yellow-green gas with a sharp, irritating smell.",
+   "uses": "Water disinfection, PVC plastic, bleach and many medicines.",
+   "occurrence": "Found mainly as chloride in seawater and salt deposits.",
+   "industry": "Produced by electrolysis of salt water together with caustic soda.",
+   "natureAndLife": "Chloride ions are essential for body fluids and for stomach acid.",
+   "curiosity": "Chlorination of drinking water greatly reduced diseases such as cholera and typhoid.",
+   "everyday": "Swimming-pool and household bleach products use chlorine compounds."
   },
   "18": {
-   "name": "Argon"
+   "name": "Argon",
+   "appearance": "Colorless, odorless, inert gas.",
+   "uses": "Protective gas for welding, filling incandescent bulbs and double-glazed windows.",
+   "occurrence": "Third most abundant gas in the atmosphere, about 0.93%.",
+   "industry": "Obtained from the separation of liquid air.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Its name means \"lazy\" in Greek because it hardly reacts with anything.",
+   "everyday": "Some windows are filled with argon to improve thermal insulation."
   },
   "19": {
-   "name": "Potassium"
+   "name": "Potassium",
+   "appearance": "Soft, silvery metal that tarnishes quickly in air.",
+   "uses": "Fertilizers (potash), soap, glass and some medicines.",
+   "occurrence": "Found in minerals such as sylvite and in seawater.",
+   "industry": "Most potassium is used in fertilizers.",
+   "natureAndLife": "Essential for nerve impulses, muscle contraction and heartbeat.",
+   "curiosity": "Its symbol K comes from \"kalium\", its Latin name.",
+   "everyday": "Bananas, beans and potatoes are good sources of potassium."
   },
   "20": {
-   "name": "Calcium"
+   "name": "Calcium",
+   "appearance": "Soft, silvery-gray metal.",
+   "uses": "Cement, lime, plaster, steelmaking and food supplements.",
+   "occurrence": "Very common in limestone, marble, chalk and gypsum.",
+   "industry": "Limestone and lime are basic materials for construction and chemical industry.",
+   "natureAndLife": "The main mineral in bones and teeth and essential for muscles and blood clotting.",
+   "curiosity": "Eggshells and seashells are made mostly of calcium carbonate.",
+   "everyday": "Milk and cheese are well-known sources of calcium."
   },
   "21": {
-   "name": "Scandium"
+   "name": "Scandium",
+   "appearance": "Soft, silvery-white metal.",
+   "uses": "Light aluminium-scandium alloys for sports equipment and aerospace, and metal-halide lamps.",
+   "occurrence": "Spread thinly in many minerals; rarely concentrated. Obtained as a by-product of other mining.",
+   "industry": "Its high price limits use to specialized alloys and lighting.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Mendeleev predicted its existence before it was discovered, calling it \"eka-boron\".",
+   "everyday": "Some high-end bicycle frames and baseball bats use scandium alloys."
   },
   "22": {
-   "name": "Titanium"
+   "name": "Titanium",
+   "appearance": "Strong, light, silvery-gray metal that resists corrosion.",
+   "uses": "Aircraft, implants and prostheses, and titanium dioxide, a white pigment.",
+   "occurrence": "Found in minerals such as rutile and ilmenite.",
+   "industry": "Most titanium is used as titanium dioxide in paints, plastics and paper.",
+   "natureAndLife": "It is well tolerated by the body, which is why it is used in implants.",
+   "curiosity": "It is as strong as many steels but about 45% lighter.",
+   "everyday": "White paint and many sunscreens contain titanium dioxide."
   },
   "23": {
-   "name": "Vanadium"
+   "name": "Vanadium",
+   "appearance": "Hard, silvery-gray metal.",
+   "uses": "Strengthening steel for tools and springs, and vanadium flow batteries.",
+   "occurrence": "Found in minerals such as vanadinite and in some crude oils.",
+   "industry": "About 90% of vanadium goes into steel alloys.",
+   "natureAndLife": "Some sea creatures, such as sea squirts, concentrate vanadium in their blood cells.",
+   "curiosity": "It was named after Vanadís, a name of the Norse goddess Freyja, because of its colorful compounds.",
+   "everyday": "Many wrenches are made of chrome-vanadium steel."
   },
   "24": {
-   "name": "Chromium"
+   "name": "Chromium",
+   "appearance": "Hard, shiny, steel-gray metal.",
+   "uses": "Stainless steel, chrome plating and pigments.",
+   "occurrence": "Obtained from the mineral chromite.",
+   "industry": "Chromium is what makes stainless steel resist rust.",
+   "natureAndLife": "Trivalent chromium is a trace nutrient; hexavalent chromium is toxic.",
+   "curiosity": "The green of emeralds and the red of rubies come from small amounts of chromium.",
+   "everyday": "Shiny faucets and car trims are often chrome-plated."
   },
   "25": {
-   "name": "Manganese"
+   "name": "Manganese",
+   "appearance": "Hard, brittle, silvery-gray metal.",
+   "uses": "Steelmaking, aluminium alloys and alkaline batteries.",
+   "occurrence": "Found in minerals such as pyrolusite; nodules rich in manganese cover parts of the ocean floor.",
+   "industry": "Essential in steelmaking to remove sulfur and oxygen and to add strength.",
+   "natureAndLife": "A trace element needed by enzymes, including the one plants use to split water in photosynthesis.",
+   "curiosity": "Brazil is one of the world's important manganese producers.",
+   "everyday": "Common alkaline batteries contain manganese dioxide."
   },
   "26": {
-   "name": "Iron"
+   "name": "Iron",
+   "appearance": "Silvery-gray, magnetic metal that rusts in moist air.",
+   "uses": "Steel for buildings, cars, tools and machines.",
+   "occurrence": "Fourth most abundant element in Earth's crust; ores include hematite and magnetite. Earth's core is mostly iron.",
+   "industry": "The most used metal in the world, mainly as steel.",
+   "natureAndLife": "Part of hemoglobin, which carries oxygen in the blood.",
+   "curiosity": "Brazil is among the largest exporters of iron ore.",
+   "everyday": "Beans, red meat and dark leafy greens are sources of iron in our diet."
   },
   "27": {
-   "name": "Cobalt"
+   "name": "Cobalt",
+   "appearance": "Hard, lustrous, bluish-gray magnetic metal.",
+   "uses": "Rechargeable battery cathodes, superalloys for jet engines, magnets and blue pigments.",
+   "occurrence": "Usually obtained as a by-product of copper and nickel mining.",
+   "industry": "Battery production is today the largest use of cobalt.",
+   "natureAndLife": "At the center of vitamin B12.",
+   "curiosity": "\"Cobalt blue\" has been used to color glass and ceramics for centuries.",
+   "everyday": "Many phone and laptop batteries contain cobalt."
   },
   "28": {
-   "name": "Nickel"
+   "name": "Nickel",
+   "appearance": "Silvery-white, hard, slightly magnetic metal.",
+   "uses": "Stainless steel, rechargeable batteries, coins and plating.",
+   "occurrence": "Found in laterite and sulfide ores; Earth's core contains nickel along with iron.",
+   "industry": "About two-thirds of nickel is used to make stainless steel.",
+   "natureAndLife": "Some plants and microorganisms need nickel; some people are allergic to it on the skin.",
+   "curiosity": "Many iron meteorites are alloys of iron and nickel.",
+   "everyday": "Many coins contain nickel."
   },
   "29": {
-   "name": "Copper"
+   "name": "Copper",
+   "appearance": "Reddish-orange, shiny metal that turns green over time.",
+   "uses": "Electrical wiring, plumbing, motors and alloys such as brass and bronze.",
+   "occurrence": "Found in ores such as chalcopyrite and, occasionally, as native metal.",
+   "industry": "Its excellent electrical conductivity makes it essential for electricity networks and electronics.",
+   "natureAndLife": "A trace element needed by enzymes involved in respiration and iron metabolism.",
+   "curiosity": "The Statue of Liberty is covered with copper; its green color is a patina formed over time.",
+   "everyday": "The wires inside power cables are usually copper."
   },
   "30": {
-   "name": "Zinc"
+   "name": "Zinc",
+   "appearance": "Bluish-white, moderately hard metal.",
+   "uses": "Galvanizing steel against rust, brass, die-casting and batteries.",
+   "occurrence": "Found mainly in the mineral sphalerite (zinc sulfide).",
+   "industry": "About half of zinc is used to protect steel by galvanizing.",
+   "natureAndLife": "Essential for the immune system and for many enzymes.",
+   "curiosity": "Brass is an alloy of copper and zinc.",
+   "everyday": "Zinc oxide is used in some sunscreens and diaper creams."
   },
   "31": {
-   "name": "Gallium"
+   "name": "Gallium",
+   "appearance": "Soft, silvery metal that melts in the hand.",
+   "uses": "LEDs, solar cells and high-frequency electronics (gallium arsenide and gallium nitride).",
+   "occurrence": "Obtained as a by-product of aluminium and zinc refining.",
+   "industry": "Important for semiconductors used in phones and lighting.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It melts at about 30 °C, so it turns liquid in the palm of your hand.",
+   "everyday": "Blue and white LEDs depend on gallium nitride."
   },
   "32": {
-   "name": "Germanium"
+   "name": "Germanium",
+   "appearance": "Hard, grayish-white, lustrous metalloid.",
+   "uses": "Fiber optics, infrared optics and electronics.",
+   "occurrence": "Obtained mainly as a by-product of zinc processing.",
+   "industry": "Early transistors were made of germanium before silicon replaced it.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Mendeleev predicted it as \"eka-silicon\" years before its discovery in 1886.",
+   "everyday": "Night-vision and thermal cameras often use germanium lenses."
   },
   "33": {
-   "name": "Arsenic"
+   "name": "Arsenic",
+   "appearance": "Gray, brittle metalloid.",
+   "uses": "Semiconductors (gallium arsenide), wood preservation in the past and some medicines.",
+   "occurrence": "Found in minerals such as arsenopyrite and sometimes in groundwater.",
+   "industry": "Its use has declined because of its toxicity.",
+   "natureAndLife": "Toxic to humans; natural arsenic in well water is a health problem in some regions.",
+   "curiosity": "It sublimes: when heated at normal pressure it turns directly from solid to gas.",
+   "everyday": "Some LEDs and phone components use gallium arsenide."
   },
   "34": {
-   "name": "Selenium"
+   "name": "Selenium",
+   "appearance": "Nonmetal; the gray form is metallic-looking and conducts electricity better in light.",
+   "uses": "Glassmaking (to remove color), electronics, pigments and dietary supplements.",
+   "occurrence": "Obtained as a by-product of copper refining.",
+   "industry": "Its light sensitivity was used in early photocopiers.",
+   "natureAndLife": "An essential trace element, but toxic in excess.",
+   "curiosity": "Brazil nuts are among the richest food sources of selenium.",
+   "everyday": "Some anti-dandruff shampoos contain selenium sulfide."
   },
   "35": {
-   "name": "Bromine"
+   "name": "Bromine",
+   "appearance": "Dark red liquid that gives off a reddish-brown vapor.",
+   "uses": "Flame retardants, water treatment, drilling fluids and some medicines.",
+   "occurrence": "Found as bromide in seawater and salt lakes such as the Dead Sea.",
+   "industry": "Mostly used to make flame retardants.",
+   "natureAndLife": "Some sea snails produce a bromine-containing purple dye.",
+   "curiosity": "It is one of only two elements that are liquid at room temperature; the other is mercury.",
+   "everyday": "Some pools and spas use bromine instead of chlorine for disinfection."
   },
   "36": {
-   "name": "Krypton"
+   "name": "Krypton",
+   "appearance": "Colorless, odorless, inert gas.",
+   "uses": "Energy-efficient windows, some lamps and photographic flashes, and lasers.",
+   "occurrence": "Present in tiny amounts in the atmosphere.",
+   "industry": "Extracted from liquid air.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Its name means \"hidden\" in Greek; from 1960 to 1983 the meter was defined by a krypton light wavelength.",
+   "everyday": "Some double-glazed windows are filled with krypton for insulation."
   },
   "37": {
-   "name": "Rubidium"
+   "name": "Rubidium",
+   "appearance": "Soft, silvery-white metal that reacts violently with water.",
+   "uses": "Atomic clocks, research and some specialty glass.",
+   "occurrence": "Found in minerals such as lepidolite and pollucite.",
+   "industry": "Its commercial use is small and specialized.",
+   "natureAndLife": "It has no known biological role; the body treats it much like potassium.",
+   "curiosity": "It was discovered in 1861 by its red spectral lines, which gave it its name (Latin \"rubidus\", deep red).",
+   "everyday": "Rubidium atomic clocks help keep time in navigation satellites and telecom networks."
   },
   "38": {
-   "name": "Strontium"
+   "name": "Strontium",
+   "appearance": "Soft, silvery metal that turns yellowish in air.",
+   "uses": "Red fireworks and flares, and some ceramic magnets.",
+   "occurrence": "Found in the minerals celestine and strontianite.",
+   "industry": "Used in pyrotechnics and in ferrite magnets.",
+   "natureAndLife": "The body handles it like calcium and deposits it in bones.",
+   "curiosity": "It was named after Strontian, a village in Scotland where its mineral was found.",
+   "everyday": "The bright red color in fireworks comes from strontium salts."
   },
   "39": {
-   "name": "Yttrium"
+   "name": "Yttrium",
+   "appearance": "Silvery, metallic, relatively stable in air.",
+   "uses": "Red phosphors in old TV screens, LEDs, lasers (YAG) and superconductors.",
+   "occurrence": "Found together with rare-earth elements in minerals such as monazite and xenotime.",
+   "industry": "Important in lighting, lasers and high-tech ceramics.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It is one of four elements named after the Swedish village of Ytterby.",
+   "everyday": "Many white LEDs use a yttrium aluminium garnet phosphor."
   },
   "40": {
-   "name": "Zirconium"
+   "name": "Zirconium",
+   "appearance": "Strong, silvery-gray metal that resists corrosion.",
+   "uses": "Nuclear fuel cladding, ceramics, artificial gems (cubic zirconia) and dental implants.",
+   "occurrence": "Found mainly in the mineral zircon.",
+   "industry": "Its low absorption of neutrons makes it ideal for nuclear reactors.",
+   "natureAndLife": "It has no known biological role and has low toxicity.",
+   "curiosity": "Some zircon crystals are over 4 billion years old, among the oldest materials on Earth.",
+   "everyday": "Cubic zirconia, a diamond imitation, is zirconium oxide."
   },
   "41": {
-   "name": "Niobium"
+   "name": "Niobium",
+   "appearance": "Soft, gray, ductile metal.",
+   "uses": "High-strength steels for pipelines and cars, superconducting magnets and jet engine alloys.",
+   "occurrence": "Found in minerals such as pyrochlore and columbite.",
+   "industry": "Brazil produces most of the world's niobium, mainly in Minas Gerais.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Niobium-titanium wires are used in the superconducting magnets of MRI scanners and particle accelerators.",
+   "everyday": "Small amounts of niobium strengthen the steel in bridges, cars and gas pipelines."
   },
   "42": {
-   "name": "Molybdenum"
+   "name": "Molybdenum",
+   "appearance": "Silvery-gray metal with a very high melting point.",
+   "uses": "High-strength and heat-resistant steels, catalysts and lubricants (molybdenum disulfide).",
+   "occurrence": "Obtained mainly from the mineral molybdenite and as a by-product of copper mining.",
+   "industry": "Most molybdenum is used in steel alloys.",
+   "natureAndLife": "An essential trace element; enzymes in bacteria that fix nitrogen depend on it.",
+   "curiosity": "Its name comes from the Greek word for lead, because its ore was confused with lead ore.",
+   "everyday": "Legumes such as beans and lentils contain molybdenum."
   },
   "43": {
-   "name": "Technetium"
+   "name": "Technetium",
+   "appearance": "Silvery-gray radioactive metal.",
+   "uses": "Technetium-99m is the most widely used radioisotope in medical imaging.",
+   "occurrence": "Almost absent in nature; produced in nuclear reactors.",
+   "industry": "Produced for nuclear medicine from molybdenum-99 generators.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "It was the first element made artificially, in 1937; its name means \"artificial\" in Greek.",
+   "everyday": "Millions of bone and heart scans each year use technetium-99m."
   },
   "44": {
-   "name": "Ruthenium"
+   "name": "Ruthenium",
+   "appearance": "Hard, silvery-white metal.",
+   "uses": "Electrical contacts, hard-disk coatings, catalysts and wear-resistant alloys.",
+   "occurrence": "Found with platinum ores in Russia, South Africa and North America.",
+   "industry": "Used mainly in electronics and the chemical industry.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Its name comes from \"Ruthenia\", the Latin name for Russia.",
+   "everyday": "Some fountain-pen nibs and jewelry use ruthenium alloys."
   },
   "45": {
-   "name": "Rhodium"
+   "name": "Rhodium",
+   "appearance": "Hard, silvery-white, highly reflective metal.",
+   "uses": "Car catalytic converters, jewelry plating and reflectors.",
+   "occurrence": "Very rare; obtained from platinum and nickel ores.",
+   "industry": "Most rhodium is used in catalytic converters to reduce nitrogen oxides.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It is one of the rarest and most expensive precious metals.",
+   "everyday": "White gold jewelry is often plated with rhodium to make it shine."
   },
   "46": {
-   "name": "Palladium"
+   "name": "Palladium",
+   "appearance": "Silvery-white, soft, ductile metal.",
+   "uses": "Catalytic converters, electronics, dentistry and hydrogen purification.",
+   "occurrence": "Obtained mainly from nickel and platinum ores in Russia and South Africa.",
+   "industry": "Most palladium goes into gasoline car catalytic converters.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It can absorb up to about 900 times its own volume of hydrogen.",
+   "everyday": "The catalytic converter under many cars contains palladium."
   },
   "47": {
-   "name": "Silver"
+   "name": "Silver",
+   "appearance": "Shiny, white, soft metal.",
+   "uses": "Jewelry, silverware, electronics, solar panels, mirrors and antibacterial products.",
+   "occurrence": "Found as native metal and in ores of lead, copper and zinc.",
+   "industry": "It has the highest electrical conductivity of all metals.",
+   "natureAndLife": "Silver ions are toxic to many microorganisms.",
+   "curiosity": "Its symbol Ag comes from \"argentum\", Latin for silver; Argentina was named after it.",
+   "everyday": "Silver is used in jewelry, cutlery and some wound dressings."
   },
   "48": {
-   "name": "Cadmium"
+   "name": "Cadmium",
+   "appearance": "Soft, bluish-white metal.",
+   "uses": "Nickel-cadmium batteries, pigments, coatings and solar cells (cadmium telluride).",
+   "occurrence": "Obtained as a by-product of zinc refining.",
+   "industry": "Its use is restricted in many countries because of its toxicity.",
+   "natureAndLife": "Toxic; it accumulates in the kidneys. Tobacco smoke is a source of exposure.",
+   "curiosity": "Cadmium pigments give the bright yellows and reds used by artists.",
+   "everyday": "Some older rechargeable batteries are nickel-cadmium (NiCd)."
   },
   "49": {
-   "name": "Indium"
+   "name": "Indium",
+   "appearance": "Very soft, silvery-white metal.",
+   "uses": "Indium tin oxide (ITO), a transparent conductor in touch screens and displays.",
+   "occurrence": "Obtained as a by-product of zinc refining.",
+   "industry": "Most indium is used for ITO coatings in flat screens.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "A bar of indium \"cries\" with a high-pitched sound when bent.",
+   "everyday": "The touch screen of a phone has a thin, invisible layer containing indium."
   },
   "50": {
-   "name": "Tin"
+   "name": "Tin",
+   "appearance": "Silvery-white, soft, malleable metal.",
+   "uses": "Solder for electronics, tin plating for cans, bronze and pewter.",
+   "occurrence": "Obtained mainly from the mineral cassiterite.",
+   "industry": "Solder for electronic circuits is the largest use of tin.",
+   "natureAndLife": "It has no known essential biological role.",
+   "curiosity": "Bronze, an alloy of copper and tin, gave its name to the Bronze Age.",
+   "everyday": "\"Tin cans\" are actually steel coated with a thin layer of tin."
   },
   "51": {
-   "name": "Antimony"
+   "name": "Antimony",
+   "appearance": "Brittle, silvery-gray metalloid.",
+   "uses": "Flame retardants, lead-acid battery alloys and some semiconductors.",
+   "occurrence": "Obtained mainly from the mineral stibnite.",
+   "industry": "Most antimony is used in flame retardants.",
+   "natureAndLife": "It is toxic in larger amounts and has no biological role.",
+   "curiosity": "In ancient Egypt, ground stibnite was used as black eye makeup (kohl).",
+   "everyday": "Car batteries use lead alloys that may contain antimony."
   },
   "52": {
-   "name": "Tellurium"
+   "name": "Tellurium",
+   "appearance": "Brittle, silvery-white metalloid.",
+   "uses": "Solar panels (cadmium telluride), thermoelectric devices and alloys.",
+   "occurrence": "Rare; obtained as a by-product of copper refining.",
+   "industry": "Important for thin-film solar cells.",
+   "natureAndLife": "Exposure can give a garlic-like smell to the breath.",
+   "curiosity": "Its name comes from \"tellus\", Latin for Earth.",
+   "everyday": "Some solar farms use cadmium telluride panels."
   },
   "53": {
-   "name": "Iodine"
+   "name": "Iodine",
+   "appearance": "Shiny, blackish-violet solid that gives off violet vapor.",
+   "uses": "Iodized salt, antiseptics, medical imaging contrast and treatment of thyroid disease.",
+   "occurrence": "Found in seawater, seaweed and in deposits in Chile.",
+   "industry": "Chile and Japan are the main producers.",
+   "natureAndLife": "Essential for thyroid hormones; deficiency can cause goiter.",
+   "curiosity": "When heated, it sublimes into a beautiful violet vapor; its name comes from the Greek for violet.",
+   "everyday": "Table salt in many countries, including Brazil, is iodized by law."
   },
   "54": {
-   "name": "Xenon"
+   "name": "Xenon",
+   "appearance": "Colorless, odorless, dense inert gas.",
+   "uses": "Car headlights and flash lamps, anesthesia, and ion thrusters for spacecraft.",
+   "occurrence": "Present in very small amounts in the atmosphere.",
+   "industry": "Extracted from liquid air; expensive because of its rarity.",
+   "natureAndLife": "It has no biological role, but it can act as an anesthetic.",
+   "curiosity": "Although a noble gas, it forms compounds; xenon hexafluoroplatinate was made in 1962.",
+   "everyday": "Bright bluish-white \"xenon\" headlights on some cars use this gas."
   },
   "55": {
-   "name": "Caesium"
+   "name": "Caesium",
+   "appearance": "Soft, gold-colored metal that melts near room temperature.",
+   "uses": "Atomic clocks, drilling fluids for oil wells and research.",
+   "occurrence": "Found mainly in the mineral pollucite.",
+   "industry": "Cesium formate brines are used in deep oil and gas drilling.",
+   "natureAndLife": "It has no biological role. Radioactive cesium-137 is a concern after nuclear accidents.",
+   "curiosity": "The second is defined by a frequency of the cesium-133 atom.",
+   "everyday": "The time signals used by phones and GPS trace back to cesium atomic clocks."
   },
   "56": {
-   "name": "Barium"
+   "name": "Barium",
+   "appearance": "Soft, silvery metal.",
+   "uses": "Drilling muds for oil wells, X-ray contrast (barium sulfate) and green fireworks.",
+   "occurrence": "Found in the minerals barite and witherite.",
+   "industry": "Most barite is used by the oil and gas industry.",
+   "natureAndLife": "Soluble barium compounds are toxic; insoluble barium sulfate is safe to swallow for exams.",
+   "curiosity": "Its name comes from the Greek \"barys\", meaning heavy.",
+   "everyday": "Green fireworks get their color from barium salts."
   },
   "57": {
-   "name": "Lanthanum"
+   "name": "Lanthanum",
+   "appearance": "Soft, silvery-white metal.",
+   "uses": "Camera lenses, hybrid-car batteries (nickel-metal hydride) and petroleum refining catalysts.",
+   "occurrence": "Found in the rare-earth minerals monazite and bastnäsite.",
+   "industry": "Lanthanum oxide improves the optical quality of high-end glass.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It gives its name to the lanthanides, the series that starts with it.",
+   "everyday": "Many camera and telescope lenses contain lanthanum glass."
   },
   "58": {
-   "name": "Cerium"
+   "name": "Cerium",
+   "appearance": "Soft, ductile, iron-gray metal.",
+   "uses": "Glass polishing, catalytic converters, lighter flints and self-cleaning ovens.",
+   "occurrence": "The most abundant rare-earth element, found in monazite and bastnäsite.",
+   "industry": "Cerium oxide is the standard powder for polishing glass and lenses.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It was named after the dwarf planet Ceres, discovered shortly before.",
+   "everyday": "The spark of a lighter flint comes from an alloy rich in cerium."
   },
   "59": {
-   "name": "Praseodymium"
+   "name": "Praseodymium",
+   "appearance": "Soft, silvery metal that develops a green oxide coating.",
+   "uses": "Strong magnets (with neodymium), aircraft engine alloys, and yellow-green glass and ceramics.",
+   "occurrence": "Found in monazite and bastnäsite.",
+   "industry": "Often mixed with neodymium in permanent magnets.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Its name means \"green twin\" in Greek, because it was separated from neodymium.",
+   "everyday": "Welders' goggles may use glass with praseodymium and neodymium to filter bright light."
   },
   "60": {
-   "name": "Neodymium"
+   "name": "Neodymium",
+   "appearance": "Silvery metal that tarnishes quickly in air.",
+   "uses": "The strongest permanent magnets (NdFeB), used in motors, wind turbines, headphones and hard disks.",
+   "occurrence": "Found in monazite and bastnäsite.",
+   "industry": "Demand grows with electric vehicles and wind energy.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "A small neodymium magnet can lift more than a thousand times its own weight.",
+   "everyday": "Earbuds and phone speakers use tiny neodymium magnets."
   },
   "61": {
-   "name": "Promethium"
+   "name": "Promethium",
+   "appearance": "Radioactive metal; it glows faintly because of its radioactivity.",
+   "uses": "Luminous paints in the past, nuclear batteries and thickness gauges.",
+   "occurrence": "Extremely rare in nature; produced in nuclear reactors.",
+   "industry": "Its uses are small and specialized because of its radioactivity.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "It is named after Prometheus, who stole fire from the gods in Greek mythology.",
+   "everyday": "It is not found in everyday products today."
   },
   "62": {
-   "name": "Samarium"
+   "name": "Samarium",
+   "appearance": "Silvery metal, fairly stable in air.",
+   "uses": "Samarium-cobalt magnets that work at high temperatures, and cancer treatment (samarium-153).",
+   "occurrence": "Found in monazite and bastnäsite.",
+   "industry": "Samarium-cobalt magnets are used in aerospace and military equipment.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It was the first element named after a person, via the mineral samarskite, named after mining official Vasili Samarsky-Bykhovets.",
+   "everyday": "Some high-quality electric guitar pickups use samarium-cobalt magnets."
   },
   "63": {
-   "name": "Europium"
+   "name": "Europium",
+   "appearance": "Soft, silvery metal, the most reactive of the lanthanides.",
+   "uses": "Red and blue phosphors in screens and lamps, and anti-counterfeiting marks on banknotes.",
+   "occurrence": "Found in monazite and bastnäsite.",
+   "industry": "Used mainly for its luminescence.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Euro banknotes contain europium compounds that glow under ultraviolet light.",
+   "everyday": "Fluorescent lamps and some screens use europium to produce red light."
   },
   "64": {
-   "name": "Gadolinium"
+   "name": "Gadolinium",
+   "appearance": "Silvery-white, malleable metal.",
+   "uses": "MRI contrast agents, neutron shielding and data storage.",
+   "occurrence": "Found in monazite and bastnäsite.",
+   "industry": "It absorbs neutrons very well, which is useful in nuclear technology.",
+   "natureAndLife": "Free gadolinium ions are toxic, so medical contrasts bind it in safe molecules.",
+   "curiosity": "It is magnetic only below about 20 °C, close to room temperature.",
+   "everyday": "Many MRI exams use gadolinium-based contrast to improve the images."
   },
   "65": {
-   "name": "Terbium"
+   "name": "Terbium",
+   "appearance": "Soft, silvery-gray metal.",
+   "uses": "Green phosphors for screens and lamps, magnetostrictive alloys (Terfenol-D) and fuel cells.",
+   "occurrence": "Found in monazite, xenotime and some clays.",
+   "industry": "Used mainly for green light emission and in special magnets.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It is another element named after the Swedish village of Ytterby.",
+   "everyday": "The green in some fluorescent lamps comes from terbium."
   },
   "66": {
-   "name": "Dysprosium"
+   "name": "Dysprosium",
+   "appearance": "Bright, silvery metal.",
+   "uses": "Added to neodymium magnets so they work at higher temperatures in electric motors.",
+   "occurrence": "Found in xenotime and ion-adsorption clays.",
+   "industry": "Important for electric vehicle motors and wind turbines.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Its name comes from the Greek \"dysprositos\", meaning \"hard to get\".",
+   "everyday": "Motors in many electric cars contain dysprosium in their magnets."
   },
   "67": {
-   "name": "Holmium"
+   "name": "Holmium",
+   "appearance": "Soft, silvery metal.",
+   "uses": "Lasers used in medicine and dentistry, and magnetic pole pieces.",
+   "occurrence": "Found in monazite and gadolinite.",
+   "industry": "Has the highest magnetic moment of any natural element.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It was named after Holmia, the Latin name for Stockholm.",
+   "everyday": "Holmium lasers are used to break up kidney stones."
   },
   "68": {
-   "name": "Erbium"
+   "name": "Erbium",
+   "appearance": "Soft, silvery metal.",
+   "uses": "Optical-fiber amplifiers for internet cables, lasers and pink glass.",
+   "occurrence": "Found in xenotime and other rare-earth minerals.",
+   "industry": "Erbium-doped fibers amplify light signals in long-distance communication.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It is one of the elements named after Ytterby, in Sweden.",
+   "everyday": "International internet traffic passes through undersea cables with erbium amplifiers."
   },
   "69": {
-   "name": "Thulium"
+   "name": "Thulium",
+   "appearance": "Soft, silvery-gray metal.",
+   "uses": "Portable X-ray sources and some lasers.",
+   "occurrence": "One of the rarest rare-earth elements, found in monazite.",
+   "industry": "Its high cost limits its use.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Its name comes from Thule, an ancient name for a far-northern land.",
+   "everyday": "It is rarely found in everyday products."
   },
   "70": {
-   "name": "Ytterbium"
+   "name": "Ytterbium",
+   "appearance": "Soft, silvery metal.",
+   "uses": "Ultra-precise atomic clocks, lasers and stainless steel improvement.",
+   "occurrence": "Found in monazite, xenotime and gadolinite.",
+   "industry": "Used mostly in research and specialty applications.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Its name also honors Ytterby, the Swedish village famous for rare-earth discoveries.",
+   "everyday": "It is rarely found in everyday products."
   },
   "71": {
-   "name": "Lutetium"
+   "name": "Lutetium",
+   "appearance": "Hard, dense, silvery metal.",
+   "uses": "Catalysts in oil refining, PET scan detectors and cancer therapy (lutetium-177).",
+   "occurrence": "Found in monazite and xenotime.",
+   "industry": "Lutetium-177 is used in targeted radiotherapy.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Its name comes from Lutetia, the Latin name of Paris.",
+   "everyday": "Some PET scanners use lutetium-based crystals to detect radiation."
   },
   "72": {
-   "name": "Hafnium"
+   "name": "Hafnium",
+   "appearance": "Silvery, ductile metal that resists corrosion.",
+   "uses": "Nuclear reactor control rods, microchips and plasma-cutting tips.",
+   "occurrence": "Always found together with zirconium in zircon.",
+   "industry": "Hafnium oxide is used as an insulating layer in modern processors.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "Its name comes from Hafnia, the Latin name of Copenhagen, where it was discovered in 1923.",
+   "everyday": "The processor in your phone may contain hafnium oxide."
   },
   "73": {
-   "name": "Tantalum"
+   "name": "Tantalum",
+   "appearance": "Hard, blue-gray, corrosion-resistant metal.",
+   "uses": "Capacitors in phones and computers, surgical implants and chemical equipment.",
+   "occurrence": "Found in coltan (columbite-tantalite) and other minerals.",
+   "industry": "Most tantalum goes into small, reliable electronic capacitors.",
+   "natureAndLife": "It does not react with body fluids, so it is used in implants.",
+   "curiosity": "It is named after Tantalus, a figure from Greek mythology.",
+   "everyday": "Mobile phones contain tiny tantalum capacitors."
   },
   "74": {
-   "name": "Tungsten"
+   "name": "Tungsten",
+   "appearance": "Hard, steel-gray metal with the highest melting point of all metals.",
+   "uses": "Cutting tools (tungsten carbide), filaments of incandescent bulbs, electrodes and radiation shielding.",
+   "occurrence": "Found in the minerals wolframite and scheelite.",
+   "industry": "Tungsten carbide is one of the hardest materials used in drilling and machining.",
+   "natureAndLife": "Some bacteria use tungsten in enzymes.",
+   "curiosity": "Its symbol W comes from \"wolfram\", its German name.",
+   "everyday": "Drill bits and some rings are made of tungsten carbide."
   },
   "75": {
-   "name": "Rhenium"
+   "name": "Rhenium",
+   "appearance": "Dense, silvery-white metal with a very high melting point.",
+   "uses": "Superalloys for jet engine turbine blades and catalysts for high-octane gasoline.",
+   "occurrence": "One of the rarest elements; obtained as a by-product of molybdenum from copper mines.",
+   "industry": "Most rhenium is used in jet engines.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "It was the last stable element to be discovered, in 1925; its name comes from the Rhine river.",
+   "everyday": "Airplane engines rely on rhenium alloys to withstand high temperatures."
   },
   "76": {
-   "name": "Osmium"
+   "name": "Osmium",
+   "appearance": "Hard, brittle, bluish-white metal; the densest natural element.",
+   "uses": "Hard alloys for pen nibs, electrical contacts and instrument pivots.",
+   "occurrence": "Found with platinum ores.",
+   "industry": "Used in small amounts because of its rarity.",
+   "natureAndLife": "Its oxide, osmium tetroxide, is highly toxic.",
+   "curiosity": "Its name comes from the Greek \"osme\", smell, because its oxide has a strong odor.",
+   "everyday": "Some premium fountain-pen tips contain osmium alloys."
   },
   "77": {
-   "name": "Iridium"
+   "name": "Iridium",
+   "appearance": "Hard, brittle, silvery-white metal; the most corrosion-resistant metal.",
+   "uses": "Spark plugs, crucibles for growing crystals and hard alloys with platinum.",
+   "occurrence": "Found with platinum ores and in meteorites.",
+   "industry": "Used where extreme heat and corrosion resistance are needed.",
+   "natureAndLife": "It has no known biological role.",
+   "curiosity": "A thin layer rich in iridium, found worldwide, supports the theory of an asteroid impact 66 million years ago.",
+   "everyday": "Long-life spark plugs often have iridium tips."
   },
   "78": {
-   "name": "Platinum"
+   "name": "Platinum",
+   "appearance": "Dense, malleable, silvery-white precious metal.",
+   "uses": "Catalytic converters, jewelry, laboratory equipment, cancer drugs (cisplatin) and fuel cells.",
+   "occurrence": "Mainly mined in South Africa and Russia.",
+   "industry": "Its catalytic power is essential in cars and in the chemical industry.",
+   "natureAndLife": "It has no biological role, but platinum compounds are used to treat cancer.",
+   "curiosity": "Its name comes from the Spanish \"platina\", \"little silver\".",
+   "everyday": "Platinum is used in jewelry and in the catalytic converters of many cars."
   },
   "79": {
-   "name": "Gold"
+   "name": "Gold",
+   "appearance": "Shiny, yellow, soft, very malleable metal.",
+   "uses": "Jewelry, investment, electronics connectors, dentistry and space equipment.",
+   "occurrence": "Found as native metal in rocks and river sediments.",
+   "industry": "Electronics use gold because it conducts well and does not corrode.",
+   "natureAndLife": "It has no biological role and is very unreactive.",
+   "curiosity": "One gram of gold can be beaten into a sheet of about 1 square meter.",
+   "everyday": "Phone and computer connectors often have a thin gold plating."
   },
   "80": {
-   "name": "Mercury"
+   "name": "Mercury",
+   "appearance": "Heavy, silvery liquid metal.",
+   "uses": "Some fluorescent lamps, dental amalgam in the past and chlor-alkali production in the past.",
+   "occurrence": "Obtained mainly from the mineral cinnabar (mercury sulfide).",
+   "industry": "Its use is being reduced worldwide by the Minamata Convention because of its toxicity.",
+   "natureAndLife": "Toxic; it accumulates in fish as methylmercury.",
+   "curiosity": "It is the only metal that is liquid at room temperature.",
+   "everyday": "Old glass thermometers used mercury; today they are being replaced by digital ones."
   },
   "81": {
-   "name": "Thallium"
+   "name": "Thallium",
+   "appearance": "Soft, gray metal.",
+   "uses": "Infrared optics, some electronics and, in the past, rat poison.",
+   "occurrence": "Found in small amounts in potassium and zinc minerals.",
+   "industry": "Its use is very limited because it is highly toxic.",
+   "natureAndLife": "Highly toxic; it has no biological role.",
+   "curiosity": "Its name comes from the Greek \"thallos\", green shoot, because of a bright green line in its spectrum.",
+   "everyday": "It is not found in everyday products."
   },
   "82": {
-   "name": "Lead"
+   "name": "Lead",
+   "appearance": "Soft, heavy, bluish-gray metal.",
+   "uses": "Car batteries (lead-acid), radiation shielding and, in the past, paints, pipes and gasoline.",
+   "occurrence": "Obtained mainly from the mineral galena (lead sulfide).",
+   "industry": "Most lead today goes into lead-acid batteries, which are widely recycled.",
+   "natureAndLife": "Toxic, especially to children's nervous systems; it has no biological role.",
+   "curiosity": "Its symbol Pb comes from \"plumbum\", the Latin root of the word \"plumber\".",
+   "everyday": "The aprons used to protect patients during X-rays contain lead or lead-equivalent materials."
   },
   "83": {
-   "name": "Bismuth"
+   "name": "Bismuth",
+   "appearance": "Brittle, silvery metal that forms colorful, iridescent oxide crystals.",
+   "uses": "Stomach medicines (bismuth subsalicylate), cosmetics, low-melting alloys and lead-free solder.",
+   "occurrence": "Obtained as a by-product of lead, copper and tin refining.",
+   "industry": "Often used as a nontoxic replacement for lead.",
+   "natureAndLife": "It has low toxicity for a heavy metal and no biological role.",
+   "curiosity": "It is very slightly radioactive, with a half-life about a billion times longer than the age of the universe.",
+   "everyday": "Some pink stomach-relief medicines contain bismuth."
   },
   "84": {
-   "name": "Polonium"
+   "name": "Polonium",
+   "appearance": "Silvery, highly radioactive metal.",
+   "uses": "Static eliminators in industry and heat sources for some space probes.",
+   "occurrence": "Very rare in uranium ores; produced in nuclear reactors.",
+   "industry": "Used only in tiny amounts in specialized equipment.",
+   "natureAndLife": "Extremely toxic because of its radioactivity.",
+   "curiosity": "Discovered by Marie and Pierre Curie in 1898 and named after Poland, Marie Curie's homeland.",
+   "everyday": "It is not found in everyday products."
   },
   "85": {
-   "name": "Astatine"
+   "name": "Astatine",
+   "appearance": "Radioactive element; never seen in bulk because it decays very fast.",
+   "uses": "Research into targeted cancer therapy (astatine-211).",
+   "occurrence": "Among the rarest naturally occurring elements; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Its name comes from the Greek \"astatos\", meaning unstable.",
+   "everyday": "It is not found in everyday products."
   },
   "86": {
-   "name": "Radon"
+   "name": "Radon",
+   "appearance": "Colorless, odorless, radioactive noble gas.",
+   "uses": "Used in the past in radiotherapy; today mostly studied and monitored.",
+   "occurrence": "Produced by the decay of uranium in rocks and soil; it can accumulate in basements.",
+   "industry": "It has no significant industrial use.",
+   "natureAndLife": "Breathing radon over many years increases the risk of lung cancer.",
+   "curiosity": "It is the densest gas at room conditions among the naturally occurring elements.",
+   "everyday": "In some countries homes are tested for radon and ventilated if needed."
   },
   "87": {
-   "name": "Francium"
+   "name": "Francium",
+   "appearance": "Highly radioactive alkali metal; never seen in visible amounts.",
+   "uses": "Only scientific research.",
+   "occurrence": "Exists only in tiny traces in uranium and thorium ores.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Discovered in 1939 by Marguerite Perey and named after France.",
+   "everyday": "It is not found in everyday products."
   },
   "88": {
-   "name": "Radium"
+   "name": "Radium",
+   "appearance": "Silvery-white radioactive metal that glows faintly blue.",
+   "uses": "Cancer treatment (radium-223); in the past, luminous paint for watches.",
+   "occurrence": "Found in uranium ores in very small amounts.",
+   "industry": "Its old industrial uses were abandoned because of its danger.",
+   "natureAndLife": "The body handles it like calcium and stores it in bones, which makes it dangerous.",
+   "curiosity": "Discovered by Marie and Pierre Curie in 1898; its name comes from the Latin \"radius\", ray.",
+   "everyday": "Luminous radium watches from the early 20th century are now treated as radioactive objects."
   },
   "89": {
-   "name": "Actinium"
+   "name": "Actinium",
+   "appearance": "Silvery radioactive metal that glows pale blue in the dark.",
+   "uses": "Research and targeted cancer therapy (actinium-225).",
+   "occurrence": "Found in tiny amounts in uranium ores.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "It gives its name to the actinides, the series that begins with it.",
+   "everyday": "It is not found in everyday products."
   },
   "90": {
-   "name": "Thorium"
+   "name": "Thorium",
+   "appearance": "Silvery, weakly radioactive metal.",
+   "uses": "Gas lantern mantles in the past, high-quality lenses in the past and research into thorium nuclear reactors.",
+   "occurrence": "About three times more abundant than uranium in Earth's crust, found in monazite sand.",
+   "industry": "Considered a possible future nuclear fuel.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "It is named after Thor, the Norse god of thunder.",
+   "everyday": "Some Brazilian beaches, such as in Guarapari, have monazite sand containing thorium."
   },
   "91": {
-   "name": "Protactinium"
+   "name": "Protactinium",
+   "appearance": "Shiny, silvery radioactive metal.",
+   "uses": "Only scientific research.",
+   "occurrence": "One of the rarest naturally occurring elements, found in uranium ores.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role and is highly toxic.",
+   "curiosity": "Its name means \"before actinium\", because it decays into actinium.",
+   "everyday": "It is not found in everyday products."
   },
   "92": {
-   "name": "Uranium"
+   "name": "Uranium",
+   "appearance": "Dense, silvery-gray, weakly radioactive metal.",
+   "uses": "Fuel for nuclear power plants and, historically, nuclear weapons.",
+   "occurrence": "Found in minerals such as uraninite (pitchblende).",
+   "industry": "Nuclear power plants, such as Angra in Brazil, use enriched uranium.",
+   "natureAndLife": "It is chemically toxic and weakly radioactive.",
+   "curiosity": "It was named after the planet Uranus, discovered a few years earlier.",
+   "everyday": "Part of the electricity in many countries comes from uranium in nuclear plants."
   },
   "93": {
-   "name": "Neptunium"
+   "name": "Neptunium",
+   "appearance": "Silvery radioactive metal.",
+   "uses": "Used to produce plutonium-238 and in neutron detectors.",
+   "occurrence": "Produced in nuclear reactors; traces occur in uranium ores.",
+   "industry": "It has no common industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "It was the first transuranium element made, in 1940, and named after the planet Neptune.",
+   "everyday": "It is not found in everyday products."
   },
   "94": {
-   "name": "Plutonium"
+   "name": "Plutonium",
+   "appearance": "Silvery radioactive metal that tarnishes in air.",
+   "uses": "Nuclear reactor fuel (MOX), nuclear weapons and power sources for space probes (plutonium-238).",
+   "occurrence": "Produced in nuclear reactors from uranium.",
+   "industry": "Its handling is tightly controlled by international agreements.",
+   "natureAndLife": "Highly toxic and radioactive.",
+   "curiosity": "Plutonium-238 has powered the Voyager probes, which have been traveling since 1977.",
+   "everyday": "It is not found in everyday products."
   },
   "95": {
-   "name": "Americium"
+   "name": "Americium",
+   "appearance": "Silvery-white radioactive metal.",
+   "uses": "Ionization smoke detectors (americium-241).",
+   "occurrence": "Produced in nuclear reactors.",
+   "industry": "Small amounts are used in smoke detectors.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "It was named after the Americas, just as europium was named after Europe.",
+   "everyday": "Many home smoke detectors contain a tiny sealed amount of americium."
   },
   "96": {
-   "name": "Curium"
+   "name": "Curium",
+   "appearance": "Hard, dense, silvery radioactive metal.",
+   "uses": "Alpha-particle sources for X-ray spectrometers on Mars rovers, and research.",
+   "occurrence": "Produced in nuclear reactors.",
+   "industry": "It has no common industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named in honor of Marie and Pierre Curie.",
+   "everyday": "It is not found in everyday products."
   },
   "97": {
-   "name": "Berkelium"
+   "name": "Berkelium",
+   "appearance": "Silvery radioactive metal.",
+   "uses": "Only scientific research, including making heavier elements.",
+   "occurrence": "Produced in nuclear reactors in tiny amounts.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Berkeley, California, where it was first made in 1949.",
+   "everyday": "It is not found in everyday products."
   },
   "98": {
-   "name": "Californium"
+   "name": "Californium",
+   "appearance": "Silvery radioactive metal.",
+   "uses": "Strong neutron source for starting nuclear reactors and for detecting gold, oil and explosives.",
+   "occurrence": "Produced in nuclear reactors.",
+   "industry": "Californium-252 is used in specialized neutron sources.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after California, the state where it was made in 1950.",
+   "everyday": "It is not found in everyday products."
   },
   "99": {
-   "name": "Einsteinium"
+   "name": "Einsteinium",
+   "appearance": "Soft, silvery radioactive metal.",
+   "uses": "Only scientific research.",
+   "occurrence": "Made in nuclear reactors in microgram amounts.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "It was first identified in the debris of the first hydrogen bomb test, in 1952, and named after Albert Einstein.",
+   "everyday": "It is not found in everyday products."
   },
   "100": {
-   "name": "Fermium"
+   "name": "Fermium",
+   "appearance": "Radioactive metal; never produced in visible amounts.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in reactors and accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Found along with einsteinium in the 1952 hydrogen bomb debris and named after Enrico Fermi.",
+   "everyday": "It is not found in everyday products."
   },
   "101": {
-   "name": "Mendelevium"
+   "name": "Mendelevium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made a few atoms at a time in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Dmitri Mendeleev, creator of the periodic table; first made in 1955 from only 17 atoms.",
+   "everyday": "It is not found in everyday products."
   },
   "102": {
-   "name": "Nobelium"
+   "name": "Nobelium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Alfred Nobel, the inventor of dynamite and founder of the Nobel Prizes.",
+   "everyday": "It is not found in everyday products."
   },
   "103": {
-   "name": "Lawrencium"
+   "name": "Lawrencium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Ernest Lawrence, inventor of the cyclotron particle accelerator.",
+   "everyday": "It is not found in everyday products."
   },
   "104": {
-   "name": "Rutherfordium"
+   "name": "Rutherfordium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made a few atoms at a time in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Ernest Rutherford, who discovered the atomic nucleus.",
+   "everyday": "It is not found in everyday products."
   },
   "105": {
-   "name": "Dubnium"
+   "name": "Dubnium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Dubna, the Russian town where it was produced at the Joint Institute for Nuclear Research.",
+   "everyday": "It is not found in everyday products."
   },
   "106": {
-   "name": "Seaborgium"
+   "name": "Seaborgium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Glenn Seaborg, who was still alive when the name was approved.",
+   "everyday": "It is not found in everyday products."
   },
   "107": {
-   "name": "Bohrium"
+   "name": "Bohrium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Niels Bohr, a pioneer of atomic structure and quantum theory.",
+   "everyday": "It is not found in everyday products."
   },
   "108": {
-   "name": "Hassium"
+   "name": "Hassium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Hesse, the German state where the GSI research center that made it is located.",
+   "everyday": "It is not found in everyday products."
   },
   "109": {
-   "name": "Meitnerium"
+   "name": "Meitnerium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Lise Meitner, physicist who helped explain nuclear fission.",
+   "everyday": "It is not found in everyday products."
   },
   "110": {
-   "name": "Darmstadtium"
+   "name": "Darmstadtium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Darmstadt, the German city where it was first made in 1994.",
+   "everyday": "It is not found in everyday products."
   },
   "111": {
-   "name": "Roentgenium"
+   "name": "Roentgenium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Wilhelm Röntgen, discoverer of X-rays.",
+   "everyday": "It is not found in everyday products."
   },
   "112": {
-   "name": "Copernicium"
+   "name": "Copernicium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after Nicolaus Copernicus, who proposed that the Earth orbits the Sun.",
+   "everyday": "It is not found in everyday products."
   },
   "113": {
-   "name": "Nihonium"
+   "name": "Nihonium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "The first element discovered in Asia, at RIKEN in Japan; its name comes from \"Nihon\", Japan.",
+   "everyday": "It is not found in everyday products."
   },
   "114": {
-   "name": "Flerovium"
+   "name": "Flerovium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after the Flerov Laboratory of Nuclear Reactions in Dubna, Russia.",
+   "everyday": "It is not found in everyday products."
   },
   "115": {
-   "name": "Moscovium"
+   "name": "Moscovium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after the Moscow region, where the Dubna research institute is located.",
+   "everyday": "It is not found in everyday products."
   },
   "116": {
-   "name": "Livermorium"
+   "name": "Livermorium",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after the Lawrence Livermore National Laboratory in California.",
+   "everyday": "It is not found in everyday products."
   },
   "117": {
-   "name": "Tennessine"
+   "name": "Tennessine",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; made in particle accelerators.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "Named after the US state of Tennessee, home to research centers that took part in its discovery.",
+   "everyday": "It is not found in everyday products."
   },
   "118": {
-   "name": "Oganesson"
+   "name": "Oganesson",
+   "appearance": "Synthetic radioactive element; its appearance is unknown.",
+   "uses": "Only scientific research.",
+   "occurrence": "Synthetic; only a handful of atoms have ever been made.",
+   "industry": "It has no industrial use.",
+   "natureAndLife": "It has no biological role.",
+   "curiosity": "The heaviest element known; named after Yuri Oganessian, the second element named after a living person.",
+   "everyday": "It is not found in everyday products."
   }
  }
 }

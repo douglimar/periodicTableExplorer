@@ -1,0 +1,410 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 2,
+    "identityHash": "8cbc4c5ff7ebc88833c05cdd15e1c091",
+    "entities": [
+      {
+        "tableName": "elements",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`atomicNumber` INTEGER NOT NULL, `symbol` TEXT NOT NULL, `atomicMass` REAL NOT NULL, `atomicMassIsMassNumber` INTEGER NOT NULL, `groupNumber` INTEGER, `period` INTEGER NOT NULL, `block` TEXT NOT NULL, `category` TEXT NOT NULL, `standardState` TEXT NOT NULL, `electronConfiguration` TEXT NOT NULL, `electronegativityPauling` REAL, `isPredicted` INTEGER NOT NULL, `densityGPerCm3` REAL, `meltingPointK` REAL, `boilingPointK` REAL, `vanDerWaalsRadiusPm` REAL, `oxidationStates` TEXT NOT NULL, `ionizationEnergyEv` REAL, `electronAffinityEv` REAL, `yearDiscovered` TEXT, PRIMARY KEY(`atomicNumber`))",
+        "fields": [
+          {
+            "fieldPath": "atomicNumber",
+            "columnName": "atomicNumber",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "symbol",
+            "columnName": "symbol",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "atomicMass",
+            "columnName": "atomicMass",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "atomicMassIsMassNumber",
+            "columnName": "atomicMassIsMassNumber",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "groupNumber",
+            "columnName": "groupNumber",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "period",
+            "columnName": "period",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "block",
+            "columnName": "block",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "category",
+            "columnName": "category",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "standardState",
+            "columnName": "standardState",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "electronConfiguration",
+            "columnName": "electronConfiguration",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "electronegativityPauling",
+            "columnName": "electronegativityPauling",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "isPredicted",
+            "columnName": "isPredicted",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "densityGPerCm3",
+            "columnName": "densityGPerCm3",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "meltingPointK",
+            "columnName": "meltingPointK",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "boilingPointK",
+            "columnName": "boilingPointK",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "vanDerWaalsRadiusPm",
+            "columnName": "vanDerWaalsRadiusPm",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "oxidationStates",
+            "columnName": "oxidationStates",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ionizationEnergyEv",
+            "columnName": "ionizationEnergyEv",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "electronAffinityEv",
+            "columnName": "electronAffinityEv",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "yearDiscovered",
+            "columnName": "yearDiscovered",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "atomicNumber"
+          ]
+        }
+      },
+      {
+        "tableName": "element_texts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`atomicNumber` INTEGER NOT NULL, `locale` TEXT NOT NULL, `name` TEXT NOT NULL, `appearance` TEXT, `uses` TEXT, `occurrence` TEXT, `industry` TEXT, `natureAndLife` TEXT, `curiosity` TEXT, `everyday` TEXT, PRIMARY KEY(`atomicNumber`, `locale`), FOREIGN KEY(`atomicNumber`) REFERENCES `elements`(`atomicNumber`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "atomicNumber",
+            "columnName": "atomicNumber",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "locale",
+            "columnName": "locale",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "appearance",
+            "columnName": "appearance",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "uses",
+            "columnName": "uses",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "occurrence",
+            "columnName": "occurrence",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "industry",
+            "columnName": "industry",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "natureAndLife",
+            "columnName": "natureAndLife",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "curiosity",
+            "columnName": "curiosity",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "everyday",
+            "columnName": "everyday",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "atomicNumber",
+            "locale"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_element_texts_locale",
+            "unique": false,
+            "columnNames": [
+              "locale"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_element_texts_locale` ON `${TABLE_NAME}` (`locale`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "elements",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "atomicNumber"
+            ],
+            "referencedColumns": [
+              "atomicNumber"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "content_version",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `dataVersion` INTEGER NOT NULL, `appliedAtEpochMs` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dataVersion",
+            "columnName": "dataVersion",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "appliedAtEpochMs",
+            "columnName": "appliedAtEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "favorite_elements",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`atomicNumber` INTEGER NOT NULL, `addedAtEpochMs` INTEGER NOT NULL, `note` TEXT, PRIMARY KEY(`atomicNumber`))",
+        "fields": [
+          {
+            "fieldPath": "atomicNumber",
+            "columnName": "atomicNumber",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "addedAtEpochMs",
+            "columnName": "addedAtEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "note",
+            "columnName": "note",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "atomicNumber"
+          ]
+        }
+      },
+      {
+        "tableName": "quiz_sessions",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `difficulty` TEXT NOT NULL, `score` INTEGER NOT NULL, `correct` INTEGER NOT NULL, `wrong` INTEGER NOT NULL, `bestStreak` INTEGER NOT NULL, `durationMs` INTEGER NOT NULL, `timerEnabled` INTEGER NOT NULL, `finishedAtEpochMs` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "difficulty",
+            "columnName": "difficulty",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "score",
+            "columnName": "score",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "correct",
+            "columnName": "correct",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "wrong",
+            "columnName": "wrong",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bestStreak",
+            "columnName": "bestStreak",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "durationMs",
+            "columnName": "durationMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timerEnabled",
+            "columnName": "timerEnabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "finishedAtEpochMs",
+            "columnName": "finishedAtEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_quiz_sessions_finishedAtEpochMs",
+            "unique": false,
+            "columnNames": [
+              "finishedAtEpochMs"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_quiz_sessions_finishedAtEpochMs` ON `${TABLE_NAME}` (`finishedAtEpochMs`)"
+          }
+        ]
+      },
+      {
+        "tableName": "user_statistics",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`difficulty` TEXT NOT NULL, `gamesPlayed` INTEGER NOT NULL, `bestScore` INTEGER NOT NULL, `totalCorrect` INTEGER NOT NULL, `totalWrong` INTEGER NOT NULL, `bestStreak` INTEGER NOT NULL, PRIMARY KEY(`difficulty`))",
+        "fields": [
+          {
+            "fieldPath": "difficulty",
+            "columnName": "difficulty",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "gamesPlayed",
+            "columnName": "gamesPlayed",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bestScore",
+            "columnName": "bestScore",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "totalCorrect",
+            "columnName": "totalCorrect",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "totalWrong",
+            "columnName": "totalWrong",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "bestStreak",
+            "columnName": "bestStreak",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "difficulty"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '8cbc4c5ff7ebc88833c05cdd15e1c091')"
+    ]
+  }
+}
