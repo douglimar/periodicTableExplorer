@@ -33,5 +33,17 @@ class ElementSearchTest {
         assertEquals(listOf("Br", "Hg"), liquids.map { it.symbol })
     }
 
+    @Test fun inOtherLanguages() {
+        fun first(locale: String, q: String) =
+            ElementSearch.search(TestData.elements(locale), ElementFilter(query = q)).first().symbol
+        assertEquals("W", first("es", "wolframio"))
+        assertEquals("Na", first("de", "natrium"))
+        assertEquals("Nh", first("ja", "ニホニウム"))
+        assertEquals("Fe", first("ko", "철"))
+        assertEquals("Hg", first("zh-CN", "汞"))
+        assertEquals("Au", first("hi", "सोना"))
+        assertEquals("Fe", first("ja", "iron"))
+    }
+
     @Test fun emptyFilterReturnsAll() = assertEquals(118, ElementSearch.search(elements, ElementFilter()).size)
 }

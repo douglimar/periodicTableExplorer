@@ -1,0 +1,1185 @@
+{
+ "locale": "de",
+ "elements": {
+  "1": {
+   "name": "Wasserstoff",
+   "appearance": "Farbloses, geruchloses und leicht entzündliches Gas.",
+   "uses": "Herstellung von Ammoniak für Dünger, Erdölraffination und sauberer Treibstoff in Brennstoffzellen.",
+   "occurrence": "Das häufigste Element im Universum; auf der Erde ist es meist in Wasser und organischen Verbindungen gebunden.",
+   "industry": "Wasserstoff ist zentral für die chemische Industrie, vor allem für das Haber-Bosch-Verfahren zur Ammoniakherstellung.",
+   "natureAndLife": "Er steckt im Wasser und in jedem organischen Molekül; Sterne wie die Sonne leuchten, indem sie Wasserstoff zu Helium verschmelzen.",
+   "curiosity": "Sein Name bedeutet „Wasserbildner“, weil er an der Luft zu Wasser verbrennt.",
+   "everyday": "Er ist Teil des Wassers, das wir trinken, und der Fette, Zucker und Eiweiße in unserer Nahrung."
+  },
+  "2": {
+   "name": "Helium",
+   "appearance": "Farbloses, geruchloses, reaktionsträges Gas.",
+   "uses": "Kühlung der supraleitenden Magnete in MRT-Geräten, Füllung von Ballons und Schutzgas beim Schweißen.",
+   "occurrence": "Zweithäufigstes Element im Universum; auf der Erde wird es aus Erdgaslagerstätten gewonnen.",
+   "industry": "Flüssiges Helium ist unverzichtbar für Kryotechnik und Forschung bei sehr tiefen Temperaturen.",
+   "natureAndLife": "Es entsteht in Sternen und auf der Erde durch den radioaktiven Zerfall von Uran und Thorium im Gestein.",
+   "curiosity": "Es wurde 1868 im Spektrum der Sonne entdeckt, bevor man es auf der Erde fand; sein Name kommt von „helios“, griechisch für Sonne.",
+   "everyday": "Es lässt Partyballons schweben, weil es viel leichter als Luft ist."
+  },
+  "3": {
+   "name": "Lithium",
+   "appearance": "Weiches, silberweißes Metall, das leichteste aller Metalle.",
+   "uses": "Wiederaufladbare Lithium-Ionen-Akkus, hitzebeständiges Glas und Keramik sowie Medikamente gegen bipolare Störungen.",
+   "occurrence": "Kommt in Mineralen wie Spodumen und in Salzlaken vor, etwa in den Salzseen Südamerikas.",
+   "industry": "Die Nachfrage ist mit Elektroautos und tragbarer Elektronik stark gestiegen.",
+   "natureAndLife": "In Spuren in Wasser und Lebewesen vorhanden; eine lebenswichtige Rolle im menschlichen Körper ist nicht bekannt.",
+   "curiosity": "Es ist so leicht, dass es auf Wasser schwimmt, obwohl es damit reagiert.",
+   "everyday": "Es versorgt Handys, Laptops und Elektroautos über Lithium-Ionen-Akkus mit Energie."
+  },
+  "4": {
+   "name": "Beryllium",
+   "appearance": "Hartes, leichtes, stahlgraues Metall.",
+   "uses": "Leichte, steife Legierungen für Luft- und Raumfahrt, Röntgenfenster sowie Federn und Kontakte aus Kupfer-Beryllium.",
+   "occurrence": "Kommt vor allem in den Mineralen Beryll und Bertrandit vor.",
+   "industry": "Wird eingesetzt, wo geringes Gewicht, Steifigkeit und Wärmestabilität nötig sind, etwa bei Satelliten und Teleskopen.",
+   "natureAndLife": "Seine Verbindungen sind als eingeatmeter Staub giftig, und es hat keine biologische Funktion.",
+   "curiosity": "Smaragd und Aquamarin sind Varietäten des Berylls, eines Berylliumminerals.",
+   "everyday": "Die Hauptspiegel des James-Webb-Weltraumteleskops bestehen aus vergoldetem Beryllium."
+  },
+  "5": {
+   "name": "Bor",
+   "appearance": "Hartes, schwarzes oder dunkelbraunes Halbmetall.",
+   "uses": "Borosilikatglas, Glasfaserdämmung, Waschmittel und neutronenabsorbierende Stäbe in Kernreaktoren.",
+   "occurrence": "Wird vor allem aus Boratmineralen wie Borax gewonnen, die in ausgetrockneten Seen vorkommen.",
+   "industry": "Borverbindungen werden in Glas, Keramik, Landwirtschaft und starken Dauermagneten (NdFeB) verwendet.",
+   "natureAndLife": "Es ist ein lebenswichtiger Mikronährstoff für Pflanzen.",
+   "curiosity": "Bornitrid kann Kristalle bilden, die fast so hart wie Diamant sind.",
+   "everyday": "Hitzebeständiges Küchenglas ist oft Borosilikatglas."
+  },
+  "6": {
+   "name": "Kohlenstoff",
+   "appearance": "Nichtmetall, das als schwarzer Graphit, durchsichtiger Diamant und in anderen Formen vorkommt.",
+   "uses": "Brennstoffe, Stahlherstellung, Kunststoffe, Kohlefaser, Bleistifte (Graphit) und Schneidwerkzeuge (Diamant).",
+   "occurrence": "Kommt in Kohle, Erdöl, Erdgas, Kalkstein, als CO₂ in der Atmosphäre und in allen Lebewesen vor.",
+   "industry": "Grundlage der Petrochemie und der meisten Materialien aus Polymeren.",
+   "natureAndLife": "Jedes organische Molekül ist auf einem Kohlenstoffgerüst aufgebaut; er ist das Rückgrat des Lebens.",
+   "curiosity": "Diamant und Graphit sind beide reiner Kohlenstoff; nur die Anordnung der Atome ist verschieden.",
+   "everyday": "Die „Mine“ eines Bleistifts ist in Wirklichkeit Graphit, gemischt mit Ton."
+  },
+  "7": {
+   "name": "Stickstoff",
+   "appearance": "Farbloses, geruchloses und recht reaktionsträges Gas.",
+   "uses": "Dünger (über Ammoniak), Sprengstoffe, Lebensmittelverpackungen und flüssiger Stickstoff zum Einfrieren.",
+   "occurrence": "Macht etwa 78 % der Erdatmosphäre aus.",
+   "industry": "Große Mengen werden zur Ammoniakherstellung und als Schutzgas in Chemie- und Elektronikindustrie verwendet.",
+   "natureAndLife": "Wesentlicher Bestandteil von Proteinen und DNA; Bakterien und Blitze wandeln ihn in Formen um, die Pflanzen nutzen können.",
+   "curiosity": "Flüssiger Stickstoff siedet bei etwa −196 °C.",
+   "everyday": "Chipstüten werden mit Stickstoff gefüllt, damit die Chips frisch und geschützt bleiben."
+  },
+  "8": {
+   "name": "Sauerstoff",
+   "appearance": "Farbloses, geruchloses Gas; flüssig ist er hellblau.",
+   "uses": "Medizinischer Sauerstoff, Stahlherstellung, Schweißen und Wasseraufbereitung.",
+   "occurrence": "Etwa 21 % der Atmosphäre; das häufigste Element der Erdkruste, gebunden in Gestein und Wasser.",
+   "industry": "Wird in großen Mengen bei der Stahlerzeugung und in chemischen Prozessen eingesetzt.",
+   "natureAndLife": "Die meisten Lebewesen brauchen ihn für die Zellatmung; er entsteht bei der Fotosynthese.",
+   "curiosity": "Ozon (O₃), eine Form des Sauerstoffs in der oberen Atmosphäre, absorbiert einen Großteil der UV-Strahlung der Sonne.",
+   "everyday": "Jeder Atemzug bringt Sauerstoff zu unseren Zellen."
+  },
+  "9": {
+   "name": "Fluor",
+   "appearance": "Hellgelbes, äußerst reaktionsfreudiges Gas.",
+   "uses": "Fluorid in Zahnpasta, Antihaftbeschichtungen (PTFE), Kältemittel und Urananreicherung.",
+   "occurrence": "Kommt in Mineralen wie Flussspat (Calciumfluorid) vor.",
+   "industry": "Fluorchemikalien werden für Kunststoffe, Medikamente und die Halbleiterherstellung genutzt.",
+   "natureAndLife": "Fluorid hilft, den Zahnschmelz zu stärken.",
+   "curiosity": "Es ist das elektronegativste aller Elemente.",
+   "everyday": "Antihaft-Pfannen sind oft mit PTFE beschichtet, einem Fluorpolymer."
+  },
+  "10": {
+   "name": "Neon",
+   "appearance": "Farbloses, geruchloses, reaktionsträges Gas, das in einer Entladungsröhre rot-orange leuchtet.",
+   "uses": "Leuchtreklamen, Kontrolllampen, Hochspannungsanzeigen und manche Laser.",
+   "occurrence": "In kleinen Mengen in der Atmosphäre enthalten, aus der es gewonnen wird.",
+   "industry": "Fällt als Nebenprodukt bei der Zerlegung flüssiger Luft an.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Nur die rot-orangen Reklamen leuchten wirklich durch Neon; andere Farben nutzen andere Gase oder Beschichtungen.",
+   "everyday": "Klassische leuchtende Ladenschilder heißen wegen dieses Gases „Neonreklame“."
+  },
+  "11": {
+   "name": "Natrium",
+   "appearance": "Weiches, silbriges Metall, das man mit einem Messer schneiden kann.",
+   "uses": "Kochsalz (Natriumchlorid), Natron, Seife, Glas und Natriumdampflampen für Straßen.",
+   "occurrence": "Kommt im Meerwasser und in Salzlagerstätten vor; wegen seiner Reaktivität nie frei in der Natur.",
+   "industry": "Natriumverbindungen wie Natronlauge und Soda sind Grundstoffe der Industrie.",
+   "natureAndLife": "Unverzichtbar für Nervensignale und den Wasserhaushalt des Körpers.",
+   "curiosity": "Das Metall reagiert heftig mit Wasser und setzt dabei Wasserstoff frei.",
+   "everyday": "Kochsalz besteht zu etwa 40 % seiner Masse aus Natrium."
+  },
+  "12": {
+   "name": "Magnesium",
+   "appearance": "Leichtes, glänzendes, silberweißes Metall.",
+   "uses": "Leichtmetall-Legierungen für Autos, Flugzeuge und Elektronik, Feuerwerk und Mittel gegen Sodbrennen.",
+   "occurrence": "Kommt in Mineralen wie Dolomit und Magnesit vor und ist im Meerwasser gelöst.",
+   "industry": "Magnesiumlegierungen machen Fahrzeuge und Geräte leichter.",
+   "natureAndLife": "Steht im Zentrum des Chlorophylls und wird von Hunderten Enzymen im menschlichen Körper gebraucht.",
+   "curiosity": "Es verbrennt mit einer sehr hellen weißen Flamme.",
+   "everyday": "Magnesiamilch, ein Mittel gegen Sodbrennen, ist Magnesiumhydroxid."
+  },
+  "13": {
+   "name": "Aluminium",
+   "appearance": "Leichtes, silberweißes, korrosionsbeständiges Metall.",
+   "uses": "Getränkedosen, Alufolie, Fensterrahmen, Flugzeuge, Stromleitungen und Kochgeschirr.",
+   "occurrence": "Das häufigste Metall der Erdkruste, gewonnen aus Bauxit.",
+   "industry": "Wird durch Elektrolyse hergestellt, die viel Strom braucht; Recycling spart den Großteil dieser Energie.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Im 19. Jahrhundert war Aluminium wertvoller als Gold, bis eine günstige Elektrolyse erfunden wurde.",
+   "everyday": "Getränkedosen und Alufolie bestehen aus Aluminium."
+  },
+  "14": {
+   "name": "Silicium",
+   "appearance": "Hartes, sprödes, graues Halbmetall mit metallischem Glanz.",
+   "uses": "Computerchips, Solarzellen, Glas, Beton und Silikone.",
+   "occurrence": "Zweithäufigstes Element der Erdkruste, vor allem als Siliciumdioxid (Sand, Quarz) und Silikate.",
+   "industry": "Hochreines Silicium ist die Grundlage der Halbleiterindustrie.",
+   "natureAndLife": "Manche Lebewesen, etwa Kieselalgen und bestimmte Pflanzen, bauen ihre Strukturen aus Siliciumdioxid.",
+   "curiosity": "Das Silicon Valley in Kalifornien ist nach dem Silicium in Chips benannt.",
+   "everyday": "Fensterglas wird hauptsächlich aus Quarzsand hergestellt."
+  },
+  "15": {
+   "name": "Phosphor",
+   "appearance": "Nichtmetall in mehreren Formen, vor allem weißer (wachsartiger) und roter Phosphor.",
+   "uses": "Dünger, Reibflächen von Streichholzschachteln, Waschmittel und Lebensmittelzusätze.",
+   "occurrence": "Kommt vor allem in Phosphatgestein vor.",
+   "industry": "Der Großteil des abgebauten Phosphats wird zu Dünger verarbeitet.",
+   "natureAndLife": "Bestandteil von DNA, ATP (dem Energiemolekül der Zelle), Knochen und Zähnen.",
+   "curiosity": "Weißer Phosphor leuchtet an der Luft im Dunkeln, daher sein Name („Lichtträger“).",
+   "everyday": "Die Reibfläche einer Streichholzschachtel enthält roten Phosphor."
+  },
+  "16": {
+   "name": "Schwefel",
+   "appearance": "Leuchtend gelbes, sprödes Nichtmetall.",
+   "uses": "Schwefelsäure, Dünger, vulkanisierter Gummi, Schwarzpulver und Pilzschutzmittel.",
+   "occurrence": "Kommt an Vulkanen und heißen Quellen, in Sulfid- und Sulfatmineralen und in fossilen Brennstoffen vor.",
+   "industry": "Schwefelsäure ist eine der meistproduzierten Chemikalien der Welt.",
+   "natureAndLife": "Bestandteil einiger Aminosäuren wie Cystein und Methionin.",
+   "curiosity": "Der Geruch fauler Eier stammt von Schwefelwasserstoff, einer Schwefelverbindung.",
+   "everyday": "Autoreifen werden durch Vulkanisieren des Gummis mit Schwefel haltbar."
+  },
+  "17": {
+   "name": "Chlor",
+   "appearance": "Gelbgrünes Gas mit stechendem, reizendem Geruch.",
+   "uses": "Wasserdesinfektion, PVC-Kunststoff, Bleichmittel und viele Medikamente.",
+   "occurrence": "Kommt vor allem als Chlorid im Meerwasser und in Salzlagerstätten vor.",
+   "industry": "Wird zusammen mit Natronlauge durch Elektrolyse von Salzwasser hergestellt.",
+   "natureAndLife": "Chloridionen sind wichtig für die Körperflüssigkeiten und die Magensäure.",
+   "curiosity": "Die Chlorung von Trinkwasser hat Krankheiten wie Cholera und Typhus stark zurückgedrängt.",
+   "everyday": "Poolchemikalien und Haushaltsbleiche enthalten Chlorverbindungen."
+  },
+  "18": {
+   "name": "Argon",
+   "appearance": "Farbloses, geruchloses, reaktionsträges Gas.",
+   "uses": "Schutzgas beim Schweißen und Füllgas für Glühlampen und Isolierglasfenster.",
+   "occurrence": "Dritthäufigstes Gas der Atmosphäre, etwa 0,93 %.",
+   "industry": "Wird bei der Zerlegung flüssiger Luft gewonnen.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Sein Name bedeutet auf Griechisch „träge“, weil es kaum mit etwas reagiert.",
+   "everyday": "Manche Fenster sind mit Argon gefüllt, um die Wärmedämmung zu verbessern."
+  },
+  "19": {
+   "name": "Kalium",
+   "appearance": "Weiches, silbriges Metall, das an der Luft schnell anläuft.",
+   "uses": "Dünger (Kali), Seife, Glas und manche Medikamente.",
+   "occurrence": "Kommt in Mineralen wie Sylvin und im Meerwasser vor.",
+   "industry": "Der größte Teil des Kaliums wird zu Dünger verarbeitet.",
+   "natureAndLife": "Unverzichtbar für Nervenimpulse, Muskelkontraktion und Herzschlag.",
+   "curiosity": "Sein Symbol K kommt von „Kalium“, seinem lateinischen Namen.",
+   "everyday": "Bananen, Bohnen und Kartoffeln sind gute Kaliumquellen."
+  },
+  "20": {
+   "name": "Calcium",
+   "appearance": "Weiches, silbergraues Metall.",
+   "uses": "Zement, Kalk, Gips, Stahlherstellung und Nahrungsergänzungsmittel.",
+   "occurrence": "Sehr häufig in Kalkstein, Marmor, Kreide und Gips.",
+   "industry": "Kalkstein und Kalk sind Grundstoffe für Bauwesen und chemische Industrie.",
+   "natureAndLife": "Wichtigstes Mineral in Knochen und Zähnen und unverzichtbar für Muskeln und Blutgerinnung.",
+   "curiosity": "Eierschalen und Muscheln bestehen überwiegend aus Calciumcarbonat.",
+   "everyday": "Milch und Käse sind bekannte Calciumquellen."
+  },
+  "21": {
+   "name": "Scandium",
+   "appearance": "Weiches, silberweißes Metall.",
+   "uses": "Leichte Aluminium-Scandium-Legierungen für Sportgeräte und Luftfahrt sowie Halogen-Metalldampflampen.",
+   "occurrence": "In vielen Mineralen fein verteilt und selten angereichert; wird als Nebenprodukt anderer Bergwerke gewonnen.",
+   "industry": "Der hohe Preis beschränkt den Einsatz auf Speziallegierungen und Beleuchtung.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Mendelejew sagte seine Existenz vor der Entdeckung voraus und nannte es „Eka-Bor“.",
+   "everyday": "Manche hochwertigen Fahrradrahmen und Baseballschläger bestehen aus Scandiumlegierungen."
+  },
+  "22": {
+   "name": "Titan",
+   "appearance": "Festes, leichtes, silbergraues und korrosionsbeständiges Metall.",
+   "uses": "Flugzeuge, Implantate und Prothesen sowie Titandioxid, ein weißes Pigment.",
+   "occurrence": "Kommt in Mineralen wie Rutil und Ilmenit vor.",
+   "industry": "Der größte Teil wird als Titandioxid in Farben, Kunststoffen und Papier verwendet.",
+   "natureAndLife": "Der Körper verträgt es gut, deshalb wird es für Implantate genutzt.",
+   "curiosity": "Es ist so fest wie viele Stähle, aber etwa 45 % leichter.",
+   "everyday": "Weiße Farbe und viele Sonnencremes enthalten Titandioxid."
+  },
+  "23": {
+   "name": "Vanadium",
+   "appearance": "Hartes, silbergraues Metall.",
+   "uses": "Härtung von Stahl für Werkzeuge und Federn sowie Vanadium-Redox-Flow-Batterien.",
+   "occurrence": "Kommt in Mineralen wie Vanadinit und in manchen Rohölen vor.",
+   "industry": "Etwa 90 % des Vanadiums gehen in Stahllegierungen.",
+   "natureAndLife": "Manche Meerestiere, etwa Seescheiden, reichern Vanadium in ihren Blutzellen an.",
+   "curiosity": "Benannt nach Vanadís, einem Namen der nordischen Göttin Freyja, wegen seiner farbigen Verbindungen.",
+   "everyday": "Viele Schraubenschlüssel bestehen aus Chrom-Vanadium-Stahl."
+  },
+  "24": {
+   "name": "Chrom",
+   "appearance": "Hartes, glänzendes, stahlgraues Metall.",
+   "uses": "Edelstahl, Verchromung und Pigmente.",
+   "occurrence": "Wird aus dem Mineral Chromit gewonnen.",
+   "industry": "Chrom sorgt dafür, dass Edelstahl nicht rostet.",
+   "natureAndLife": "Dreiwertiges Chrom ist ein Spurennährstoff; sechswertiges Chrom ist giftig.",
+   "curiosity": "Das Grün der Smaragde und das Rot der Rubine stammen von kleinen Mengen Chrom.",
+   "everyday": "Glänzende Wasserhähne und Zierleisten an Autos sind oft verchromt."
+  },
+  "25": {
+   "name": "Mangan",
+   "appearance": "Hartes, sprödes, silbergraues Metall.",
+   "uses": "Stahlherstellung, Aluminiumlegierungen und Alkalibatterien.",
+   "occurrence": "Kommt in Mineralen wie Pyrolusit vor; manganreiche Knollen bedecken Teile des Meeresbodens.",
+   "industry": "In der Stahlherstellung unverzichtbar, um Schwefel und Sauerstoff zu entfernen und Festigkeit zu geben.",
+   "natureAndLife": "Spurenelement für Enzyme, darunter das, mit dem Pflanzen bei der Fotosynthese Wasser spalten.",
+   "curiosity": "Brasilien ist einer der wichtigen Manganproduzenten der Welt.",
+   "everyday": "Gewöhnliche Alkalibatterien enthalten Mangandioxid."
+  },
+  "26": {
+   "name": "Eisen",
+   "appearance": "Silbergraues, magnetisches Metall, das an feuchter Luft rostet.",
+   "uses": "Stahl für Gebäude, Autos, Werkzeuge und Maschinen.",
+   "occurrence": "Vierthäufigstes Element der Erdkruste; zu den Erzen gehören Hämatit und Magnetit. Der Erdkern besteht größtenteils aus Eisen.",
+   "industry": "Das meistgenutzte Metall der Welt, vor allem als Stahl.",
+   "natureAndLife": "Bestandteil des Hämoglobins, das Sauerstoff im Blut transportiert.",
+   "curiosity": "Brasilien gehört zu den größten Exporteuren von Eisenerz.",
+   "everyday": "Bohnen, rotes Fleisch und dunkelgrünes Blattgemüse liefern Eisen in unserer Ernährung."
+  },
+  "27": {
+   "name": "Cobalt",
+   "appearance": "Hartes, glänzendes, bläulich-graues magnetisches Metall.",
+   "uses": "Kathoden wiederaufladbarer Akkus, Superlegierungen für Strahltriebwerke, Magnete und blaue Pigmente.",
+   "occurrence": "Wird meist als Nebenprodukt des Kupfer- und Nickelbergbaus gewonnen.",
+   "industry": "Die Akkuproduktion ist heute die größte Verwendung von Cobalt.",
+   "natureAndLife": "Steht im Zentrum von Vitamin B12.",
+   "curiosity": "„Kobaltblau“ färbt seit Jahrhunderten Glas und Keramik.",
+   "everyday": "Viele Handy- und Laptop-Akkus enthalten Cobalt."
+  },
+  "28": {
+   "name": "Nickel",
+   "appearance": "Silberweißes, hartes, leicht magnetisches Metall.",
+   "uses": "Edelstahl, wiederaufladbare Akkus, Münzen und Beschichtungen.",
+   "occurrence": "Kommt in Laterit- und Sulfiderzen vor; der Erdkern enthält Nickel zusammen mit Eisen.",
+   "industry": "Etwa zwei Drittel des Nickels werden zu Edelstahl verarbeitet.",
+   "natureAndLife": "Manche Pflanzen und Mikroorganismen brauchen Nickel; manche Menschen reagieren auf der Haut allergisch darauf.",
+   "curiosity": "Viele Eisenmeteoriten sind Legierungen aus Eisen und Nickel.",
+   "everyday": "Viele Münzen enthalten Nickel."
+  },
+  "29": {
+   "name": "Kupfer",
+   "appearance": "Rötlich-oranges, glänzendes Metall, das mit der Zeit grün wird.",
+   "uses": "Elektrische Leitungen, Wasserrohre, Motoren und Legierungen wie Messing und Bronze.",
+   "occurrence": "Kommt in Erzen wie Kupferkies und gelegentlich gediegen vor.",
+   "industry": "Seine hervorragende elektrische Leitfähigkeit macht es unverzichtbar für Stromnetze und Elektronik.",
+   "natureAndLife": "Spurenelement für Enzyme der Atmung und des Eisenstoffwechsels.",
+   "curiosity": "Die Freiheitsstatue ist mit Kupfer überzogen; ihre grüne Farbe ist eine mit der Zeit gebildete Patina.",
+   "everyday": "Die Drähte in Stromkabeln bestehen meist aus Kupfer."
+  },
+  "30": {
+   "name": "Zink",
+   "appearance": "Bläulich-weißes, mäßig hartes Metall.",
+   "uses": "Verzinken von Stahl gegen Rost, Messing, Druckguss und Batterien.",
+   "occurrence": "Kommt vor allem im Mineral Zinkblende (Zinksulfid) vor.",
+   "industry": "Etwa die Hälfte des Zinks schützt Stahl durch Verzinken.",
+   "natureAndLife": "Unverzichtbar für das Immunsystem und viele Enzyme.",
+   "curiosity": "Messing ist eine Legierung aus Kupfer und Zink.",
+   "everyday": "Zinkoxid steckt in manchen Sonnencremes und Wundschutzcremes für Babys."
+  },
+  "31": {
+   "name": "Gallium",
+   "appearance": "Weiches, silbriges Metall, das in der Hand schmilzt.",
+   "uses": "LEDs, Solarzellen und Hochfrequenzelektronik (Galliumarsenid und Galliumnitrid).",
+   "occurrence": "Fällt als Nebenprodukt bei der Aluminium- und Zinkgewinnung an.",
+   "industry": "Wichtig für Halbleiter in Handys und Beleuchtung.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Es schmilzt bei etwa 30 °C und wird daher in der Handfläche flüssig.",
+   "everyday": "Blaue und weiße LEDs beruhen auf Galliumnitrid."
+  },
+  "32": {
+   "name": "Germanium",
+   "appearance": "Hartes, grauweißes, glänzendes Halbmetall.",
+   "uses": "Glasfasern, Infrarotoptik und Elektronik.",
+   "occurrence": "Wird vor allem als Nebenprodukt der Zinkverarbeitung gewonnen.",
+   "industry": "Die ersten Transistoren bestanden aus Germanium, bevor Silicium es ablöste.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Mendelejew sagte es als „Eka-Silicium“ voraus, Jahre vor seiner Entdeckung 1886.",
+   "everyday": "Nachtsicht- und Wärmebildkameras verwenden oft Linsen aus Germanium."
+  },
+  "33": {
+   "name": "Arsen",
+   "appearance": "Graues, sprödes Halbmetall.",
+   "uses": "Halbleiter (Galliumarsenid), früher Holzschutz, und einige Medikamente.",
+   "occurrence": "Kommt in Mineralen wie Arsenkies und manchmal im Grundwasser vor.",
+   "industry": "Wegen seiner Giftigkeit wird es immer weniger verwendet.",
+   "natureAndLife": "Giftig für Menschen; natürliches Arsen im Brunnenwasser ist in manchen Regionen ein Gesundheitsproblem.",
+   "curiosity": "Es sublimiert: Beim Erhitzen unter Normaldruck geht es direkt vom festen in den gasförmigen Zustand über.",
+   "everyday": "Manche LEDs und Handybauteile enthalten Galliumarsenid."
+  },
+  "34": {
+   "name": "Selen",
+   "appearance": "Nichtmetall; die graue Form sieht metallisch aus und leitet Strom bei Licht besser.",
+   "uses": "Glasherstellung (zum Entfärben), Elektronik, Pigmente und Nahrungsergänzungsmittel.",
+   "occurrence": "Fällt als Nebenprodukt der Kupferraffination an.",
+   "industry": "Seine Lichtempfindlichkeit wurde in den ersten Fotokopierern genutzt.",
+   "natureAndLife": "Ein lebenswichtiges Spurenelement, im Übermaß aber giftig.",
+   "curiosity": "Paranüsse gehören zu den selenreichsten Lebensmitteln.",
+   "everyday": "Manche Shampoos gegen Schuppen enthalten Selensulfid."
+  },
+  "35": {
+   "name": "Brom",
+   "appearance": "Dunkelrote Flüssigkeit, die rotbraunen Dampf abgibt.",
+   "uses": "Flammschutzmittel, Wasseraufbereitung, Bohrflüssigkeiten und einige Medikamente.",
+   "occurrence": "Kommt als Bromid im Meerwasser und in Salzseen wie dem Toten Meer vor.",
+   "industry": "Wird vor allem zur Herstellung von Flammschutzmitteln verwendet.",
+   "natureAndLife": "Manche Meeresschnecken erzeugen einen bromhaltigen Purpurfarbstoff.",
+   "curiosity": "Es ist eines von nur zwei Elementen, die bei Raumtemperatur flüssig sind; das andere ist Quecksilber.",
+   "everyday": "Manche Pools und Whirlpools werden mit Brom statt Chlor desinfiziert."
+  },
+  "36": {
+   "name": "Krypton",
+   "appearance": "Farbloses, geruchloses, reaktionsträges Gas.",
+   "uses": "Energiesparfenster, manche Lampen und Fotoblitze sowie Laser.",
+   "occurrence": "In winzigen Mengen in der Atmosphäre enthalten.",
+   "industry": "Wird aus flüssiger Luft gewonnen.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Sein Name bedeutet auf Griechisch „verborgen“; von 1960 bis 1983 war der Meter über eine Wellenlänge des Kryptonlichts definiert.",
+   "everyday": "Manche Isolierglasfenster sind zur Dämmung mit Krypton gefüllt."
+  },
+  "37": {
+   "name": "Rubidium",
+   "appearance": "Weiches, silberweißes Metall, das heftig mit Wasser reagiert.",
+   "uses": "Atomuhren, Forschung und einige Spezialgläser.",
+   "occurrence": "Kommt in Mineralen wie Lepidolith und Pollucit vor.",
+   "industry": "Die kommerzielle Nutzung ist gering und speziell.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt; der Körper behandelt es ähnlich wie Kalium.",
+   "curiosity": "Es wurde 1861 an seinen roten Spektrallinien entdeckt, die ihm den Namen gaben (lateinisch „rubidus“, dunkelrot).",
+   "everyday": "Rubidium-Atomuhren helfen bei der Zeitgebung in Navigationssatelliten und Telekommunikationsnetzen."
+  },
+  "38": {
+   "name": "Strontium",
+   "appearance": "Weiches, silbriges Metall, das an der Luft gelblich wird.",
+   "uses": "Rotes Feuerwerk und Signalfackeln sowie einige Keramikmagnete.",
+   "occurrence": "Kommt in den Mineralen Coelestin und Strontianit vor.",
+   "industry": "Wird in der Pyrotechnik und in Ferritmagneten eingesetzt.",
+   "natureAndLife": "Der Körper behandelt es wie Calcium und lagert es in den Knochen ein.",
+   "curiosity": "Es wurde nach Strontian benannt, einem Dorf in Schottland, wo sein Mineral gefunden wurde.",
+   "everyday": "Das leuchtende Rot im Feuerwerk stammt von Strontiumsalzen."
+  },
+  "39": {
+   "name": "Yttrium",
+   "appearance": "Silbriges Metall, an der Luft relativ beständig.",
+   "uses": "Rote Leuchtstoffe in alten Fernsehern, LEDs, Laser (YAG) und Supraleiter.",
+   "occurrence": "Kommt zusammen mit Seltenen Erden in Mineralen wie Monazit und Xenotim vor.",
+   "industry": "Wichtig für Beleuchtung, Laser und Hightech-Keramik.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Es ist eines von vier Elementen, die nach dem schwedischen Dorf Ytterby benannt sind.",
+   "everyday": "Viele weiße LEDs nutzen einen Leuchtstoff aus Yttrium-Aluminium-Granat."
+  },
+  "40": {
+   "name": "Zirconium",
+   "appearance": "Festes, silbergraues, korrosionsbeständiges Metall.",
+   "uses": "Hüllrohre für Kernbrennstoff, Keramik, künstliche Edelsteine (Zirkonia) und Zahnimplantate.",
+   "occurrence": "Kommt vor allem im Mineral Zirkon vor.",
+   "industry": "Es fängt kaum Neutronen ein und ist deshalb ideal für Kernreaktoren.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt, und es ist wenig giftig.",
+   "curiosity": "Manche Zirkonkristalle sind über 4 Milliarden Jahre alt und gehören zu den ältesten Materialien der Erde.",
+   "everyday": "Zirkonia, eine Diamantimitation, ist Zirconiumoxid."
+  },
+  "41": {
+   "name": "Niob",
+   "appearance": "Weiches, graues, dehnbares Metall.",
+   "uses": "Hochfeste Stähle für Pipelines und Autos, supraleitende Magnete und Legierungen für Strahltriebwerke.",
+   "occurrence": "Kommt in Mineralen wie Pyrochlor und Columbit vor.",
+   "industry": "Brasilien produziert den größten Teil des Niobs der Welt, vor allem in Minas Gerais.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Niob-Titan-Drähte stecken in den supraleitenden Magneten von MRT-Geräten und Teilchenbeschleunigern.",
+   "everyday": "Kleine Mengen Niob verstärken den Stahl in Brücken, Autos und Gaspipelines."
+  },
+  "42": {
+   "name": "Molybdän",
+   "appearance": "Silbergraues Metall mit sehr hohem Schmelzpunkt.",
+   "uses": "Hochfeste und hitzebeständige Stähle, Katalysatoren und Schmierstoffe (Molybdändisulfid).",
+   "occurrence": "Wird vor allem aus Molybdänit und als Nebenprodukt des Kupferbergbaus gewonnen.",
+   "industry": "Der größte Teil fließt in Stahllegierungen.",
+   "natureAndLife": "Ein lebenswichtiges Spurenelement; Enzyme stickstofffixierender Bakterien sind darauf angewiesen.",
+   "curiosity": "Sein Name kommt vom griechischen Wort für Blei, weil sein Erz mit Bleierz verwechselt wurde.",
+   "everyday": "Hülsenfrüchte wie Bohnen und Linsen enthalten Molybdän."
+  },
+  "43": {
+   "name": "Technetium",
+   "appearance": "Silbergraues radioaktives Metall.",
+   "uses": "Technetium-99m ist das meistverwendete Radioisotop in der medizinischen Bildgebung.",
+   "occurrence": "In der Natur fast nicht vorhanden; wird in Kernreaktoren erzeugt.",
+   "industry": "Wird für die Nuklearmedizin in Molybdän-99-Generatoren gewonnen.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Es war 1937 das erste künstlich hergestellte Element; sein Name bedeutet auf Griechisch „künstlich“.",
+   "everyday": "Millionen Knochen- und Herzszintigrafien nutzen jedes Jahr Technetium-99m."
+  },
+  "44": {
+   "name": "Ruthenium",
+   "appearance": "Hartes, silberweißes Metall.",
+   "uses": "Elektrische Kontakte, Festplattenbeschichtungen, Katalysatoren und verschleißfeste Legierungen.",
+   "occurrence": "Kommt mit Platinerzen in Russland, Südafrika und Nordamerika vor.",
+   "industry": "Wird vor allem in Elektronik und chemischer Industrie verwendet.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Sein Name kommt von „Ruthenia“, dem lateinischen Namen für Russland.",
+   "everyday": "Manche Füllfederspitzen und Schmuckstücke enthalten Rutheniumlegierungen."
+  },
+  "45": {
+   "name": "Rhodium",
+   "appearance": "Hartes, silberweißes, stark spiegelndes Metall.",
+   "uses": "Autokatalysatoren, Schmuckbeschichtungen und Reflektoren.",
+   "occurrence": "Sehr selten; wird aus Platin- und Nickelerzen gewonnen.",
+   "industry": "Der größte Teil dient in Katalysatoren zur Verringerung von Stickoxiden.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Es gehört zu den seltensten und teuersten Edelmetallen.",
+   "everyday": "Weißgoldschmuck wird oft rhodiniert, damit er glänzt."
+  },
+  "46": {
+   "name": "Palladium",
+   "appearance": "Silberweißes, weiches, dehnbares Metall.",
+   "uses": "Autokatalysatoren, Elektronik, Zahnmedizin und Wasserstoffreinigung.",
+   "occurrence": "Wird vor allem aus Nickel- und Platinerzen in Russland und Südafrika gewonnen.",
+   "industry": "Der größte Teil geht in Katalysatoren von Benzinautos.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Es kann bis zu etwa das 900-Fache seines eigenen Volumens an Wasserstoff aufnehmen.",
+   "everyday": "Der Katalysator unter vielen Autos enthält Palladium."
+  },
+  "47": {
+   "name": "Silber",
+   "appearance": "Glänzendes, weißes, weiches Metall.",
+   "uses": "Schmuck, Tafelsilber, Elektronik, Solarmodule, Spiegel und antibakterielle Produkte.",
+   "occurrence": "Kommt gediegen und in Blei-, Kupfer- und Zinkerzen vor.",
+   "industry": "Es hat die höchste elektrische Leitfähigkeit aller Metalle.",
+   "natureAndLife": "Silberionen sind für viele Mikroorganismen giftig.",
+   "curiosity": "Sein Symbol Ag kommt von „argentum“, lateinisch für Silber; Argentinien ist danach benannt.",
+   "everyday": "Silber wird für Schmuck, Besteck und manche Wundauflagen verwendet."
+  },
+  "48": {
+   "name": "Cadmium",
+   "appearance": "Weiches, bläulich-weißes Metall.",
+   "uses": "Nickel-Cadmium-Akkus, Pigmente, Beschichtungen und Solarzellen (Cadmiumtellurid).",
+   "occurrence": "Fällt als Nebenprodukt der Zinkgewinnung an.",
+   "industry": "Wegen seiner Giftigkeit ist der Einsatz in vielen Ländern eingeschränkt.",
+   "natureAndLife": "Giftig; es reichert sich in den Nieren an. Tabakrauch ist eine Belastungsquelle.",
+   "curiosity": "Cadmiumpigmente liefern die leuchtenden Gelb- und Rottöne, die Künstler verwenden.",
+   "everyday": "Manche älteren Akkus sind Nickel-Cadmium-Akkus (NiCd)."
+  },
+  "49": {
+   "name": "Indium",
+   "appearance": "Sehr weiches, silberweißes Metall.",
+   "uses": "Indiumzinnoxid (ITO), ein durchsichtiger Leiter in Touchscreens und Displays.",
+   "occurrence": "Fällt als Nebenprodukt der Zinkgewinnung an.",
+   "industry": "Der größte Teil wird für ITO-Schichten in Flachbildschirmen verwendet.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Ein Indiumstab „schreit“ beim Biegen mit einem hohen Ton.",
+   "everyday": "Der Touchscreen eines Handys hat eine dünne, unsichtbare indiumhaltige Schicht."
+  },
+  "50": {
+   "name": "Zinn",
+   "appearance": "Silberweißes, weiches, formbares Metall.",
+   "uses": "Lot für Elektronik, Verzinnung von Dosen, Bronze und Zinngeschirr.",
+   "occurrence": "Wird vor allem aus dem Mineral Kassiterit gewonnen.",
+   "industry": "Lot für elektronische Schaltungen ist die größte Verwendung von Zinn.",
+   "natureAndLife": "Eine lebenswichtige biologische Funktion ist nicht bekannt.",
+   "curiosity": "Bronze, eine Legierung aus Kupfer und Zinn, gab der Bronzezeit ihren Namen.",
+   "everyday": "„Blechdosen“ bestehen eigentlich aus Stahl mit einer dünnen Zinnschicht."
+  },
+  "51": {
+   "name": "Antimon",
+   "appearance": "Sprödes, silbergraues Halbmetall.",
+   "uses": "Flammschutzmittel, Legierungen für Bleiakkus und einige Halbleiter.",
+   "occurrence": "Wird vor allem aus dem Mineral Antimonit gewonnen.",
+   "industry": "Der größte Teil geht in Flammschutzmittel.",
+   "natureAndLife": "In größeren Mengen giftig; es hat keine biologische Funktion.",
+   "curiosity": "Im alten Ägypten wurde gemahlener Antimonit als schwarze Augenschminke (Kajal) verwendet.",
+   "everyday": "Autobatterien nutzen Bleilegierungen, die Antimon enthalten können."
+  },
+  "52": {
+   "name": "Tellur",
+   "appearance": "Sprödes, silberweißes Halbmetall.",
+   "uses": "Solarmodule (Cadmiumtellurid), thermoelektrische Geräte und Legierungen.",
+   "occurrence": "Selten; fällt als Nebenprodukt der Kupferraffination an.",
+   "industry": "Wichtig für Dünnschicht-Solarzellen.",
+   "natureAndLife": "Kontakt damit kann dem Atem einen knoblauchartigen Geruch geben.",
+   "curiosity": "Sein Name kommt von „tellus“, lateinisch für Erde.",
+   "everyday": "Manche Solarparks verwenden Cadmiumtellurid-Module."
+  },
+  "53": {
+   "name": "Iod",
+   "appearance": "Glänzender, schwarzvioletter Feststoff, der violetten Dampf abgibt.",
+   "uses": "Iodsalz, Desinfektionsmittel, Kontrastmittel in der Medizin und Behandlung von Schilddrüsenerkrankungen.",
+   "occurrence": "Kommt im Meerwasser, in Algen und in Lagerstätten in Chile vor.",
+   "industry": "Chile und Japan sind die wichtigsten Produzenten.",
+   "natureAndLife": "Unverzichtbar für Schilddrüsenhormone; Mangel kann einen Kropf verursachen.",
+   "curiosity": "Beim Erhitzen sublimiert es zu schönem violettem Dampf; sein Name kommt vom griechischen Wort für violett.",
+   "everyday": "In vielen Ländern, auch in Brasilien, ist Speisesalz gesetzlich iodiert."
+  },
+  "54": {
+   "name": "Xenon",
+   "appearance": "Farbloses, geruchloses, dichtes Edelgas.",
+   "uses": "Autoscheinwerfer und Blitzlampen, Narkose und Ionenantriebe für Raumsonden.",
+   "occurrence": "In sehr kleinen Mengen in der Atmosphäre enthalten.",
+   "industry": "Wird aus flüssiger Luft gewonnen; wegen seiner Seltenheit teuer.",
+   "natureAndLife": "Es hat keine biologische Funktion, kann aber betäubend wirken.",
+   "curiosity": "Obwohl es ein Edelgas ist, bildet es Verbindungen; 1962 wurde Xenonhexafluoroplatinat hergestellt.",
+   "everyday": "Helle, bläulich-weiße „Xenon“-Scheinwerfer mancher Autos nutzen dieses Gas."
+  },
+  "55": {
+   "name": "Caesium",
+   "appearance": "Weiches, goldfarbenes Metall, das knapp über Raumtemperatur schmilzt.",
+   "uses": "Atomuhren, Bohrflüssigkeiten für Ölquellen und Forschung.",
+   "occurrence": "Kommt vor allem im Mineral Pollucit vor.",
+   "industry": "Caesiumformiat-Lösungen werden bei tiefen Öl- und Gasbohrungen eingesetzt.",
+   "natureAndLife": "Es hat keine biologische Funktion; radioaktives Caesium-137 ist nach Atomunfällen ein Problem.",
+   "curiosity": "Die Sekunde ist über eine Frequenz des Caesium-133-Atoms definiert.",
+   "everyday": "Die Zeitsignale von Handys und GPS gehen auf Caesium-Atomuhren zurück."
+  },
+  "56": {
+   "name": "Barium",
+   "appearance": "Weiches, silbriges Metall.",
+   "uses": "Bohrschlämme für Ölquellen, Röntgenkontrastmittel (Bariumsulfat) und grünes Feuerwerk.",
+   "occurrence": "Kommt in den Mineralen Baryt und Witherit vor.",
+   "industry": "Der größte Teil des Baryts wird von der Öl- und Gasindustrie genutzt.",
+   "natureAndLife": "Lösliche Bariumverbindungen sind giftig; unlösliches Bariumsulfat kann für Untersuchungen gefahrlos geschluckt werden.",
+   "curiosity": "Sein Name kommt vom griechischen „barys“, schwer.",
+   "everyday": "Grünes Feuerwerk verdankt seine Farbe Bariumsalzen."
+  },
+  "57": {
+   "name": "Lanthan",
+   "appearance": "Weiches, silberweißes Metall.",
+   "uses": "Kameraobjektive, Akkus für Hybridautos (Nickel-Metallhydrid) und Katalysatoren für die Erdölraffination.",
+   "occurrence": "Kommt in den Seltenerdmineralen Monazit und Bastnäsit vor.",
+   "industry": "Lanthanoxid verbessert die optische Qualität hochwertiger Gläser.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Es gibt den Lanthanoiden ihren Namen, der Reihe, die mit ihm beginnt.",
+   "everyday": "Viele Kamera- und Teleskopobjektive enthalten Lanthanglas."
+  },
+  "58": {
+   "name": "Cer",
+   "appearance": "Weiches, dehnbares, eisengraues Metall.",
+   "uses": "Glaspolitur, Autokatalysatoren, Feuersteine für Feuerzeuge und selbstreinigende Backöfen.",
+   "occurrence": "Das häufigste Seltenerdelement, kommt in Monazit und Bastnäsit vor.",
+   "industry": "Ceroxid ist das Standardpulver zum Polieren von Glas und Linsen.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Es wurde nach dem Zwergplaneten Ceres benannt, der kurz zuvor entdeckt worden war.",
+   "everyday": "Der Funke eines Feuerzeugsteins stammt von einer cerreichen Legierung."
+  },
+  "59": {
+   "name": "Praseodym",
+   "appearance": "Weiches, silbriges Metall, das eine grüne Oxidschicht bildet.",
+   "uses": "Starke Magnete (mit Neodym), Legierungen für Flugzeugtriebwerke sowie gelbgrünes Glas und Keramik.",
+   "occurrence": "Kommt in Monazit und Bastnäsit vor.",
+   "industry": "Wird in Dauermagneten oft mit Neodym gemischt.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Sein Name bedeutet auf Griechisch „grüner Zwilling“, weil es von Neodym getrennt wurde.",
+   "everyday": "Schweißerbrillen können Glas mit Praseodym und Neodym enthalten, um grelles Licht zu filtern."
+  },
+  "60": {
+   "name": "Neodym",
+   "appearance": "Silbriges Metall, das an der Luft schnell anläuft.",
+   "uses": "Die stärksten Dauermagnete (NdFeB) für Motoren, Windkraftanlagen, Kopfhörer und Festplatten.",
+   "occurrence": "Kommt in Monazit und Bastnäsit vor.",
+   "industry": "Die Nachfrage wächst mit Elektroautos und Windenergie.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Ein kleiner Neodymmagnet kann mehr als das Tausendfache seines eigenen Gewichts heben.",
+   "everyday": "In Ohrhörern und Handylautsprechern stecken winzige Neodymmagnete."
+  },
+  "61": {
+   "name": "Promethium",
+   "appearance": "Radioaktives Metall; es leuchtet wegen seiner Radioaktivität schwach.",
+   "uses": "Früher Leuchtfarben, Atombatterien und Dickenmessgeräte.",
+   "occurrence": "In der Natur äußerst selten; wird in Kernreaktoren erzeugt.",
+   "industry": "Wegen seiner Radioaktivität gibt es nur wenige, spezielle Anwendungen.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Prometheus, der in der griechischen Sage den Göttern das Feuer stahl.",
+   "everyday": "In Alltagsprodukten kommt es heute nicht vor."
+  },
+  "62": {
+   "name": "Samarium",
+   "appearance": "Silbriges Metall, an der Luft recht beständig.",
+   "uses": "Samarium-Cobalt-Magnete für hohe Temperaturen und Krebsbehandlung (Samarium-153).",
+   "occurrence": "Kommt in Monazit und Bastnäsit vor.",
+   "industry": "Samarium-Cobalt-Magnete werden in Luft- und Raumfahrt sowie Militärtechnik eingesetzt.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Es war das erste nach einer Person benannte Element, über das Mineral Samarskit, benannt nach dem Bergbeamten Wassili Samarski-Bychowez.",
+   "everyday": "Manche hochwertigen E-Gitarren-Tonabnehmer nutzen Samarium-Cobalt-Magnete."
+  },
+  "63": {
+   "name": "Europium",
+   "appearance": "Weiches, silbriges Metall, das reaktionsfreudigste der Lanthanoide.",
+   "uses": "Rote und blaue Leuchtstoffe in Bildschirmen und Lampen sowie Fälschungsschutz auf Banknoten.",
+   "occurrence": "Kommt in Monazit und Bastnäsit vor.",
+   "industry": "Wird vor allem wegen seines Leuchtens verwendet.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Euro-Banknoten enthalten Europiumverbindungen, die unter UV-Licht leuchten.",
+   "everyday": "Leuchtstofflampen und manche Bildschirme erzeugen mit Europium rotes Licht."
+  },
+  "64": {
+   "name": "Gadolinium",
+   "appearance": "Silberweißes, formbares Metall.",
+   "uses": "Kontrastmittel für MRT, Neutronenabschirmung und Datenspeicherung.",
+   "occurrence": "Kommt in Monazit und Bastnäsit vor.",
+   "industry": "Es fängt Neutronen sehr gut ein, was in der Kerntechnik nützlich ist.",
+   "natureAndLife": "Freie Gadoliniumionen sind giftig, deshalb binden medizinische Kontrastmittel es in sichere Moleküle.",
+   "curiosity": "Es ist nur unterhalb von etwa 20 °C magnetisch, also nahe der Raumtemperatur.",
+   "everyday": "Viele MRT-Untersuchungen nutzen gadoliniumhaltige Kontrastmittel für bessere Bilder."
+  },
+  "65": {
+   "name": "Terbium",
+   "appearance": "Weiches, silbergraues Metall.",
+   "uses": "Grüne Leuchtstoffe für Bildschirme und Lampen, magnetostriktive Legierungen (Terfenol-D) und Brennstoffzellen.",
+   "occurrence": "Kommt in Monazit, Xenotim und manchen Tonen vor.",
+   "industry": "Wird vor allem für grünes Licht und in Spezialmagneten verwendet.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Ein weiteres Element, das nach dem schwedischen Dorf Ytterby benannt ist.",
+   "everyday": "Das Grün mancher Leuchtstofflampen stammt von Terbium."
+  },
+  "66": {
+   "name": "Dysprosium",
+   "appearance": "Glänzendes, silbriges Metall.",
+   "uses": "Wird Neodymmagneten zugesetzt, damit sie in Elektromotoren auch bei höheren Temperaturen funktionieren.",
+   "occurrence": "Kommt in Xenotim und in Ionenadsorptions-Tonen vor.",
+   "industry": "Wichtig für Motoren von Elektroautos und Windkraftanlagen.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Sein Name kommt vom griechischen „dysprositos“, „schwer zugänglich“.",
+   "everyday": "Die Motoren vieler Elektroautos enthalten Dysprosium in ihren Magneten."
+  },
+  "67": {
+   "name": "Holmium",
+   "appearance": "Weiches, silbriges Metall.",
+   "uses": "Laser in Medizin und Zahnmedizin sowie magnetische Polschuhe.",
+   "occurrence": "Kommt in Monazit und Gadolinit vor.",
+   "industry": "Es hat das höchste magnetische Moment aller natürlichen Elemente.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Benannt nach Holmia, dem lateinischen Namen für Stockholm.",
+   "everyday": "Holmiumlaser werden zum Zertrümmern von Nierensteinen verwendet."
+  },
+  "68": {
+   "name": "Erbium",
+   "appearance": "Weiches, silbriges Metall.",
+   "uses": "Glasfaserverstärker für Internetkabel, Laser und rosa Glas.",
+   "occurrence": "Kommt in Xenotim und anderen Seltenerdmineralen vor.",
+   "industry": "Erbiumdotierte Fasern verstärken Lichtsignale bei der Fernübertragung.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Eines der Elemente, die nach Ytterby in Schweden benannt sind.",
+   "everyday": "Der internationale Internetverkehr läuft durch Seekabel mit Erbiumverstärkern."
+  },
+  "69": {
+   "name": "Thulium",
+   "appearance": "Weiches, silbergraues Metall.",
+   "uses": "Tragbare Röntgenquellen und manche Laser.",
+   "occurrence": "Eines der seltensten Seltenerdelemente, kommt in Monazit vor.",
+   "industry": "Der hohe Preis schränkt die Nutzung ein.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Sein Name kommt von Thule, einem alten Namen für ein Land im hohen Norden.",
+   "everyday": "In Alltagsprodukten kommt es kaum vor."
+  },
+  "70": {
+   "name": "Ytterbium",
+   "appearance": "Weiches, silbriges Metall.",
+   "uses": "Hochpräzise Atomuhren, Laser und Verbesserung von Edelstahl.",
+   "occurrence": "Kommt in Monazit, Xenotim und Gadolinit vor.",
+   "industry": "Wird vor allem in Forschung und Spezialanwendungen genutzt.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Auch sein Name ehrt Ytterby, das schwedische Dorf, berühmt für die Entdeckung Seltener Erden.",
+   "everyday": "In Alltagsprodukten kommt es kaum vor."
+  },
+  "71": {
+   "name": "Lutetium",
+   "appearance": "Hartes, dichtes, silbriges Metall.",
+   "uses": "Katalysatoren in der Erdölraffination, PET-Detektoren und Krebstherapie (Lutetium-177).",
+   "occurrence": "Kommt in Monazit und Xenotim vor.",
+   "industry": "Lutetium-177 wird in der zielgerichteten Strahlentherapie eingesetzt.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Sein Name kommt von Lutetia, dem lateinischen Namen von Paris.",
+   "everyday": "Manche PET-Scanner nutzen lutetiumhaltige Kristalle zum Nachweis von Strahlung."
+  },
+  "72": {
+   "name": "Hafnium",
+   "appearance": "Silbriges, dehnbares, korrosionsbeständiges Metall.",
+   "uses": "Steuerstäbe in Kernreaktoren, Mikrochips und Düsen für Plasmaschneider.",
+   "occurrence": "Kommt immer zusammen mit Zirconium im Zirkon vor.",
+   "industry": "Hafniumoxid dient als Isolierschicht in modernen Prozessoren.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Sein Name kommt von Hafnia, dem lateinischen Namen von Kopenhagen, wo es 1923 entdeckt wurde.",
+   "everyday": "Der Prozessor in deinem Handy enthält vielleicht Hafniumoxid."
+  },
+  "73": {
+   "name": "Tantal",
+   "appearance": "Hartes, blaugraues, korrosionsbeständiges Metall.",
+   "uses": "Kondensatoren in Handys und Computern, chirurgische Implantate und Chemieanlagen.",
+   "occurrence": "Kommt in Coltan (Columbit-Tantalit) und anderen Mineralen vor.",
+   "industry": "Der größte Teil geht in kleine, zuverlässige elektronische Kondensatoren.",
+   "natureAndLife": "Es reagiert nicht mit Körperflüssigkeiten und wird deshalb für Implantate genutzt.",
+   "curiosity": "Benannt nach Tantalos, einer Figur aus der griechischen Sage.",
+   "everyday": "Handys enthalten winzige Tantalkondensatoren."
+  },
+  "74": {
+   "name": "Wolfram",
+   "appearance": "Hartes, stahlgraues Metall mit dem höchsten Schmelzpunkt aller Metalle.",
+   "uses": "Schneidwerkzeuge (Wolframcarbid), Glühfäden in Glühlampen, Elektroden und Strahlenschutz.",
+   "occurrence": "Kommt in den Mineralen Wolframit und Scheelit vor.",
+   "industry": "Wolframcarbid ist einer der härtesten Werkstoffe für Bohren und Zerspanen.",
+   "natureAndLife": "Manche Bakterien nutzen Wolfram in Enzymen.",
+   "curiosity": "Sein Symbol W kommt von „Wolfram“, seinem deutschen Namen; auf Englisch heißt es „tungsten“, schwedisch für „schwerer Stein“.",
+   "everyday": "Bohrer und manche Ringe bestehen aus Wolframcarbid."
+  },
+  "75": {
+   "name": "Rhenium",
+   "appearance": "Dichtes, silberweißes Metall mit sehr hohem Schmelzpunkt.",
+   "uses": "Superlegierungen für Turbinenschaufeln von Strahltriebwerken und Katalysatoren für hochoktaniges Benzin.",
+   "occurrence": "Eines der seltensten Elemente; fällt als Nebenprodukt von Molybdän aus Kupferminen an.",
+   "industry": "Der größte Teil wird in Strahltriebwerken verwendet.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Es war 1925 das letzte entdeckte stabile Element; sein Name kommt vom Rhein.",
+   "everyday": "Flugzeugtriebwerke brauchen Rheniumlegierungen, um hohe Temperaturen auszuhalten."
+  },
+  "76": {
+   "name": "Osmium",
+   "appearance": "Hartes, sprödes, bläulich-weißes Metall; das dichteste natürliche Element.",
+   "uses": "Harte Legierungen für Füllerspitzen, elektrische Kontakte und Lager in Instrumenten.",
+   "occurrence": "Kommt mit Platinerzen vor.",
+   "industry": "Wegen seiner Seltenheit nur in kleinen Mengen genutzt.",
+   "natureAndLife": "Sein Oxid, Osmiumtetroxid, ist hochgiftig.",
+   "curiosity": "Sein Name kommt vom griechischen „osme“, Geruch, weil sein Oxid stark riecht.",
+   "everyday": "Manche hochwertigen Füllerspitzen enthalten Osmiumlegierungen."
+  },
+  "77": {
+   "name": "Iridium",
+   "appearance": "Hartes, sprödes, silberweißes Metall; das korrosionsbeständigste Metall.",
+   "uses": "Zündkerzen, Tiegel für die Kristallzucht und harte Legierungen mit Platin.",
+   "occurrence": "Kommt mit Platinerzen und in Meteoriten vor.",
+   "industry": "Wird eingesetzt, wo extreme Hitze- und Korrosionsbeständigkeit nötig ist.",
+   "natureAndLife": "Eine biologische Funktion ist nicht bekannt.",
+   "curiosity": "Eine weltweit gefundene dünne, iridiumreiche Schicht stützt die Theorie eines Asteroideneinschlags vor 66 Millionen Jahren.",
+   "everyday": "Langlebige Zündkerzen haben oft Iridiumspitzen."
+  },
+  "78": {
+   "name": "Platin",
+   "appearance": "Dichtes, formbares, silberweißes Edelmetall.",
+   "uses": "Autokatalysatoren, Schmuck, Laborgeräte, Krebsmedikamente (Cisplatin) und Brennstoffzellen.",
+   "occurrence": "Wird vor allem in Südafrika und Russland abgebaut.",
+   "industry": "Seine katalytische Wirkung ist in Autos und in der chemischen Industrie unverzichtbar.",
+   "natureAndLife": "Es hat keine biologische Funktion, aber Platinverbindungen werden gegen Krebs eingesetzt.",
+   "curiosity": "Sein Name kommt vom spanischen „platina“, „kleines Silber“.",
+   "everyday": "Platin wird für Schmuck und in den Katalysatoren vieler Autos verwendet."
+  },
+  "79": {
+   "name": "Gold",
+   "appearance": "Glänzendes, gelbes, weiches, sehr formbares Metall.",
+   "uses": "Schmuck, Geldanlage, elektronische Steckverbinder, Zahnmedizin und Raumfahrtausrüstung.",
+   "occurrence": "Kommt gediegen in Gestein und Flusssedimenten vor.",
+   "industry": "Die Elektronik nutzt Gold, weil es gut leitet und nicht korrodiert.",
+   "natureAndLife": "Es hat keine biologische Funktion und ist sehr reaktionsträge.",
+   "curiosity": "Ein Gramm Gold lässt sich zu einer Folie von etwa 1 Quadratmeter schlagen.",
+   "everyday": "Stecker von Handys und Computern sind oft dünn vergoldet."
+  },
+  "80": {
+   "name": "Quecksilber",
+   "appearance": "Schweres, silbriges, flüssiges Metall.",
+   "uses": "Manche Leuchtstofflampen und früher Zahnamalgam und Chloralkali-Elektrolyse.",
+   "occurrence": "Wird vor allem aus dem Mineral Zinnober (Quecksilbersulfid) gewonnen.",
+   "industry": "Wegen seiner Giftigkeit wird sein Einsatz durch die Minamata-Konvention weltweit verringert.",
+   "natureAndLife": "Giftig; es reichert sich als Methylquecksilber in Fischen an.",
+   "curiosity": "Es ist das einzige Metall, das bei Raumtemperatur flüssig ist.",
+   "everyday": "Alte Glasthermometer enthielten Quecksilber; heute werden sie durch digitale ersetzt."
+  },
+  "81": {
+   "name": "Thallium",
+   "appearance": "Weiches, graues Metall.",
+   "uses": "Infrarotoptik, etwas Elektronik und früher Rattengift.",
+   "occurrence": "Kommt in kleinen Mengen in Kalium- und Zinkmineralen vor.",
+   "industry": "Da es hochgiftig ist, wird es kaum verwendet.",
+   "natureAndLife": "Hochgiftig; es hat keine biologische Funktion.",
+   "curiosity": "Sein Name kommt vom griechischen „thallos“, grüner Zweig, wegen einer leuchtend grünen Linie in seinem Spektrum.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "82": {
+   "name": "Blei",
+   "appearance": "Weiches, schweres, bläulich-graues Metall.",
+   "uses": "Autobatterien (Bleiakkus), Strahlenschutz und früher Farben, Rohre und Benzin.",
+   "occurrence": "Wird vor allem aus dem Mineral Bleiglanz (Bleisulfid) gewonnen.",
+   "industry": "Der größte Teil geht heute in Bleiakkus, die weitgehend recycelt werden.",
+   "natureAndLife": "Giftig, vor allem für das Nervensystem von Kindern; es hat keine biologische Funktion.",
+   "curiosity": "Sein Symbol Pb kommt von „plumbum“, der lateinischen Wurzel des englischen Wortes „plumber“ (Klempner).",
+   "everyday": "Schürzen, die Patienten beim Röntgen schützen, enthalten Blei oder gleichwertige Materialien."
+  },
+  "83": {
+   "name": "Bismut",
+   "appearance": "Sprödes, silbriges Metall, das farbig schillernde Oxidkristalle bildet.",
+   "uses": "Magenmittel (Bismutsubsalicylat), Kosmetik, niedrigschmelzende Legierungen und bleifreies Lot.",
+   "occurrence": "Fällt als Nebenprodukt bei der Blei-, Kupfer- und Zinnraffination an.",
+   "industry": "Wird oft als ungiftiger Ersatz für Blei verwendet.",
+   "natureAndLife": "Für ein Schwermetall ist es wenig giftig; es hat keine biologische Funktion.",
+   "curiosity": "Es ist ganz schwach radioaktiv, mit einer Halbwertszeit, die etwa eine Milliarde Mal länger ist als das Alter des Universums.",
+   "everyday": "Manche rosa Magenmittel enthalten Bismut."
+  },
+  "84": {
+   "name": "Polonium",
+   "appearance": "Silbriges, stark radioaktives Metall.",
+   "uses": "Antistatik-Geräte in der Industrie und Wärmequellen für manche Raumsonden.",
+   "occurrence": "In Uranerzen sehr selten; wird in Kernreaktoren erzeugt.",
+   "industry": "Wird nur in winzigen Mengen in Spezialgeräten genutzt.",
+   "natureAndLife": "Wegen seiner Radioaktivität extrem giftig.",
+   "curiosity": "1898 von Marie und Pierre Curie entdeckt und nach Polen benannt, Marie Curies Heimat.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "85": {
+   "name": "Astat",
+   "appearance": "Radioaktives Element; wurde nie in größerer Menge gesehen, weil es sehr schnell zerfällt.",
+   "uses": "Forschung zur zielgerichteten Krebstherapie (Astat-211).",
+   "occurrence": "Eines der seltensten natürlichen Elemente; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Sein Name kommt vom griechischen „astatos“, unbeständig.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "86": {
+   "name": "Radon",
+   "appearance": "Farbloses, geruchloses, radioaktives Edelgas.",
+   "uses": "Früher in der Strahlentherapie verwendet; heute vor allem erforscht und überwacht.",
+   "occurrence": "Entsteht beim Zerfall von Uran in Gestein und Boden; es kann sich in Kellern ansammeln.",
+   "industry": "Es hat keine nennenswerte industrielle Verwendung.",
+   "natureAndLife": "Wer über viele Jahre Radon einatmet, hat ein höheres Lungenkrebsrisiko.",
+   "curiosity": "Unter den natürlichen Elementen ist es das dichteste Gas bei Normalbedingungen.",
+   "everyday": "In manchen Ländern werden Wohnungen auf Radon geprüft und bei Bedarf gelüftet."
+  },
+  "87": {
+   "name": "Francium",
+   "appearance": "Stark radioaktives Alkalimetall; nie in sichtbarer Menge beobachtet.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Kommt nur in winzigen Spuren in Uran- und Thoriumerzen vor.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "1939 von Marguerite Perey entdeckt und nach Frankreich benannt.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "88": {
+   "name": "Radium",
+   "appearance": "Silberweißes radioaktives Metall, das schwach bläulich leuchtet.",
+   "uses": "Krebsbehandlung (Radium-223); früher Leuchtfarbe für Uhren.",
+   "occurrence": "Kommt in sehr kleinen Mengen in Uranerzen vor.",
+   "industry": "Seine früheren industriellen Anwendungen wurden wegen der Gefahr aufgegeben.",
+   "natureAndLife": "Der Körper behandelt es wie Calcium und lagert es in den Knochen ein, was es gefährlich macht.",
+   "curiosity": "1898 von Marie und Pierre Curie entdeckt; sein Name kommt vom lateinischen „radius“, Strahl.",
+   "everyday": "Leuchtende Radiumuhren aus dem frühen 20. Jahrhundert gelten heute als radioaktive Gegenstände."
+  },
+  "89": {
+   "name": "Actinium",
+   "appearance": "Silbriges radioaktives Metall, das im Dunkeln hellblau leuchtet.",
+   "uses": "Forschung und zielgerichtete Krebstherapie (Actinium-225).",
+   "occurrence": "Kommt in winzigen Mengen in Uranerzen vor.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Es gibt den Actinoiden ihren Namen, der Reihe, die mit ihm beginnt.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "90": {
+   "name": "Thorium",
+   "appearance": "Silbriges, schwach radioaktives Metall.",
+   "uses": "Früher Glühstrümpfe für Gaslampen und hochwertige Linsen; Forschung an Thorium-Kernreaktoren.",
+   "occurrence": "In der Erdkruste etwa dreimal häufiger als Uran, kommt in Monazitsand vor.",
+   "industry": "Gilt als möglicher Kernbrennstoff der Zukunft.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Thor, dem nordischen Donnergott.",
+   "everyday": "Manche brasilianischen Strände, etwa in Guarapari, haben thoriumhaltigen Monazitsand."
+  },
+  "91": {
+   "name": "Protactinium",
+   "appearance": "Glänzendes, silbriges radioaktives Metall.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Eines der seltensten natürlichen Elemente, kommt in Uranerzen vor.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion und ist hochgiftig.",
+   "curiosity": "Sein Name bedeutet „vor dem Actinium“, weil es zu Actinium zerfällt.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "92": {
+   "name": "Uran",
+   "appearance": "Dichtes, silbergraues, schwach radioaktives Metall.",
+   "uses": "Brennstoff für Kernkraftwerke und früher für Atomwaffen.",
+   "occurrence": "Kommt in Mineralen wie Uraninit (Pechblende) vor.",
+   "industry": "Kernkraftwerke wie Angra in Brasilien nutzen angereichertes Uran.",
+   "natureAndLife": "Es ist chemisch giftig und schwach radioaktiv.",
+   "curiosity": "Benannt nach dem Planeten Uranus, der wenige Jahre zuvor entdeckt worden war.",
+   "everyday": "Ein Teil des Stroms vieler Länder stammt aus Uran in Kernkraftwerken."
+  },
+  "93": {
+   "name": "Neptunium",
+   "appearance": "Silbriges radioaktives Metall.",
+   "uses": "Zur Herstellung von Plutonium-238 und in Neutronendetektoren.",
+   "occurrence": "Wird in Kernreaktoren erzeugt; Spuren kommen in Uranerzen vor.",
+   "industry": "Es hat keine übliche industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Es war 1940 das erste hergestellte Transuran und wurde nach dem Planeten Neptun benannt.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "94": {
+   "name": "Plutonium",
+   "appearance": "Silbriges radioaktives Metall, das an der Luft anläuft.",
+   "uses": "Reaktorbrennstoff (MOX), Atomwaffen und Energiequellen für Raumsonden (Plutonium-238).",
+   "occurrence": "Wird in Kernreaktoren aus Uran erzeugt.",
+   "industry": "Der Umgang damit ist durch internationale Abkommen streng kontrolliert.",
+   "natureAndLife": "Hochgiftig und radioaktiv.",
+   "curiosity": "Plutonium-238 versorgt die Voyager-Sonden, die seit 1977 unterwegs sind.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "95": {
+   "name": "Americium",
+   "appearance": "Silberweißes radioaktives Metall.",
+   "uses": "Ionisations-Rauchmelder (Americium-241).",
+   "occurrence": "Wird in Kernreaktoren erzeugt.",
+   "industry": "Kleine Mengen werden in Rauchmeldern verwendet.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Amerika, so wie Europium nach Europa benannt ist.",
+   "everyday": "Viele Rauchmelder im Haushalt enthalten eine winzige, versiegelte Menge Americium."
+  },
+  "96": {
+   "name": "Curium",
+   "appearance": "Hartes, dichtes, silbriges radioaktives Metall.",
+   "uses": "Alphateilchenquellen für Röntgenspektrometer auf Mars-Rovern und Forschung.",
+   "occurrence": "Wird in Kernreaktoren erzeugt.",
+   "industry": "Es hat keine übliche industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt zu Ehren von Marie und Pierre Curie.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "97": {
+   "name": "Berkelium",
+   "appearance": "Silbriges radioaktives Metall.",
+   "uses": "Nur wissenschaftliche Forschung, auch zur Herstellung schwererer Elemente.",
+   "occurrence": "Wird in winzigen Mengen in Kernreaktoren erzeugt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Berkeley in Kalifornien, wo es 1949 erstmals hergestellt wurde.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "98": {
+   "name": "Californium",
+   "appearance": "Silbriges radioaktives Metall.",
+   "uses": "Starke Neutronenquelle zum Anfahren von Kernreaktoren und zum Aufspüren von Gold, Erdöl und Sprengstoff.",
+   "occurrence": "Wird in Kernreaktoren erzeugt.",
+   "industry": "Californium-252 wird in speziellen Neutronenquellen genutzt.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Kalifornien, dem Bundesstaat, in dem es 1950 hergestellt wurde.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "99": {
+   "name": "Einsteinium",
+   "appearance": "Weiches, silbriges radioaktives Metall.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Wird in Kernreaktoren in Mikrogramm-Mengen hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Es wurde 1952 erstmals in den Überresten des ersten Wasserstoffbombentests nachgewiesen und nach Albert Einstein benannt.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "100": {
+   "name": "Fermium",
+   "appearance": "Radioaktives Metall; nie in sichtbarer Menge hergestellt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Reaktoren und Beschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Zusammen mit Einsteinium in den Überresten der Wasserstoffbombe von 1952 gefunden und nach Enrico Fermi benannt.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "101": {
+   "name": "Mendelevium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Dmitri Mendelejew, dem Schöpfer des Periodensystems; 1955 aus nur 17 Atomen erstmals hergestellt.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "102": {
+   "name": "Nobelium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Alfred Nobel, dem Erfinder des Dynamits und Stifter der Nobelpreise.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "103": {
+   "name": "Lawrencium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Ernest Lawrence, dem Erfinder des Zyklotrons, eines Teilchenbeschleunigers.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "104": {
+   "name": "Rutherfordium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Ernest Rutherford, der den Atomkern entdeckte.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "105": {
+   "name": "Dubnium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Dubna, der russischen Stadt, in der es am Vereinigten Institut für Kernforschung erzeugt wurde.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "106": {
+   "name": "Seaborgium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Glenn Seaborg, der noch lebte, als der Name genehmigt wurde.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "107": {
+   "name": "Bohrium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Niels Bohr, einem Pionier der Atomstruktur und der Quantentheorie.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "108": {
+   "name": "Hassium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Hessen, dem Bundesland, in dem das Forschungszentrum GSI liegt, das es hergestellt hat.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "109": {
+   "name": "Meitnerium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Lise Meitner, der Physikerin, die half, die Kernspaltung zu erklären.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "110": {
+   "name": "Darmstadtium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Darmstadt, der Stadt, in der es 1994 erstmals hergestellt wurde.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "111": {
+   "name": "Roentgenium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Wilhelm Conrad Röntgen, dem Entdecker der Röntgenstrahlen.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "112": {
+   "name": "Copernicium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach Nikolaus Kopernikus, der erkannte, dass die Erde um die Sonne kreist.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "113": {
+   "name": "Nihonium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Das erste in Asien entdeckte Element, am RIKEN in Japan; sein Name kommt von „Nihon“, Japan.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "114": {
+   "name": "Flerovium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach dem Flerow-Laboratorium für Kernreaktionen in Dubna, Russland.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "115": {
+   "name": "Moscovium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach der Region Moskau, in der das Forschungsinstitut Dubna liegt.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "116": {
+   "name": "Livermorium",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach dem Lawrence Livermore National Laboratory in Kalifornien.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "117": {
+   "name": "Tenness",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; wird in Teilchenbeschleunigern hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Benannt nach dem US-Bundesstaat Tennessee, wo an der Entdeckung beteiligte Forschungszentren liegen.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  },
+  "118": {
+   "name": "Oganesson",
+   "appearance": "Synthetisches radioaktives Element; sein Aussehen ist unbekannt.",
+   "uses": "Nur wissenschaftliche Forschung.",
+   "occurrence": "Synthetisch; es wurden erst eine Handvoll Atome hergestellt.",
+   "industry": "Es hat keine industrielle Verwendung.",
+   "natureAndLife": "Es hat keine biologische Funktion.",
+   "curiosity": "Das schwerste bekannte Element; benannt nach Juri Oganessjan, das zweite Element, das nach einer lebenden Person benannt ist.",
+   "everyday": "In Alltagsprodukten kommt es nicht vor."
+  }
+ }
+}

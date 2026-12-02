@@ -16,7 +16,9 @@ CATEGORIES = {
 STATES = {"solid", "liquid", "gas", "unknown"}
 CORES = {"[He]": 2, "[Ne]": 10, "[Ar]": 18, "[Kr]": 36, "[Xe]": 54, "[Rn]": 86}
 SUBSHELL_CAPACITY = {"s": 2, "p": 6, "d": 10, "f": 14}
-REQUIRED_LOCALES = ["en", "pt-BR"]
+REQUIRED_LOCALES = ["pt-BR", "en", "es", "zh-CN", "hi", "ja", "de", "fr", "it", "ko"]
+TEXT_FIELDS = ["name", "appearance", "uses", "occurrence", "industry", "natureAndLife", "curiosity", "everyday"]
+PLACEHOLDER = re.compile(r"%(?:\d+\$)?[sdf]")
 
 
 def electrons_in(config: str) -> int:
@@ -33,6 +35,32 @@ def electrons_in(config: str) -> int:
             raise ValueError(f"subcamada acima da capacidade '{token}'")
         total += count
     return total
+
+
+def read_strings(path: Path) -> dict:
+    import xml.etree.ElementTree as ET
+    out = {}
+    for node in ET.parse(path).getroot().findall("string"):
+        if node.get("translatable") != "false":
+            out[node.get("name")] = "".join(node.itertext())
+    return out
+
+
+def check_strings(res: Path) -> list:
+    """Todas as pastas values-* têm as mesmas chaves e os mesmos marcadores (%1$s, %d…) do inglês."""
+    errors = []
+    base = read_strings(res / "values/strings.xml")
+    for path in sorted(res.glob("values-*/strings.xml")):
+        other = read_strings(path)
+        folder = path.parent.name
+        for key in sorted(base.keys() - other.keys()):
+            errors.append(f"{folder}: falta a string {key}")
+        for key in sorted(other.keys() - base.keys()):
+            errors.append(f"{folder}: string sobrando {key}")
+        for key in base.keys() & other.keys():
+            if sorted(PLACEHOLDER.findall(base[key])) != sorted(PLACEHOLDER.findall(other[key])):
+                errors.append(f"{folder}: marcadores diferentes em {key}")
+    return errors
 
 
 def main() -> int:
@@ -92,10 +120,16 @@ def main() -> int:
         if not path.exists():
             errors.append(f"tradução ausente: {path}")
             continue
-        names = json.loads(path.read_text(encoding="utf-8"))["elements"]
-        missing = [z for z in range(1, 119) if not names.get(str(z), {}).get("name")]
-        if missing:
-            errors.append(f"{locale}: sem nome para Z={missing}")
+        texts = json.loads(path.read_text(encoding="utf-8"))
+        if texts.get("locale") != locale:
+            errors.append(f"{path.name}: locale deveria ser {locale}")
+        for z in range(1, 119):
+            entry = texts["elements"].get(str(z), {})
+            empty = [f for f in TEXT_FIELDS if not str(entry.get(f) or "").strip()]
+            if empty:
+                errors.append(f"{locale} Z={z}: campos vazios {empty}")
+
+    errors.extend(check_strings(root.parent / "res"))
 
     for err in errors:
         print("ERRO:", err)

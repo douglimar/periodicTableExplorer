@@ -28,6 +28,9 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.periodicexplorer.BuildConfig
 import com.periodicexplorer.R
 import com.periodicexplorer.data.preferences.ThemeMode
+import com.periodicexplorer.localization.AppLocales
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
 
 @Composable
 fun SettingsScreen(viewModel: SettingsViewModel = hiltViewModel()) {
@@ -39,6 +42,9 @@ fun SettingsScreen(viewModel: SettingsViewModel = hiltViewModel()) {
             .padding(16.dp),
     ) {
         Text(stringResource(R.string.settings_title), style = MaterialTheme.typography.headlineSmall)
+
+        SectionTitle(stringResource(R.string.settings_language))
+        LanguagePicker()
 
         SectionTitle(stringResource(R.string.settings_appearance))
         Column(Modifier.selectableGroup()) {
@@ -100,6 +106,38 @@ private fun SectionTitle(text: String) {
         color = MaterialTheme.colorScheme.primary,
         modifier = Modifier.padding(top = 24.dp, bottom = 8.dp),
     )
+}
+
+/** Idioma do app via AppCompat (salvo pelo sistema; no Android 13+ também aparece nas configurações do aparelho). */
+@Composable
+private fun LanguagePicker() {
+    val current = AppCompatDelegate.getApplicationLocales().takeIf { !it.isEmpty }?.get(0)
+    val selectedTag = current?.let { AppLocales.resolve(it) }
+    Column(Modifier.selectableGroup()) {
+        LanguageOption(stringResource(R.string.settings_language_system), selectedTag == null, "language_system") {
+            AppCompatDelegate.setApplicationLocales(LocaleListCompat.getEmptyLocaleList())
+        }
+        AppLocales.LANGUAGES.forEach { language ->
+            LanguageOption(language.nativeName, selectedTag == language.tag, "language_${language.tag}") {
+                AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(language.tag))
+            }
+        }
+    }
+}
+
+@Composable
+private fun LanguageOption(label: String, selected: Boolean, tag: String, onSelect: () -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .heightIn(min = 48.dp)
+            .selectable(selected = selected, onClick = { if (!selected) onSelect() }, role = Role.RadioButton)
+            .testTag(tag),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        RadioButton(selected = selected, onClick = null)
+        Text(label, modifier = Modifier.padding(start = 12.dp))
+    }
 }
 
 @Composable

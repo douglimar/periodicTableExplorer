@@ -26,7 +26,6 @@
     <string name="category_actinide">Actinide</string>
 
     <string name="quiz_title">Elements Quiz</string>
-    <string name="quiz_coming_soon">The quiz is being built and will arrive in the next version.</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_appearance">Appearance</string>
@@ -189,6 +188,8 @@
     <string name="stats_history">Recent games</string>
     <string name="stats_history_empty">No games yet.</string>
     <string name="stats_history_item">%1$s · %2$d points · %3$d/%4$d</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">Device language</string>
     <string name="settings_quiz">Quiz</string>
     <string name="settings_timer">Question timer</string>
     <string name="settings_timer_description">30 s (easy), 20 s (medium), 15 s (hard)</string>
