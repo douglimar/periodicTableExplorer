@@ -23,6 +23,8 @@ jobs:
         run: python3 tools/validate_data.py
       - name: Comparação com o PubChem
         run: python3 tools/crosscheck_pubchem.py
+      - name: Valores atuais do PubChem (referência para atualização)
+        run: python3 tools/import_pubchem.py --print
 
   build:
     name: Testes e APK debug
