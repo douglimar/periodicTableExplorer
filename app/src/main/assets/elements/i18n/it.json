@@ -1,0 +1,1185 @@
+{
+ "locale": "it",
+ "elements": {
+  "1": {
+   "name": "Idrogeno",
+   "appearance": "Gas incolore, inodore e molto infiammabile.",
+   "uses": "Produzione di ammoniaca per fertilizzanti, raffinazione del petrolio e combustibile pulito nelle celle a combustibile.",
+   "occurrence": "L'elemento più abbondante dell'universo; sulla Terra è soprattutto legato nell'acqua e nei composti organici.",
+   "industry": "L'idrogeno è centrale per l'industria chimica, in particolare per il processo Haber-Bosch che produce ammoniaca.",
+   "natureAndLife": "È presente nell'acqua e in ogni molecola organica; stelle come il Sole brillano fondendo idrogeno in elio.",
+   "curiosity": "Il suo nome deriva da parole greche che significano \"generatore d'acqua\", perché bruciando nell'aria forma acqua.",
+   "everyday": "Fa parte dell'acqua che beviamo e di grassi, zuccheri e proteine del cibo."
+  },
+  "2": {
+   "name": "Elio",
+   "appearance": "Gas incolore, inodore e inerte.",
+   "uses": "Raffreddamento dei magneti superconduttori della risonanza magnetica, gonfiaggio di palloncini e gas protettivo nella saldatura.",
+   "occurrence": "Secondo elemento più abbondante dell'universo; sulla Terra si estrae dai giacimenti di gas naturale.",
+   "industry": "L'elio liquido è essenziale per la criogenia e la ricerca a temperature bassissime.",
+   "natureAndLife": "Si forma nelle stelle e, sulla Terra, dal decadimento radioattivo di uranio e torio nelle rocce.",
+   "curiosity": "Fu individuato nello spettro del Sole nel 1868, prima di essere trovato sulla Terra; il nome viene da \"helios\", Sole in greco.",
+   "everyday": "Fa volare i palloncini delle feste perché è molto più leggero dell'aria."
+  },
+  "3": {
+   "name": "Litio",
+   "appearance": "Metallo tenero, bianco argenteo, il più leggero di tutti i metalli.",
+   "uses": "Batterie ricaricabili agli ioni di litio, vetri e ceramiche resistenti al calore e farmaci per il disturbo bipolare.",
+   "occurrence": "Si trova in minerali come lo spodumene e nelle salamoie, come quelle dei deserti di sale del Sud America.",
+   "industry": "La domanda è cresciuta con i veicoli elettrici e l'elettronica portatile.",
+   "natureAndLife": "Presente in tracce nell'acqua e negli esseri viventi; non ha un ruolo essenziale noto nel corpo umano.",
+   "curiosity": "È così leggero che galleggia sull'acqua, anche se reagisce con essa.",
+   "everyday": "Alimenta cellulari, portatili e auto elettriche tramite le batterie agli ioni di litio."
+  },
+  "4": {
+   "name": "Berillio",
+   "appearance": "Metallo duro, leggero, grigio acciaio.",
+   "uses": "Leghe leggere e rigide per l'aerospazio, finestre per raggi X e molle e contatti in rame-berillio.",
+   "occurrence": "Si trova soprattutto nei minerali berillo e bertrandite.",
+   "industry": "Si usa dove servono leggerezza, rigidità e stabilità al calore, come in satelliti e telescopi.",
+   "natureAndLife": "I suoi composti sono tossici se inalati come polvere e non ha ruolo biologico.",
+   "curiosity": "Smeraldi e acquemarine sono varietà di berillo, un minerale di berillio.",
+   "everyday": "Gli specchi principali del telescopio spaziale James Webb sono di berillio rivestito d'oro."
+  },
+  "5": {
+   "name": "Boro",
+   "appearance": "Semimetallo duro, nero o marrone scuro.",
+   "uses": "Vetro borosilicato, isolanti in fibra di vetro, detersivi e barre che assorbono neutroni nei reattori nucleari.",
+   "occurrence": "Si ottiene soprattutto da minerali di borato come il borace, presente nei letti di laghi asciutti.",
+   "industry": "I composti del boro si usano in vetro, ceramica, agricoltura e potenti magneti permanenti (NdFeB).",
+   "natureAndLife": "È un micronutriente essenziale per le piante.",
+   "curiosity": "Il nitruro di boro può formare cristalli duri quasi come il diamante.",
+   "everyday": "Le pirofile da forno in vetro sono spesso di vetro borosilicato."
+  },
+  "6": {
+   "name": "Carbonio",
+   "appearance": "Non metallo presente come grafite nera, diamante trasparente e altre forme.",
+   "uses": "Combustibili, siderurgia, plastiche, fibra di carbonio, matite (grafite) e utensili da taglio (diamante).",
+   "occurrence": "Si trova in carbone, petrolio, gas naturale, calcare, nell'atmosfera come CO₂ e in tutti gli esseri viventi.",
+   "industry": "È la base della petrolchimica e della maggior parte dei materiali fatti di polimeri.",
+   "natureAndLife": "Ogni molecola organica è costruita su uno scheletro di carbonio: è l'impalcatura della vita.",
+   "curiosity": "Diamante e grafite sono entrambi carbonio puro; cambia solo la disposizione degli atomi.",
+   "everyday": "La \"mina\" della matita è in realtà grafite mescolata con argilla."
+  },
+  "7": {
+   "name": "Azoto",
+   "appearance": "Gas incolore, inodore e poco reattivo.",
+   "uses": "Fertilizzanti (tramite l'ammoniaca), esplosivi, confezionamento di alimenti e azoto liquido per congelare.",
+   "occurrence": "Costituisce circa il 78% dell'atmosfera terrestre.",
+   "industry": "Grandi quantità servono a produrre ammoniaca e come gas inerte nelle industrie chimica ed elettronica.",
+   "natureAndLife": "Parte essenziale di proteine e DNA; batteri e fulmini lo trasformano in forme utilizzabili dalle piante.",
+   "curiosity": "L'azoto liquido bolle a circa −196 °C.",
+   "everyday": "I sacchetti di patatine sono riempiti di azoto per mantenere il cibo fresco e protetto."
+  },
+  "8": {
+   "name": "Ossigeno",
+   "appearance": "Gas incolore e inodore; azzurro pallido allo stato liquido.",
+   "uses": "Ossigeno medicale, siderurgia, saldatura e trattamento delle acque.",
+   "occurrence": "Circa il 21% dell'atmosfera; l'elemento più abbondante della crosta terrestre, legato in rocce e acqua.",
+   "industry": "Si usa in grandi volumi nella produzione di acciaio e nei processi chimici.",
+   "natureAndLife": "Serve alla respirazione cellulare della maggior parte degli esseri viventi; è prodotto dalla fotosintesi.",
+   "curiosity": "L'ozono (O₃), una forma di ossigeno dell'alta atmosfera, assorbe gran parte dei raggi ultravioletti del Sole.",
+   "everyday": "Ogni respiro porta ossigeno alle nostre cellule."
+  },
+  "9": {
+   "name": "Fluoro",
+   "appearance": "Gas giallo pallido, estremamente reattivo.",
+   "uses": "Fluoro nel dentifricio, rivestimenti antiaderenti (PTFE), refrigeranti e arricchimento dell'uranio.",
+   "occurrence": "Si trova in minerali come la fluorite (fluoruro di calcio).",
+   "industry": "I composti del fluoro si usano in plastiche, farmaci e produzione di semiconduttori.",
+   "natureAndLife": "Il fluoro aiuta a rinforzare lo smalto dei denti.",
+   "curiosity": "È l'elemento più elettronegativo di tutti.",
+   "everyday": "Le padelle antiaderenti sono spesso rivestite di PTFE, un polimero del fluoro."
+  },
+  "10": {
+   "name": "Neon",
+   "appearance": "Gas incolore, inodore e inerte che brilla di rosso-arancio in un tubo a scarica.",
+   "uses": "Insegne al neon, spie luminose, indicatori di alta tensione e alcuni laser.",
+   "occurrence": "Presente in piccole quantità nell'atmosfera, da cui viene estratto.",
+   "industry": "Si ottiene come sottoprodotto della separazione dell'aria liquida.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Solo le insegne rosso-arancio brillano davvero grazie al neon; gli altri colori usano altri gas o rivestimenti.",
+   "everyday": "Le classiche insegne luminose dei negozi si chiamano \"insegne al neon\" per via di questo gas."
+  },
+  "11": {
+   "name": "Sodio",
+   "appearance": "Metallo tenero e argenteo che si taglia con un coltello.",
+   "uses": "Sale da cucina (cloruro di sodio), bicarbonato, sapone, vetro e lampioni ai vapori di sodio.",
+   "occurrence": "Si trova nell'acqua di mare e nei giacimenti di sale; mai libero in natura perché molto reattivo.",
+   "industry": "Composti come la soda caustica e il carbonato di sodio sono materie prime di base per l'industria.",
+   "natureAndLife": "Essenziale per i segnali nervosi e per l'equilibrio dell'acqua nel corpo.",
+   "curiosity": "Il metallo reagisce violentemente con l'acqua liberando idrogeno.",
+   "everyday": "Il sale da cucina contiene circa il 40% di sodio in massa."
+  },
+  "12": {
+   "name": "Magnesio",
+   "appearance": "Metallo leggero, lucente, bianco argenteo.",
+   "uses": "Leghe leggere per auto, aerei ed elettronica, fuochi d'artificio e antiacidi.",
+   "occurrence": "Si trova in minerali come la dolomite e la magnesite, ed è disciolto nell'acqua di mare.",
+   "industry": "Le leghe di magnesio riducono il peso di veicoli e dispositivi.",
+   "natureAndLife": "È al centro della clorofilla e serve a centinaia di enzimi del corpo umano.",
+   "curiosity": "Brucia con una fiamma bianca molto brillante.",
+   "everyday": "Il latte di magnesia, usato contro il bruciore di stomaco, è idrossido di magnesio."
+  },
+  "13": {
+   "name": "Alluminio",
+   "appearance": "Metallo leggero, bianco argenteo, resistente alla corrosione.",
+   "uses": "Lattine, carta stagnola, infissi, aerei, linee elettriche e pentole.",
+   "occurrence": "Il metallo più abbondante della crosta terrestre, ottenuto dalla bauxite.",
+   "industry": "Si produce per elettrolisi, che consuma molta elettricità; il riciclo risparmia gran parte di quell'energia.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Nell'Ottocento l'alluminio valeva più dell'oro, finché non fu inventata un'elettrolisi economica.",
+   "everyday": "Le lattine delle bibite e il foglio da cucina sono di alluminio."
+  },
+  "14": {
+   "name": "Silicio",
+   "appearance": "Semimetallo grigio, duro e fragile, con lucentezza metallica.",
+   "uses": "Chip dei computer, celle solari, vetro, calcestruzzo e siliconi.",
+   "occurrence": "Secondo elemento più abbondante della crosta terrestre, soprattutto come silice (sabbia, quarzo) e silicati.",
+   "industry": "Il silicio ultrapuro è la base dell'industria dei semiconduttori.",
+   "natureAndLife": "Alcuni organismi, come le diatomee e certe piante, usano la silice per costruire le loro strutture.",
+   "curiosity": "La Silicon Valley, in California, prende il nome dal silicio dei chip.",
+   "everyday": "Il vetro delle finestre si fa soprattutto con sabbia silicea."
+  },
+  "15": {
+   "name": "Fosforo",
+   "appearance": "Non metallo con varie forme, soprattutto il fosforo bianco (ceroso) e quello rosso.",
+   "uses": "Fertilizzanti, striscia per accendere i fiammiferi, detersivi e additivi alimentari.",
+   "occurrence": "Si trova soprattutto nelle rocce fosfatiche.",
+   "industry": "Gran parte del fosfato estratto serve a produrre fertilizzanti agricoli.",
+   "natureAndLife": "Fa parte del DNA, dell'ATP (la molecola dell'energia della cellula), delle ossa e dei denti.",
+   "curiosity": "Il fosforo bianco brilla al buio a contatto con l'aria, da cui il nome (\"portatore di luce\").",
+   "everyday": "La striscia della scatola dei fiammiferi contiene fosforo rosso."
+  },
+  "16": {
+   "name": "Zolfo",
+   "appearance": "Non metallo giallo vivo e fragile.",
+   "uses": "Acido solforico, fertilizzanti, gomma vulcanizzata, polvere da sparo e fungicidi.",
+   "occurrence": "Si trova vicino a vulcani e sorgenti calde, in minerali di solfuri e solfati e nei combustibili fossili.",
+   "industry": "L'acido solforico è uno dei prodotti chimici più fabbricati al mondo.",
+   "natureAndLife": "Fa parte di alcuni amminoacidi, come la cisteina e la metionina.",
+   "curiosity": "L'odore di uova marce viene dal solfuro di idrogeno, un composto dello zolfo.",
+   "everyday": "Gli pneumatici diventano resistenti grazie alla vulcanizzazione della gomma con lo zolfo."
+  },
+  "17": {
+   "name": "Cloro",
+   "appearance": "Gas giallo-verde dall'odore forte e irritante.",
+   "uses": "Disinfezione dell'acqua, plastica PVC, candeggina e molti farmaci.",
+   "occurrence": "Si trova soprattutto come cloruro nell'acqua di mare e nei giacimenti di sale.",
+   "industry": "Si produce per elettrolisi dell'acqua salata, insieme alla soda caustica.",
+   "natureAndLife": "Gli ioni cloruro sono essenziali per i liquidi del corpo e per l'acido dello stomaco.",
+   "curiosity": "La clorazione dell'acqua potabile ha ridotto molto malattie come colera e tifo.",
+   "everyday": "I prodotti per piscine e la candeggina di casa usano composti del cloro."
+  },
+  "18": {
+   "name": "Argon",
+   "appearance": "Gas incolore, inodore e inerte.",
+   "uses": "Gas protettivo nella saldatura e riempimento di lampadine a incandescenza e doppi vetri.",
+   "occurrence": "Terzo gas più abbondante dell'atmosfera, circa lo 0,93%.",
+   "industry": "Si ottiene dalla separazione dell'aria liquida.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Il suo nome significa \"pigro\" in greco perché non reagisce quasi con nulla.",
+   "everyday": "Alcune finestre sono riempite di argon per migliorare l'isolamento termico."
+  },
+  "19": {
+   "name": "Potassio",
+   "appearance": "Metallo tenero e argenteo che si opacizza in fretta all'aria.",
+   "uses": "Fertilizzanti (potassa), sapone, vetro e alcuni farmaci.",
+   "occurrence": "Si trova in minerali come la silvite e nell'acqua di mare.",
+   "industry": "La maggior parte del potassio è usata nei fertilizzanti.",
+   "natureAndLife": "Essenziale per gli impulsi nervosi, la contrazione muscolare e il battito cardiaco.",
+   "curiosity": "Il simbolo K viene da \"kalium\", il suo nome latino.",
+   "everyday": "Banane, fagioli e patate sono buone fonti di potassio."
+  },
+  "20": {
+   "name": "Calcio",
+   "appearance": "Metallo tenero, grigio argenteo.",
+   "uses": "Cemento, calce, gesso, siderurgia e integratori alimentari.",
+   "occurrence": "Molto comune in calcare, marmo, gesso e creta.",
+   "industry": "Calcare e calce sono materiali di base per l'edilizia e l'industria chimica.",
+   "natureAndLife": "Principale minerale di ossa e denti, essenziale per i muscoli e la coagulazione del sangue.",
+   "curiosity": "Gusci d'uovo e conchiglie sono fatti soprattutto di carbonato di calcio.",
+   "everyday": "Latte e formaggio sono fonti di calcio ben note."
+  },
+  "21": {
+   "name": "Scandio",
+   "appearance": "Metallo tenero, bianco argenteo.",
+   "uses": "Leghe leggere alluminio-scandio per attrezzature sportive e aerospazio, e lampade agli alogenuri metallici.",
+   "occurrence": "Disperso in piccole quantità in molti minerali e raramente concentrato; si ottiene come sottoprodotto di altre miniere.",
+   "industry": "Il prezzo elevato ne limita l'uso a leghe speciali e illuminazione.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Mendeleev ne previde l'esistenza prima della scoperta, chiamandolo \"eka-boro\".",
+   "everyday": "Alcuni telai di bici di alta gamma e mazze da baseball usano leghe di scandio."
+  },
+  "22": {
+   "name": "Titanio",
+   "appearance": "Metallo resistente, leggero, grigio argenteo e anticorrosione.",
+   "uses": "Aerei, impianti e protesi, e biossido di titanio, un pigmento bianco.",
+   "occurrence": "Si trova in minerali come il rutilo e l'ilmenite.",
+   "industry": "Gran parte del titanio si usa come biossido di titanio in vernici, plastiche e carta.",
+   "natureAndLife": "Il corpo lo tollera bene, per questo si usa negli impianti.",
+   "curiosity": "È resistente come molti acciai ma circa il 45% più leggero.",
+   "everyday": "La vernice bianca e molte creme solari contengono biossido di titanio."
+  },
+  "23": {
+   "name": "Vanadio",
+   "appearance": "Metallo duro, grigio argenteo.",
+   "uses": "Rinforzo dell'acciaio per utensili e molle, e batterie a flusso al vanadio.",
+   "occurrence": "Si trova in minerali come la vanadinite e in alcuni petroli greggi.",
+   "industry": "Circa il 90% del vanadio va nelle leghe d'acciaio.",
+   "natureAndLife": "Alcuni animali marini, come le ascidie, concentrano il vanadio nelle cellule del sangue.",
+   "curiosity": "Prende il nome da Vanadís, un nome della dea norrena Freyja, per i suoi composti colorati.",
+   "everyday": "Molte chiavi inglesi sono di acciaio al cromo-vanadio."
+  },
+  "24": {
+   "name": "Cromo",
+   "appearance": "Metallo duro, lucente, grigio acciaio.",
+   "uses": "Acciaio inossidabile, cromatura e pigmenti.",
+   "occurrence": "Si ottiene dal minerale cromite.",
+   "industry": "È il cromo a rendere l'acciaio inossidabile resistente alla ruggine.",
+   "natureAndLife": "Il cromo trivalente è un nutriente in tracce; il cromo esavalente è tossico.",
+   "curiosity": "Il verde degli smeraldi e il rosso dei rubini derivano da piccole quantità di cromo.",
+   "everyday": "Rubinetti lucidi e finiture delle auto sono spesso cromati."
+  },
+  "25": {
+   "name": "Manganese",
+   "appearance": "Metallo duro, fragile, grigio argenteo.",
+   "uses": "Siderurgia, leghe di alluminio e pile alcaline.",
+   "occurrence": "Si trova in minerali come la pirolusite; noduli ricchi di manganese coprono parti del fondale oceanico.",
+   "industry": "Essenziale in siderurgia per eliminare zolfo e ossigeno e dare resistenza.",
+   "natureAndLife": "Oligoelemento necessario agli enzimi, compreso quello che le piante usano per scindere l'acqua nella fotosintesi.",
+   "curiosity": "Il Brasile è uno dei produttori importanti di manganese al mondo.",
+   "everyday": "Le comuni pile alcaline contengono biossido di manganese."
+  },
+  "26": {
+   "name": "Ferro",
+   "appearance": "Metallo grigio argenteo e magnetico che arrugginisce all'aria umida.",
+   "uses": "Acciaio per edifici, auto, utensili e macchinari.",
+   "occurrence": "Quarto elemento più abbondante della crosta terrestre; tra i minerali ci sono ematite e magnetite. Il nucleo della Terra è soprattutto ferro.",
+   "industry": "Il metallo più usato al mondo, soprattutto come acciaio.",
+   "natureAndLife": "Fa parte dell'emoglobina, che trasporta l'ossigeno nel sangue.",
+   "curiosity": "Il Brasile è tra i maggiori esportatori di minerale di ferro.",
+   "everyday": "Fagioli, carne rossa e verdure a foglia scura sono fonti di ferro nella dieta."
+  },
+  "27": {
+   "name": "Cobalto",
+   "appearance": "Metallo magnetico duro, lucente, grigio azzurrognolo.",
+   "uses": "Catodi di batterie ricaricabili, superleghe per motori a reazione, magneti e pigmenti blu.",
+   "occurrence": "Di solito si ottiene come sottoprodotto delle miniere di rame e nichel.",
+   "industry": "La produzione di batterie è oggi l'uso principale del cobalto.",
+   "natureAndLife": "È al centro della vitamina B12.",
+   "curiosity": "Il \"blu cobalto\" colora da secoli vetro e ceramica.",
+   "everyday": "Molte batterie di telefoni e portatili contengono cobalto."
+  },
+  "28": {
+   "name": "Nichel",
+   "appearance": "Metallo bianco argenteo, duro e leggermente magnetico.",
+   "uses": "Acciaio inossidabile, batterie ricaricabili, monete e rivestimenti.",
+   "occurrence": "Si trova in minerali lateritici e solfuri; il nucleo terrestre contiene nichel insieme al ferro.",
+   "industry": "Circa due terzi del nichel servono a produrre acciaio inossidabile.",
+   "natureAndLife": "Alcune piante e microrganismi ne hanno bisogno; alcune persone sono allergiche al contatto con la pelle.",
+   "curiosity": "Molti meteoriti ferrosi sono leghe di ferro e nichel.",
+   "everyday": "Molte monete contengono nichel."
+  },
+  "29": {
+   "name": "Rame",
+   "appearance": "Metallo lucente, arancio-rossastro, che col tempo diventa verde.",
+   "uses": "Cavi elettrici, tubature, motori e leghe come ottone e bronzo.",
+   "occurrence": "Si trova in minerali come la calcopirite e talvolta allo stato nativo.",
+   "industry": "L'ottima conducibilità elettrica lo rende essenziale per le reti elettriche e l'elettronica.",
+   "natureAndLife": "Oligoelemento necessario a enzimi della respirazione e del metabolismo del ferro.",
+   "curiosity": "La Statua della Libertà è ricoperta di rame; il colore verde è una patina formata nel tempo.",
+   "everyday": "I fili dentro i cavi elettrici sono di solito di rame."
+  },
+  "30": {
+   "name": "Zinco",
+   "appearance": "Metallo bianco-azzurro, moderatamente duro.",
+   "uses": "Zincatura dell'acciaio contro la ruggine, ottone, pressofusione e pile.",
+   "occurrence": "Si trova soprattutto nel minerale sfalerite (solfuro di zinco).",
+   "industry": "Circa metà dello zinco serve a proteggere l'acciaio con la zincatura.",
+   "natureAndLife": "Essenziale per il sistema immunitario e per molti enzimi.",
+   "curiosity": "L'ottone è una lega di rame e zinco.",
+   "everyday": "L'ossido di zinco si usa in alcune creme solari e creme per il cambio del pannolino."
+  },
+  "31": {
+   "name": "Gallio",
+   "appearance": "Metallo tenero e argenteo che fonde in mano.",
+   "uses": "LED, celle solari ed elettronica ad alta frequenza (arseniuro e nitruro di gallio).",
+   "occurrence": "Si ottiene come sottoprodotto della raffinazione di alluminio e zinco.",
+   "industry": "Importante per i semiconduttori di telefoni e illuminazione.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Fonde a circa 30 °C, quindi diventa liquido nel palmo della mano.",
+   "everyday": "I LED blu e bianchi si basano sul nitruro di gallio."
+  },
+  "32": {
+   "name": "Germanio",
+   "appearance": "Semimetallo duro, bianco-grigiastro e lucente.",
+   "uses": "Fibre ottiche, ottica a infrarossi ed elettronica.",
+   "occurrence": "Si ottiene soprattutto come sottoprodotto della lavorazione dello zinco.",
+   "industry": "I primi transistor erano di germanio, prima che il silicio lo sostituisse.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Mendeleev lo previde come \"eka-silicio\" anni prima della scoperta nel 1886.",
+   "everyday": "Le telecamere per la visione notturna e termiche usano spesso lenti di germanio."
+  },
+  "33": {
+   "name": "Arsenico",
+   "appearance": "Semimetallo grigio e fragile.",
+   "uses": "Semiconduttori (arseniuro di gallio), in passato conservazione del legno, e alcuni farmaci.",
+   "occurrence": "Si trova in minerali come l'arsenopirite e talvolta nelle acque sotterranee.",
+   "industry": "Il suo uso è diminuito per la tossicità.",
+   "natureAndLife": "Tossico per l'uomo; l'arsenico naturale nell'acqua dei pozzi è un problema sanitario in alcune regioni.",
+   "curiosity": "Sublima: scaldato a pressione normale passa direttamente da solido a gas.",
+   "everyday": "Alcuni LED e componenti dei telefoni usano arseniuro di gallio."
+  },
+  "34": {
+   "name": "Selenio",
+   "appearance": "Non metallo; la forma grigia ha aspetto metallico e conduce meglio l'elettricità alla luce.",
+   "uses": "Produzione del vetro (per decolorarlo), elettronica, pigmenti e integratori alimentari.",
+   "occurrence": "Si ottiene come sottoprodotto della raffinazione del rame.",
+   "industry": "La sua sensibilità alla luce fu usata nelle prime fotocopiatrici.",
+   "natureAndLife": "Oligoelemento essenziale, ma tossico in eccesso.",
+   "curiosity": "Le noci del Brasile sono tra gli alimenti più ricchi di selenio.",
+   "everyday": "Alcuni shampoo antiforfora contengono solfuro di selenio."
+  },
+  "35": {
+   "name": "Bromo",
+   "appearance": "Liquido rosso scuro che emana un vapore bruno-rossastro.",
+   "uses": "Ritardanti di fiamma, trattamento delle acque, fluidi di perforazione e alcuni farmaci.",
+   "occurrence": "Si trova come bromuro nell'acqua di mare e nei laghi salati come il Mar Morto.",
+   "industry": "Si usa soprattutto per produrre ritardanti di fiamma.",
+   "natureAndLife": "Alcune lumache di mare producono un colorante porpora che contiene bromo.",
+   "curiosity": "È uno dei due soli elementi liquidi a temperatura ambiente; l'altro è il mercurio.",
+   "everyday": "Alcune piscine e spa usano il bromo al posto del cloro per disinfettare."
+  },
+  "36": {
+   "name": "Kripton",
+   "appearance": "Gas incolore, inodore e inerte.",
+   "uses": "Finestre ad alta efficienza energetica, alcune lampade e flash fotografici, e laser.",
+   "occurrence": "Presente in quantità minime nell'atmosfera.",
+   "industry": "Si estrae dall'aria liquida.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Il nome significa \"nascosto\" in greco; dal 1960 al 1983 il metro fu definito con una lunghezza d'onda della luce del kripton.",
+   "everyday": "Alcuni doppi vetri sono riempiti di kripton per isolare."
+  },
+  "37": {
+   "name": "Rubidio",
+   "appearance": "Metallo tenero, bianco argenteo, che reagisce violentemente con l'acqua.",
+   "uses": "Orologi atomici, ricerca e alcuni vetri speciali.",
+   "occurrence": "Si trova in minerali come la lepidolite e la pollucite.",
+   "industry": "Il suo uso commerciale è ridotto e specializzato.",
+   "natureAndLife": "Non ha ruolo biologico noto; il corpo lo tratta in modo simile al potassio.",
+   "curiosity": "Fu scoperto nel 1861 grazie alle sue righe spettrali rosse, che gli diedero il nome (latino \"rubidus\", rosso scuro).",
+   "everyday": "Gli orologi atomici al rubidio aiutano a dare l'ora ai satelliti di navigazione e alle reti di telecomunicazione."
+  },
+  "38": {
+   "name": "Stronzio",
+   "appearance": "Metallo tenero e argenteo che ingiallisce all'aria.",
+   "uses": "Fuochi d'artificio e razzi di segnalazione rossi, e alcuni magneti ceramici.",
+   "occurrence": "Si trova nei minerali celestina e stronzianite.",
+   "industry": "Si usa in pirotecnica e nei magneti di ferrite.",
+   "natureAndLife": "Il corpo lo tratta come il calcio e lo deposita nelle ossa.",
+   "curiosity": "Prende il nome da Strontian, un villaggio scozzese dove fu trovato il suo minerale.",
+   "everyday": "Il rosso brillante dei fuochi d'artificio viene dai sali di stronzio."
+  },
+  "39": {
+   "name": "Ittrio",
+   "appearance": "Metallo argenteo, relativamente stabile all'aria.",
+   "uses": "Fosfori rossi dei vecchi televisori, LED, laser (YAG) e superconduttori.",
+   "occurrence": "Si trova insieme alle terre rare in minerali come la monazite e lo xenotimo.",
+   "industry": "Importante per illuminazione, laser e ceramiche high-tech.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "È uno dei quattro elementi che prendono il nome dal villaggio svedese di Ytterby.",
+   "everyday": "Molti LED bianchi usano un fosforo di granato di ittrio e alluminio."
+  },
+  "40": {
+   "name": "Zirconio",
+   "appearance": "Metallo resistente, grigio argenteo, anticorrosione.",
+   "uses": "Guaine del combustibile nucleare, ceramiche, gemme artificiali (zirconia cubica) e impianti dentali.",
+   "occurrence": "Si trova soprattutto nel minerale zircone.",
+   "industry": "Assorbe pochi neutroni, per questo è ideale per i reattori nucleari.",
+   "natureAndLife": "Non ha ruolo biologico noto ed è poco tossico.",
+   "curiosity": "Alcuni cristalli di zircone hanno più di 4 miliardi di anni, tra i materiali più antichi della Terra.",
+   "everyday": "La zirconia cubica, imitazione del diamante, è ossido di zirconio."
+  },
+  "41": {
+   "name": "Niobio",
+   "appearance": "Metallo tenero, grigio e duttile.",
+   "uses": "Acciai ad alta resistenza per condotte e auto, magneti superconduttori e leghe per motori a reazione.",
+   "occurrence": "Si trova in minerali come il pirocloro e la columbite.",
+   "industry": "Il Brasile produce la maggior parte del niobio mondiale, soprattutto nel Minas Gerais.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "I fili di niobio-titanio si usano nei magneti superconduttori della risonanza magnetica e degli acceleratori di particelle.",
+   "everyday": "Piccole quantità di niobio rinforzano l'acciaio di ponti, auto e gasdotti."
+  },
+  "42": {
+   "name": "Molibdeno",
+   "appearance": "Metallo grigio argenteo con un punto di fusione molto alto.",
+   "uses": "Acciai ad alta resistenza e resistenti al calore, catalizzatori e lubrificanti (disolfuro di molibdeno).",
+   "occurrence": "Si ottiene soprattutto dalla molibdenite e come sottoprodotto delle miniere di rame.",
+   "industry": "La maggior parte del molibdeno va nelle leghe d'acciaio.",
+   "natureAndLife": "Oligoelemento essenziale; ne dipendono gli enzimi dei batteri che fissano l'azoto.",
+   "curiosity": "Il nome viene dalla parola greca per piombo, perché il suo minerale era confuso con quello del piombo.",
+   "everyday": "Legumi come fagioli e lenticchie contengono molibdeno."
+  },
+  "43": {
+   "name": "Tecnezio",
+   "appearance": "Metallo radioattivo grigio argenteo.",
+   "uses": "Il tecnezio-99m è il radioisotopo più usato nella diagnostica per immagini.",
+   "occurrence": "Quasi assente in natura; prodotto nei reattori nucleari.",
+   "industry": "Si produce per la medicina nucleare da generatori di molibdeno-99.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Fu il primo elemento ottenuto artificialmente, nel 1937; il nome significa \"artificiale\" in greco.",
+   "everyday": "Milioni di scintigrafie ossee e cardiache ogni anno usano tecnezio-99m."
+  },
+  "44": {
+   "name": "Rutenio",
+   "appearance": "Metallo duro, bianco argenteo.",
+   "uses": "Contatti elettrici, rivestimenti di dischi rigidi, catalizzatori e leghe resistenti all'usura.",
+   "occurrence": "Si trova con i minerali di platino in Russia, Sudafrica e Nord America.",
+   "industry": "Si usa soprattutto in elettronica e nell'industria chimica.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Il nome viene da \"Ruthenia\", nome latino della Russia.",
+   "everyday": "Alcuni pennini di stilografiche e gioielli usano leghe di rutenio."
+  },
+  "45": {
+   "name": "Rodio",
+   "appearance": "Metallo duro, bianco argenteo e molto riflettente.",
+   "uses": "Marmitte catalitiche, placcatura di gioielli e riflettori.",
+   "occurrence": "Molto raro; si ottiene da minerali di platino e nichel.",
+   "industry": "La maggior parte del rodio si usa nelle marmitte catalitiche per ridurre gli ossidi di azoto.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "È uno dei metalli preziosi più rari e costosi.",
+   "everyday": "I gioielli in oro bianco sono spesso rodiati per farli brillare."
+  },
+  "46": {
+   "name": "Palladio",
+   "appearance": "Metallo bianco argenteo, tenero e duttile.",
+   "uses": "Marmitte catalitiche, elettronica, odontoiatria e purificazione dell'idrogeno.",
+   "occurrence": "Si ottiene soprattutto da minerali di nichel e platino in Russia e Sudafrica.",
+   "industry": "La maggior parte del palladio va nelle marmitte catalitiche delle auto a benzina.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Può assorbire fino a circa 900 volte il proprio volume di idrogeno.",
+   "everyday": "La marmitta catalitica sotto molte auto contiene palladio."
+  },
+  "47": {
+   "name": "Argento",
+   "appearance": "Metallo lucente, bianco e tenero.",
+   "uses": "Gioielli, argenteria, elettronica, pannelli solari, specchi e prodotti antibatterici.",
+   "occurrence": "Si trova allo stato nativo e nei minerali di piombo, rame e zinco.",
+   "industry": "Ha la conducibilità elettrica più alta di tutti i metalli.",
+   "natureAndLife": "Gli ioni d'argento sono tossici per molti microrganismi.",
+   "curiosity": "Il simbolo Ag viene da \"argentum\", argento in latino; l'Argentina prende il nome da esso.",
+   "everyday": "L'argento si usa per gioielli, posate e alcune medicazioni per ferite."
+  },
+  "48": {
+   "name": "Cadmio",
+   "appearance": "Metallo tenero, bianco-azzurro.",
+   "uses": "Batterie al nichel-cadmio, pigmenti, rivestimenti e celle solari (tellururo di cadmio).",
+   "occurrence": "Si ottiene come sottoprodotto della raffinazione dello zinco.",
+   "industry": "Il suo uso è limitato in molti paesi per la tossicità.",
+   "natureAndLife": "Tossico, si accumula nei reni; il fumo di tabacco è una fonte di esposizione.",
+   "curiosity": "I pigmenti al cadmio danno i gialli e i rossi brillanti usati dagli artisti.",
+   "everyday": "Alcune vecchie batterie ricaricabili sono al nichel-cadmio (NiCd)."
+  },
+  "49": {
+   "name": "Indio",
+   "appearance": "Metallo molto tenero, bianco argenteo.",
+   "uses": "Ossido di indio-stagno (ITO), un conduttore trasparente per touch screen e display.",
+   "occurrence": "Si ottiene come sottoprodotto della raffinazione dello zinco.",
+   "industry": "La maggior parte dell'indio si usa per i rivestimenti ITO degli schermi piatti.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Una barra di indio \"piange\" con un suono acuto quando la si piega.",
+   "everyday": "Il touch screen di un telefono ha uno strato sottile e invisibile che contiene indio."
+  },
+  "50": {
+   "name": "Stagno",
+   "appearance": "Metallo bianco argenteo, tenero e malleabile.",
+   "uses": "Saldature per elettronica, latta per le scatolette, bronzo e peltro.",
+   "occurrence": "Si ottiene soprattutto dal minerale cassiterite.",
+   "industry": "La saldatura dei circuiti elettronici è l'uso principale dello stagno.",
+   "natureAndLife": "Non ha ruolo biologico essenziale noto.",
+   "curiosity": "Il bronzo, lega di rame e stagno, ha dato il nome all'età del bronzo.",
+   "everyday": "Le \"scatolette di latta\" sono in realtà di acciaio rivestito da un sottile strato di stagno."
+  },
+  "51": {
+   "name": "Antimonio",
+   "appearance": "Semimetallo grigio argenteo e fragile.",
+   "uses": "Ritardanti di fiamma, leghe per batterie al piombo e alcuni semiconduttori.",
+   "occurrence": "Si ottiene soprattutto dal minerale stibina.",
+   "industry": "La maggior parte dell'antimonio va nei ritardanti di fiamma.",
+   "natureAndLife": "È tossico in quantità elevate e non ha ruolo biologico.",
+   "curiosity": "Nell'antico Egitto la stibina macinata si usava come trucco nero per gli occhi (kohl).",
+   "everyday": "Le batterie delle auto usano leghe di piombo che possono contenere antimonio."
+  },
+  "52": {
+   "name": "Tellurio",
+   "appearance": "Semimetallo fragile, bianco argenteo.",
+   "uses": "Pannelli solari (tellururo di cadmio), dispositivi termoelettrici e leghe.",
+   "occurrence": "Raro; si ottiene come sottoprodotto della raffinazione del rame.",
+   "industry": "Importante per le celle solari a film sottile.",
+   "natureAndLife": "L'esposizione può dare all'alito un odore simile all'aglio.",
+   "curiosity": "Il nome viene da \"tellus\", Terra in latino.",
+   "everyday": "Alcuni parchi solari usano pannelli al tellururo di cadmio."
+  },
+  "53": {
+   "name": "Iodio",
+   "appearance": "Solido lucente, violetto scuro, che emana vapore viola.",
+   "uses": "Sale iodato, antisettici, mezzi di contrasto per esami e cura delle malattie della tiroide.",
+   "occurrence": "Si trova nell'acqua di mare, nelle alghe e in giacimenti in Cile.",
+   "industry": "Cile e Giappone sono i principali produttori.",
+   "natureAndLife": "Essenziale per gli ormoni tiroidei; la carenza può causare il gozzo.",
+   "curiosity": "Scaldato, sublima in un bel vapore viola; il nome viene dal greco per viola.",
+   "everyday": "Il sale da cucina di molti paesi, compreso il Brasile, è iodato per legge."
+  },
+  "54": {
+   "name": "Xeno",
+   "appearance": "Gas inerte incolore, inodore e denso.",
+   "uses": "Fari delle auto e lampade flash, anestesia e propulsori ionici per veicoli spaziali.",
+   "occurrence": "Presente in quantità piccolissime nell'atmosfera.",
+   "industry": "Si estrae dall'aria liquida; è costoso perché raro.",
+   "natureAndLife": "Non ha ruolo biologico, ma può agire da anestetico.",
+   "curiosity": "Pur essendo un gas nobile, forma composti; l'esafluoroplatinato di xeno fu ottenuto nel 1962.",
+   "everyday": "I fari \"allo xeno\" bianco-azzurri di alcune auto usano questo gas."
+  },
+  "55": {
+   "name": "Cesio",
+   "appearance": "Metallo tenero color oro che fonde vicino alla temperatura ambiente.",
+   "uses": "Orologi atomici, fluidi di perforazione per pozzi petroliferi e ricerca.",
+   "occurrence": "Si trova soprattutto nel minerale pollucite.",
+   "industry": "Le salamoie di formiato di cesio si usano nelle perforazioni profonde di petrolio e gas.",
+   "natureAndLife": "Non ha ruolo biologico; il cesio-137 radioattivo è un problema dopo gli incidenti nucleari.",
+   "curiosity": "Il secondo è definito da una frequenza dell'atomo di cesio-133.",
+   "everyday": "I segnali orari di telefoni e GPS risalgono agli orologi atomici al cesio."
+  },
+  "56": {
+   "name": "Bario",
+   "appearance": "Metallo tenero e argenteo.",
+   "uses": "Fanghi di perforazione per pozzi petroliferi, mezzo di contrasto per raggi X (solfato di bario) e fuochi d'artificio verdi.",
+   "occurrence": "Si trova nei minerali barite e witherite.",
+   "industry": "La maggior parte della barite è usata dall'industria del petrolio e del gas.",
+   "natureAndLife": "I composti solubili del bario sono tossici; il solfato di bario, insolubile, si può ingerire senza pericolo per gli esami.",
+   "curiosity": "Il nome viene dal greco \"barys\", che significa pesante.",
+   "everyday": "I fuochi d'artificio verdi devono il colore ai sali di bario."
+  },
+  "57": {
+   "name": "Lantanio",
+   "appearance": "Metallo tenero, bianco argenteo.",
+   "uses": "Obiettivi fotografici, batterie per auto ibride (nichel-idruro metallico) e catalizzatori per la raffinazione del petrolio.",
+   "occurrence": "Si trova nei minerali di terre rare monazite e bastnäsite.",
+   "industry": "L'ossido di lantanio migliora la qualità ottica dei vetri di alta gamma.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Dà il nome ai lantanidi, la serie che comincia con lui.",
+   "everyday": "Molti obiettivi di macchine fotografiche e telescopi contengono vetro al lantanio."
+  },
+  "58": {
+   "name": "Cerio",
+   "appearance": "Metallo tenero, duttile, grigio ferro.",
+   "uses": "Lucidatura del vetro, marmitte catalitiche, pietrine per accendini e forni autopulenti.",
+   "occurrence": "La terra rara più abbondante, presente in monazite e bastnäsite.",
+   "industry": "L'ossido di cerio è la polvere standard per lucidare vetri e lenti.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Prende il nome dal pianeta nano Cerere, scoperto poco prima.",
+   "everyday": "La scintilla della pietrina di un accendino viene da una lega ricca di cerio."
+  },
+  "59": {
+   "name": "Praseodimio",
+   "appearance": "Metallo tenero e argenteo che si ricopre di uno strato di ossido verde.",
+   "uses": "Magneti potenti (con il neodimio), leghe per motori d'aereo, e vetri e ceramiche giallo-verdi.",
+   "occurrence": "Si trova in monazite e bastnäsite.",
+   "industry": "Spesso è mescolato al neodimio nei magneti permanenti.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Il nome significa \"gemello verde\" in greco, perché fu separato dal neodimio.",
+   "everyday": "Gli occhiali dei saldatori possono avere vetro con praseodimio e neodimio per filtrare la luce intensa."
+  },
+  "60": {
+   "name": "Neodimio",
+   "appearance": "Metallo argenteo che si opacizza in fretta all'aria.",
+   "uses": "I magneti permanenti più potenti (NdFeB), usati in motori, turbine eoliche, cuffie e dischi rigidi.",
+   "occurrence": "Si trova in monazite e bastnäsite.",
+   "industry": "La domanda cresce con i veicoli elettrici e l'energia eolica.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Un piccolo magnete al neodimio può sollevare più di mille volte il proprio peso.",
+   "everyday": "Auricolari e altoparlanti dei telefoni usano minuscoli magneti al neodimio."
+  },
+  "61": {
+   "name": "Promezio",
+   "appearance": "Metallo radioattivo; brilla debolmente per la sua radioattività.",
+   "uses": "In passato vernici luminose, batterie nucleari e misuratori di spessore.",
+   "occurrence": "Rarissimo in natura; prodotto nei reattori nucleari.",
+   "industry": "I suoi usi sono pochi e specializzati a causa della radioattività.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Prometeo, che nella mitologia greca rubò il fuoco agli dèi.",
+   "everyday": "Oggi non si trova nei prodotti di uso quotidiano."
+  },
+  "62": {
+   "name": "Samario",
+   "appearance": "Metallo argenteo, abbastanza stabile all'aria.",
+   "uses": "Magneti samario-cobalto che funzionano ad alte temperature e cura del cancro (samario-153).",
+   "occurrence": "Si trova in monazite e bastnäsite.",
+   "industry": "I magneti samario-cobalto si usano nell'aerospazio e negli equipaggiamenti militari.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Fu il primo elemento con il nome di una persona, tramite il minerale samarskite, dedicato al funzionario minerario Vasilij Samarskij-Bychovec.",
+   "everyday": "Alcuni pickup di chitarre elettriche di qualità usano magneti samario-cobalto."
+  },
+  "63": {
+   "name": "Europio",
+   "appearance": "Metallo tenero e argenteo, il più reattivo dei lantanidi.",
+   "uses": "Fosfori rossi e blu per schermi e lampade, e segni anticontraffazione sulle banconote.",
+   "occurrence": "Si trova in monazite e bastnäsite.",
+   "industry": "Si usa soprattutto per la sua luminescenza.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Le banconote in euro contengono composti di europio che brillano alla luce ultravioletta.",
+   "everyday": "Le lampade fluorescenti e alcuni schermi usano l'europio per produrre luce rossa."
+  },
+  "64": {
+   "name": "Gadolinio",
+   "appearance": "Metallo bianco argenteo e malleabile.",
+   "uses": "Mezzi di contrasto per la risonanza magnetica, schermature per neutroni e memorizzazione dei dati.",
+   "occurrence": "Si trova in monazite e bastnäsite.",
+   "industry": "Assorbe molto bene i neutroni, cosa utile nella tecnologia nucleare.",
+   "natureAndLife": "Gli ioni liberi di gadolinio sono tossici, perciò i mezzi di contrasto lo racchiudono in molecole sicure.",
+   "curiosity": "È magnetico solo sotto i 20 °C circa, vicino alla temperatura ambiente.",
+   "everyday": "Molte risonanze magnetiche usano un contrasto al gadolinio per migliorare le immagini."
+  },
+  "65": {
+   "name": "Terbio",
+   "appearance": "Metallo tenero, grigio argenteo.",
+   "uses": "Fosfori verdi per schermi e lampade, leghe magnetostrittive (Terfenol-D) e celle a combustibile.",
+   "occurrence": "Si trova in monazite, xenotimo e alcune argille.",
+   "industry": "Si usa soprattutto per emettere luce verde e in magneti speciali.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "È un altro elemento che prende il nome dal villaggio svedese di Ytterby.",
+   "everyday": "Il verde di alcune lampade fluorescenti viene dal terbio."
+  },
+  "66": {
+   "name": "Disprosio",
+   "appearance": "Metallo argenteo e brillante.",
+   "uses": "Si aggiunge ai magneti al neodimio perché funzionino a temperature più alte nei motori elettrici.",
+   "occurrence": "Si trova nello xenotimo e nelle argille ad adsorbimento ionico.",
+   "industry": "Importante per i motori dei veicoli elettrici e le turbine eoliche.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Il nome viene dal greco \"dysprositos\", che significa \"difficile da ottenere\".",
+   "everyday": "I motori di molte auto elettriche contengono disprosio nei magneti."
+  },
+  "67": {
+   "name": "Olmio",
+   "appearance": "Metallo tenero e argenteo.",
+   "uses": "Laser usati in medicina e odontoiatria, ed espansioni polari magnetiche.",
+   "occurrence": "Si trova in monazite e gadolinite.",
+   "industry": "Ha il momento magnetico più alto di tutti gli elementi naturali.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Prende il nome da Holmia, il nome latino di Stoccolma.",
+   "everyday": "I laser a olmio si usano per frantumare i calcoli renali."
+  },
+  "68": {
+   "name": "Erbio",
+   "appearance": "Metallo tenero e argenteo.",
+   "uses": "Amplificatori in fibra ottica per i cavi di internet, laser e vetro rosa.",
+   "occurrence": "Si trova nello xenotimo e in altri minerali di terre rare.",
+   "industry": "Le fibre drogate con erbio amplificano i segnali luminosi nelle comunicazioni a lunga distanza.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "È uno degli elementi che prendono il nome da Ytterby, in Svezia.",
+   "everyday": "Il traffico internet internazionale passa per cavi sottomarini con amplificatori all'erbio."
+  },
+  "69": {
+   "name": "Tulio",
+   "appearance": "Metallo tenero, grigio argenteo.",
+   "uses": "Sorgenti portatili di raggi X e alcuni laser.",
+   "occurrence": "Una delle terre rare più rare, si trova nella monazite.",
+   "industry": "Il costo elevato ne limita l'uso.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Il nome viene da Thule, antico nome di una terra dell'estremo nord.",
+   "everyday": "Si trova raramente nei prodotti di uso quotidiano."
+  },
+  "70": {
+   "name": "Itterbio",
+   "appearance": "Metallo tenero e argenteo.",
+   "uses": "Orologi atomici ultraprecisi, laser e miglioramento dell'acciaio inossidabile.",
+   "occurrence": "Si trova in monazite, xenotimo e gadolinite.",
+   "industry": "Si usa soprattutto nella ricerca e in applicazioni speciali.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Anche il suo nome onora Ytterby, il villaggio svedese famoso per le scoperte delle terre rare.",
+   "everyday": "Si trova raramente nei prodotti di uso quotidiano."
+  },
+  "71": {
+   "name": "Lutezio",
+   "appearance": "Metallo duro, denso e argenteo.",
+   "uses": "Catalizzatori per la raffinazione del petrolio, rivelatori per la PET e terapia contro il cancro (lutezio-177).",
+   "occurrence": "Si trova in monazite e xenotimo.",
+   "industry": "Il lutezio-177 si usa nella radioterapia mirata.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Il nome viene da Lutetia, il nome latino di Parigi.",
+   "everyday": "Alcuni scanner PET usano cristalli al lutezio per rilevare le radiazioni."
+  },
+  "72": {
+   "name": "Afnio",
+   "appearance": "Metallo argenteo e duttile, resistente alla corrosione.",
+   "uses": "Barre di controllo dei reattori nucleari, microchip e ugelli per il taglio al plasma.",
+   "occurrence": "Si trova sempre insieme allo zirconio nello zircone.",
+   "industry": "L'ossido di afnio si usa come strato isolante nei processori moderni.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Il nome viene da Hafnia, il nome latino di Copenaghen, dove fu scoperto nel 1923.",
+   "everyday": "Il processore del tuo telefono può contenere ossido di afnio."
+  },
+  "73": {
+   "name": "Tantalio",
+   "appearance": "Metallo duro, grigio-azzurro, resistente alla corrosione.",
+   "uses": "Condensatori di telefoni e computer, impianti chirurgici e apparecchiature chimiche.",
+   "occurrence": "Si trova nel coltan (columbite-tantalite) e in altri minerali.",
+   "industry": "La maggior parte del tantalio va in piccoli condensatori elettronici affidabili.",
+   "natureAndLife": "Non reagisce con i liquidi del corpo, per questo si usa negli impianti.",
+   "curiosity": "Prende il nome da Tantalo, un personaggio della mitologia greca.",
+   "everyday": "I cellulari contengono minuscoli condensatori al tantalio."
+  },
+  "74": {
+   "name": "Tungsteno",
+   "appearance": "Metallo duro, grigio acciaio, con il punto di fusione più alto di tutti i metalli.",
+   "uses": "Utensili da taglio (carburo di tungsteno), filamenti delle lampadine a incandescenza, elettrodi e schermature per radiazioni.",
+   "occurrence": "Si trova nei minerali wolframite e scheelite.",
+   "industry": "Il carburo di tungsteno è uno dei materiali più duri usati per perforare e lavorare i metalli.",
+   "natureAndLife": "Alcuni batteri usano il tungsteno nei loro enzimi.",
+   "curiosity": "Il simbolo W viene da \"wolfram\", il suo nome tedesco.",
+   "everyday": "Le punte dei trapani e alcuni anelli sono di carburo di tungsteno."
+  },
+  "75": {
+   "name": "Renio",
+   "appearance": "Metallo denso, bianco argenteo, con punto di fusione molto alto.",
+   "uses": "Superleghe per le pale delle turbine dei motori a reazione e catalizzatori per benzina ad alto numero di ottano.",
+   "occurrence": "Uno degli elementi più rari; si ottiene come sottoprodotto del molibdeno delle miniere di rame.",
+   "industry": "La maggior parte del renio si usa nei motori a reazione.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Fu l'ultimo elemento stabile scoperto, nel 1925; il nome viene dal fiume Reno.",
+   "everyday": "I motori degli aerei contano sulle leghe di renio per sopportare le alte temperature."
+  },
+  "76": {
+   "name": "Osmio",
+   "appearance": "Metallo duro, fragile, bianco-azzurro; l'elemento naturale più denso.",
+   "uses": "Leghe dure per pennini, contatti elettrici e perni di strumenti.",
+   "occurrence": "Si trova con i minerali di platino.",
+   "industry": "Si usa in piccole quantità perché è raro.",
+   "natureAndLife": "Il suo ossido, il tetrossido di osmio, è molto tossico.",
+   "curiosity": "Il nome viene dal greco \"osme\", odore, perché il suo ossido ha un odore forte.",
+   "everyday": "Alcuni pennini di stilografiche di pregio contengono leghe di osmio."
+  },
+  "77": {
+   "name": "Iridio",
+   "appearance": "Metallo duro, fragile, bianco argenteo; il metallo più resistente alla corrosione.",
+   "uses": "Candele d'accensione, crogioli per far crescere cristalli e leghe dure con il platino.",
+   "occurrence": "Si trova con i minerali di platino e nei meteoriti.",
+   "industry": "Si usa dove servono resistenza a calore estremo e corrosione.",
+   "natureAndLife": "Non ha ruolo biologico noto.",
+   "curiosity": "Un sottile strato ricco di iridio, trovato in tutto il mondo, sostiene la teoria dell'impatto di un asteroide 66 milioni di anni fa.",
+   "everyday": "Le candele d'accensione a lunga durata hanno spesso la punta in iridio."
+  },
+  "78": {
+   "name": "Platino",
+   "appearance": "Metallo prezioso denso, malleabile, bianco argenteo.",
+   "uses": "Marmitte catalitiche, gioielli, attrezzature di laboratorio, farmaci antitumorali (cisplatino) e celle a combustibile.",
+   "occurrence": "Si estrae soprattutto in Sudafrica e Russia.",
+   "industry": "Il suo potere catalitico è essenziale nelle auto e nell'industria chimica.",
+   "natureAndLife": "Non ha ruolo biologico, ma composti del platino si usano contro il cancro.",
+   "curiosity": "Il nome viene dallo spagnolo \"platina\", \"piccolo argento\".",
+   "everyday": "Il platino si usa in gioielleria e nelle marmitte catalitiche di molte auto."
+  },
+  "79": {
+   "name": "Oro",
+   "appearance": "Metallo lucente, giallo, tenero e molto malleabile.",
+   "uses": "Gioielli, investimento, connettori elettronici, odontoiatria e attrezzature spaziali.",
+   "occurrence": "Si trova allo stato nativo nelle rocce e nei sedimenti dei fiumi.",
+   "industry": "L'elettronica usa l'oro perché conduce bene e non si corrode.",
+   "natureAndLife": "Non ha ruolo biologico ed è pochissimo reattivo.",
+   "curiosity": "Un grammo d'oro può essere battuto fino a formare una lamina di circa 1 metro quadrato.",
+   "everyday": "I connettori di telefoni e computer hanno spesso una sottile placcatura d'oro."
+  },
+  "80": {
+   "name": "Mercurio",
+   "appearance": "Metallo liquido, pesante e argenteo.",
+   "uses": "Alcune lampade fluorescenti e, in passato, amalgame dentali e produzione di cloro-soda.",
+   "occurrence": "Si ottiene soprattutto dal cinabro (solfuro di mercurio).",
+   "industry": "Il suo uso si sta riducendo in tutto il mondo grazie alla Convenzione di Minamata, per la sua tossicità.",
+   "natureAndLife": "Tossico; si accumula nei pesci come metilmercurio.",
+   "curiosity": "È l'unico metallo liquido a temperatura ambiente.",
+   "everyday": "I vecchi termometri di vetro usavano il mercurio; oggi sono sostituiti da quelli digitali."
+  },
+  "81": {
+   "name": "Tallio",
+   "appearance": "Metallo tenero e grigio.",
+   "uses": "Ottica a infrarossi, un po' di elettronica e, in passato, veleno per topi.",
+   "occurrence": "Si trova in piccole quantità in minerali di potassio e zinco.",
+   "industry": "Il suo uso è molto limitato perché è molto tossico.",
+   "natureAndLife": "Molto tossico; non ha ruolo biologico.",
+   "curiosity": "Il nome viene dal greco \"thallos\", germoglio verde, per una riga verde brillante nel suo spettro.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "82": {
+   "name": "Piombo",
+   "appearance": "Metallo tenero, pesante, grigio-azzurro.",
+   "uses": "Batterie delle auto (piombo-acido), schermature per radiazioni e, in passato, vernici, tubature e benzina.",
+   "occurrence": "Si ottiene soprattutto dalla galena (solfuro di piombo).",
+   "industry": "Oggi la maggior parte del piombo va nelle batterie al piombo, che vengono ampiamente riciclate.",
+   "natureAndLife": "Tossico, soprattutto per il sistema nervoso dei bambini; non ha ruolo biologico.",
+   "curiosity": "Il simbolo Pb viene da \"plumbum\", la radice latina di \"piombino\" e dell'inglese \"plumber\" (idraulico).",
+   "everyday": "I grembiuli che proteggono i pazienti durante le radiografie contengono piombo o materiali equivalenti."
+  },
+  "83": {
+   "name": "Bismuto",
+   "appearance": "Metallo argenteo e fragile che forma cristalli di ossido colorati e iridescenti.",
+   "uses": "Farmaci per lo stomaco (subsalicilato di bismuto), cosmetici, leghe a basso punto di fusione e saldature senza piombo.",
+   "occurrence": "Si ottiene come sottoprodotto della raffinazione di piombo, rame e stagno.",
+   "industry": "Spesso si usa come sostituto non tossico del piombo.",
+   "natureAndLife": "È poco tossico per essere un metallo pesante e non ha ruolo biologico.",
+   "curiosity": "È debolissimamente radioattivo, con un'emivita circa un miliardo di volte più lunga dell'età dell'universo.",
+   "everyday": "Alcuni farmaci rosa per lo stomaco contengono bismuto."
+  },
+  "84": {
+   "name": "Polonio",
+   "appearance": "Metallo argenteo, molto radioattivo.",
+   "uses": "Eliminatori di elettricità statica nell'industria e fonti di calore per alcune sonde spaziali.",
+   "occurrence": "Rarissimo nei minerali di uranio; prodotto nei reattori nucleari.",
+   "industry": "Si usa solo in quantità minuscole in apparecchiature specializzate.",
+   "natureAndLife": "Estremamente tossico per la sua radioattività.",
+   "curiosity": "Scoperto da Marie e Pierre Curie nel 1898 e chiamato così in onore della Polonia, patria di Marie Curie.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "85": {
+   "name": "Astato",
+   "appearance": "Elemento radioattivo; mai visto in quantità perché decade molto in fretta.",
+   "uses": "Ricerca su terapie mirate contro il cancro (astato-211).",
+   "occurrence": "Tra gli elementi naturali più rari; si produce negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Il nome viene dal greco \"astatos\", che significa instabile.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "86": {
+   "name": "Radon",
+   "appearance": "Gas nobile radioattivo, incolore e inodore.",
+   "uses": "In passato usato in radioterapia; oggi soprattutto studiato e monitorato.",
+   "occurrence": "Si forma dal decadimento dell'uranio in rocce e suoli; può accumularsi negli scantinati.",
+   "industry": "Non ha usi industriali importanti.",
+   "natureAndLife": "Respirare radon per molti anni aumenta il rischio di cancro ai polmoni.",
+   "curiosity": "È il gas più denso in condizioni ambiente tra gli elementi naturali.",
+   "everyday": "In alcuni paesi le case vengono controllate per il radon e aerate se serve."
+  },
+  "87": {
+   "name": "Francio",
+   "appearance": "Metallo alcalino molto radioattivo; mai visto in quantità visibili.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Esiste solo in tracce minuscole nei minerali di uranio e torio.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Scoperto nel 1939 da Marguerite Perey e chiamato così in onore della Francia.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "88": {
+   "name": "Radio",
+   "appearance": "Metallo radioattivo bianco argenteo che emette un debole bagliore azzurro.",
+   "uses": "Cura del cancro (radio-223); in passato, vernice luminosa per orologi.",
+   "occurrence": "Si trova in quantità molto piccole nei minerali di uranio.",
+   "industry": "I vecchi usi industriali sono stati abbandonati per la sua pericolosità.",
+   "natureAndLife": "Il corpo lo tratta come il calcio e lo accumula nelle ossa, e per questo è pericoloso.",
+   "curiosity": "Scoperto da Marie e Pierre Curie nel 1898; il nome viene dal latino \"radius\", raggio.",
+   "everyday": "Gli orologi luminosi al radio dei primi del Novecento oggi sono trattati come oggetti radioattivi."
+  },
+  "89": {
+   "name": "Attinio",
+   "appearance": "Metallo radioattivo argenteo che al buio emette un pallido bagliore azzurro.",
+   "uses": "Ricerca e terapia mirata contro il cancro (attinio-225).",
+   "occurrence": "Si trova in quantità minime nei minerali di uranio.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Dà il nome agli attinidi, la serie che comincia con lui.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "90": {
+   "name": "Torio",
+   "appearance": "Metallo argenteo, debolmente radioattivo.",
+   "uses": "In passato reticelle delle lampade a gas e lenti di alta qualità; ricerca sui reattori nucleari al torio.",
+   "occurrence": "Circa tre volte più abbondante dell'uranio nella crosta terrestre, si trova nelle sabbie di monazite.",
+   "industry": "Considerato un possibile combustibile nucleare del futuro.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Thor, il dio norreno del tuono.",
+   "everyday": "Alcune spiagge brasiliane, come a Guarapari, hanno sabbia di monazite che contiene torio."
+  },
+  "91": {
+   "name": "Protoattinio",
+   "appearance": "Metallo radioattivo lucente e argenteo.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Uno degli elementi naturali più rari, si trova nei minerali di uranio.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico ed è molto tossico.",
+   "curiosity": "Il nome significa \"prima dell'attinio\", perché decade in attinio.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "92": {
+   "name": "Uranio",
+   "appearance": "Metallo denso, grigio argenteo, debolmente radioattivo.",
+   "uses": "Combustibile per centrali nucleari e, storicamente, armi nucleari.",
+   "occurrence": "Si trova in minerali come l'uraninite (pechblenda).",
+   "industry": "Le centrali nucleari, come Angra in Brasile, usano uranio arricchito.",
+   "natureAndLife": "È chimicamente tossico e debolmente radioattivo.",
+   "curiosity": "Prende il nome dal pianeta Urano, scoperto pochi anni prima.",
+   "everyday": "Parte dell'elettricità di molti paesi viene dall'uranio delle centrali nucleari."
+  },
+  "93": {
+   "name": "Nettunio",
+   "appearance": "Metallo radioattivo argenteo.",
+   "uses": "Si usa per produrre plutonio-238 e nei rivelatori di neutroni.",
+   "occurrence": "Prodotto nei reattori nucleari; tracce si trovano nei minerali di uranio.",
+   "industry": "Non ha usi industriali comuni.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Fu il primo elemento transuranico ottenuto, nel 1940, e prende il nome dal pianeta Nettuno.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "94": {
+   "name": "Plutonio",
+   "appearance": "Metallo radioattivo argenteo che si opacizza all'aria.",
+   "uses": "Combustibile per reattori (MOX), armi nucleari e fonti di energia per sonde spaziali (plutonio-238).",
+   "occurrence": "Prodotto nei reattori nucleari a partire dall'uranio.",
+   "industry": "La sua gestione è strettamente controllata da accordi internazionali.",
+   "natureAndLife": "Molto tossico e radioattivo.",
+   "curiosity": "Il plutonio-238 alimenta le sonde Voyager, in viaggio dal 1977.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "95": {
+   "name": "Americio",
+   "appearance": "Metallo radioattivo bianco argenteo.",
+   "uses": "Rivelatori di fumo a ionizzazione (americio-241).",
+   "occurrence": "Prodotto nei reattori nucleari.",
+   "industry": "Piccole quantità si usano nei rivelatori di fumo.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome dalle Americhe, come l'europio dall'Europa.",
+   "everyday": "Molti rivelatori di fumo domestici contengono una minuscola quantità sigillata di americio."
+  },
+  "96": {
+   "name": "Curio",
+   "appearance": "Metallo radioattivo duro, denso e argenteo.",
+   "uses": "Sorgenti di particelle alfa per gli spettrometri a raggi X dei rover su Marte, e ricerca.",
+   "occurrence": "Prodotto nei reattori nucleari.",
+   "industry": "Non ha usi industriali comuni.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Chiamato così in onore di Marie e Pierre Curie.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "97": {
+   "name": "Berkelio",
+   "appearance": "Metallo radioattivo argenteo.",
+   "uses": "Solo ricerca scientifica, anche per ottenere elementi più pesanti.",
+   "occurrence": "Prodotto in quantità minuscole nei reattori nucleari.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Berkeley, in California, dove fu ottenuto per la prima volta nel 1949.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "98": {
+   "name": "Californio",
+   "appearance": "Metallo radioattivo argenteo.",
+   "uses": "Potente sorgente di neutroni per avviare i reattori nucleari e rilevare oro, petrolio ed esplosivi.",
+   "occurrence": "Prodotto nei reattori nucleari.",
+   "industry": "Il californio-252 si usa in sorgenti di neutroni specializzate.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome dalla California, lo stato dove fu ottenuto nel 1950.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "99": {
+   "name": "Einsteinio",
+   "appearance": "Metallo radioattivo tenero e argenteo.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Prodotto nei reattori nucleari in quantità di microgrammi.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Fu identificato per la prima volta nei detriti del primo test di una bomba all'idrogeno, nel 1952, e prende il nome da Albert Einstein.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "100": {
+   "name": "Fermio",
+   "appearance": "Metallo radioattivo; mai prodotto in quantità visibili.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto in reattori e acceleratori.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Trovato insieme all'einsteinio nei detriti della bomba all'idrogeno del 1952 e chiamato così in onore di Enrico Fermi.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "101": {
+   "name": "Mendelevio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Dmitrij Mendeleev, creatore della tavola periodica; fu ottenuto nel 1955 da soli 17 atomi.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "102": {
+   "name": "Nobelio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Alfred Nobel, inventore della dinamite e fondatore dei premi Nobel.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "103": {
+   "name": "Laurenzio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Ernest Lawrence, inventore del ciclotrone, un acceleratore di particelle.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "104": {
+   "name": "Rutherfordio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Ernest Rutherford, che scoprì il nucleo atomico.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "105": {
+   "name": "Dubnio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Dubna, la città russa dove fu prodotto presso l'Istituto unificato per la ricerca nucleare.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "106": {
+   "name": "Seaborgio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Glenn Seaborg, che era ancora vivo quando il nome fu approvato.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "107": {
+   "name": "Bohrio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Niels Bohr, pioniere della struttura atomica e della teoria quantistica.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "108": {
+   "name": "Hassio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome dall'Assia, lo stato tedesco dove si trova il centro di ricerca GSI che lo ha prodotto.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "109": {
+   "name": "Meitnerio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Lise Meitner, fisica che aiutò a spiegare la fissione nucleare.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "110": {
+   "name": "Darmstadtio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Darmstadt, la città tedesca dove fu ottenuto per la prima volta nel 1994.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "111": {
+   "name": "Roentgenio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Wilhelm Röntgen, scopritore dei raggi X.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "112": {
+   "name": "Copernicio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome da Niccolò Copernico, che propose che la Terra gira intorno al Sole.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "113": {
+   "name": "Nihonio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Il primo elemento scoperto in Asia, al RIKEN in Giappone; il nome viene da \"Nihon\", Giappone.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "114": {
+   "name": "Flerovio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome dal Laboratorio Flerov di reazioni nucleari di Dubna, in Russia.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "115": {
+   "name": "Moscovio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome dalla regione di Mosca, dove si trova l'istituto di ricerca di Dubna.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "116": {
+   "name": "Livermorio",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome dal Lawrence Livermore National Laboratory, in California.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "117": {
+   "name": "Tennesso",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; prodotto negli acceleratori di particelle.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "Prende il nome dallo stato americano del Tennessee, sede di centri di ricerca che hanno partecipato alla scoperta.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  },
+  "118": {
+   "name": "Oganesson",
+   "appearance": "Elemento radioattivo sintetico; il suo aspetto è sconosciuto.",
+   "uses": "Solo ricerca scientifica.",
+   "occurrence": "Sintetico; ne sono stati prodotti solo pochi atomi.",
+   "industry": "Non ha uso industriale.",
+   "natureAndLife": "Non ha ruolo biologico.",
+   "curiosity": "L'elemento più pesante conosciuto; prende il nome da Jurij Oganessian ed è il secondo elemento dedicato a una persona vivente.",
+   "everyday": "Non si trova nei prodotti di uso quotidiano."
+  }
+ }
+}

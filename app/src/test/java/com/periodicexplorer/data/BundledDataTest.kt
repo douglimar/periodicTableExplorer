@@ -5,6 +5,7 @@ import com.periodicexplorer.data.seed.ElementsSeed
 import com.periodicexplorer.data.seed.toEntity
 import com.periodicexplorer.data.repository.toDomain
 import com.periodicexplorer.domain.model.ElectronShells
+import com.periodicexplorer.localization.AppLocales
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -41,11 +42,11 @@ class BundledDataTest {
         val iron = seed.elements.first { it.symbol == "Fe" }
         assertEquals(7.874, iron.densityGPerCm3!!, 1e-9)
         assertEquals("pubchem", seed.fieldSources["meltingPointK"])
-        assertEquals(2, seed.dataVersion)
+        assertEquals(3, seed.dataVersion)
     }
 
-    @Test fun educationalTextsForAllInBothLanguages() {
-        for (locale in listOf("en", "pt-BR")) {
+    @Test fun educationalTextsForAllInEveryLanguage() {
+        for (locale in AppLocales.SUPPORTED) {
             val texts = json.decodeFromString<ElementTextsSeed>(File(assets, "i18n/$locale.json").readText())
             (1..118).forEach { z ->
                 val t = texts.elements[z.toString()]!!
@@ -55,8 +56,8 @@ class BundledDataTest {
         }
     }
 
-    @Test fun englishAndPortugueseNamesForAll() {
-        for (locale in listOf("en", "pt-BR")) {
+    @Test fun namesForAllInEveryLanguage() {
+        for (locale in AppLocales.SUPPORTED) {
             val texts = json.decodeFromString<ElementTextsSeed>(File(assets, "i18n/$locale.json").readText())
             assertEquals(locale, texts.locale)
             assertTrue((1..118).all { !texts.elements[it.toString()]?.name.isNullOrBlank() })
