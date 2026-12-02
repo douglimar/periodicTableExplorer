@@ -12,6 +12,12 @@ from pathlib import Path
 URL = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
 MASS_REL_TOL = 0.01   # PubChem arredonda massas de forma diferente da IUPAC
 EN_ABS_TOL = 0.05
+# Divergências conhecidas e justificadas (documente a fonte ao adicionar uma).
+KNOWN_DIFFERENCES = {
+    # Laurêncio: o NIST registra o estado fundamental 7s2 7p1, confirmado pela medida de
+    # ionização de Sato et al., Nature 520, 209 (2015). O PubChem traz 6d1.
+    (103, "configuração"),
+}
 STATE_MAP = {"Solid": "solid", "Liquid": "liquid", "Gas": "gas"}
 
 
@@ -53,8 +59,10 @@ def main() -> int:
         if st and e["standardState"] != "unknown" and st != e["standardState"]:
             problems.append(f"Z={z}: estado {e['standardState']} x {st}")
         pc = (r.get("ElectronConfiguration") or "").split("(")[0].strip()
-        if pc and " ".join(sorted(pc.split())) != " ".join(sorted(e["electronConfiguration"].split())):
-            problems.append(f"Z={z}: configuração '{e['electronConfiguration']}' x '{pc}'")
+        if pc and (z, "configuração") not in KNOWN_DIFFERENCES:
+            theirs = sorted(pc.replace("]", "] ").split())
+            if theirs != sorted(e["electronConfiguration"].split()):
+                problems.append(f"Z={z}: configuração '{e['electronConfiguration']}' x '{pc}'")
 
     for p in problems:
         print("DIVERGÊNCIA:", p)
