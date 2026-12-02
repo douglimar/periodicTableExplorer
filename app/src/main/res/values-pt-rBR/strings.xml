@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_table">Tabela</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_settings">Configurações</string>
+
+    <string name="table_title">Tabela periódica</string>
+    <string name="table_loading">Carregando elementos…</string>
+    <string name="table_lanthanides_placeholder">57–71</string>
+    <string name="table_actinides_placeholder">89–103</string>
+    <string name="table_lanthanides">Lantanídeos</string>
+    <string name="table_actinides">Actinídeos</string>
+    <string name="element_cell_description">%1$s, símbolo %2$s, número atômico %3$d, %4$s</string>
+
+    <string name="category_alkali_metal">Metal alcalino</string>
+    <string name="category_alkaline_earth_metal">Metal alcalino-terroso</string>
+    <string name="category_transition_metal">Metal de transição</string>
+    <string name="category_post_transition_metal">Outro metal</string>
+    <string name="category_metalloid">Semimetal</string>
+    <string name="category_nonmetal">Ametal</string>
+    <string name="category_halogen">Halogênio</string>
+    <string name="category_noble_gas">Gás nobre</string>
+    <string name="category_lanthanide">Lantanídeo</string>
+    <string name="category_actinide">Actinídeo</string>
+
+    <string name="quiz_title">Quiz dos Elementos</string>
+    <string name="quiz_coming_soon">O quiz está sendo construído e chega na próxima versão.</string>
+
+    <string name="settings_title">Configurações</string>
+    <string name="settings_appearance">Aparência</string>
+    <string name="settings_theme_system">Seguir o sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Escuro</string>
+    <string name="settings_about">Sobre</string>
+    <string name="settings_version">Versão %1$s</string>
+    <string name="settings_data_version">Versão dos dados científicos %1$d</string>
+</resources>
