@@ -16,6 +16,15 @@ import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
+import com.periodicexplorer.presentation.components.findActivity
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -33,8 +42,45 @@ import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 
 @Composable
-fun SettingsScreen(viewModel: SettingsViewModel = hiltViewModel()) {
+fun SettingsScreen(onOpenPrivacyPolicy: () -> Unit, viewModel: SettingsViewModel = hiltViewModel()) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val activity = LocalContext.current.findActivity()
+    var confirmDelete by remember { mutableStateOf(false) }
+    var info by remember { mutableStateOf<Int?>(null) }
+    LaunchedEffect(Unit) {
+        viewModel.events.collect { event ->
+            info = when (event) {
+                SettingsEvent.DATA_DELETED -> R.string.settings_delete_done
+                SettingsEvent.NO_AD_PREFERENCES -> R.string.settings_ad_privacy_none
+            }
+        }
+    }
+    if (confirmDelete) {
+        AlertDialog(
+            onDismissRequest = { confirmDelete = false },
+            title = { Text(stringResource(R.string.settings_delete_data)) },
+            text = { Text(stringResource(R.string.settings_delete_confirm)) },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        confirmDelete = false
+                        viewModel.deleteAllData(activity)
+                    },
+                    modifier = Modifier.testTag("delete_confirm"),
+                ) { Text(stringResource(R.string.settings_delete_action)) }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirmDelete = false }) { Text(stringResource(R.string.settings_cancel)) }
+            },
+        )
+    }
+    info?.let { message ->
+        AlertDialog(
+            onDismissRequest = { info = null },
+            text = { Text(stringResource(message)) },
+            confirmButton = { TextButton(onClick = { info = null }) { Text(stringResource(R.string.settings_ok)) } },
+        )
+    }
     Column(
         Modifier
             .fillMaxSize()
@@ -75,6 +121,24 @@ fun SettingsScreen(viewModel: SettingsViewModel = hiltViewModel()) {
             }
             Switch(checked = state.quizTimerEnabled, onCheckedChange = null, modifier = Modifier.testTag("timer_switch"))
         }
+
+        SectionTitle(stringResource(R.string.settings_privacy))
+        Text(
+            stringResource(if (state.adsEnabledInBuild) R.string.settings_ads_info else R.string.settings_ads_off),
+            style = MaterialTheme.typography.bodyMedium,
+        )
+        OutlinedButton(
+            onClick = onOpenPrivacyPolicy,
+            modifier = Modifier.fillMaxWidth().padding(top = 8.dp).testTag("privacy_policy_button"),
+        ) { Text(stringResource(R.string.privacy_title)) }
+        OutlinedButton(
+            onClick = { viewModel.openAdPrivacyOptions(activity) },
+            modifier = Modifier.fillMaxWidth().testTag("ad_privacy_button"),
+        ) { Text(stringResource(R.string.settings_ad_privacy)) }
+        OutlinedButton(
+            onClick = { confirmDelete = true },
+            modifier = Modifier.fillMaxWidth().testTag("delete_data_button"),
+        ) { Text(stringResource(R.string.settings_delete_data)) }
 
         SectionTitle(stringResource(R.string.settings_about))
         Text(stringResource(R.string.settings_version, BuildConfig.VERSION_NAME))

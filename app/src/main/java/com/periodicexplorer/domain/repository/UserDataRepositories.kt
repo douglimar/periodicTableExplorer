@@ -6,6 +6,7 @@ import kotlinx.coroutines.flow.Flow
 interface FavoritesRepository {
     fun observeFavoriteNumbers(): Flow<Set<Int>>
     suspend fun setFavorite(atomicNumber: Int, favorite: Boolean)
+    suspend fun clearAll()
 }
 
 data class QuizSessionRecord(
@@ -53,4 +54,5 @@ data class QuizStatistics(
 interface QuizRepository {
     fun observeStatistics(historyLimit: Int = 20): Flow<QuizStatistics>
     suspend fun recordSession(record: QuizSessionRecord)
+    suspend fun clearAll()
 }

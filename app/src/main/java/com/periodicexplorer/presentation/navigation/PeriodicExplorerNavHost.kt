@@ -32,6 +32,7 @@ import com.periodicexplorer.presentation.screens.favorites.FavoritesScreen
 import com.periodicexplorer.presentation.screens.periodic_table.PeriodicTableScreen
 import com.periodicexplorer.presentation.screens.quiz_setup.QuizScreen
 import com.periodicexplorer.presentation.screens.quiz_stats.QuizStatisticsScreen
+import com.periodicexplorer.presentation.screens.privacy.PrivacyPolicyScreen
 import com.periodicexplorer.presentation.screens.settings.SettingsScreen
 import kotlinx.serialization.Serializable
 import kotlin.reflect.KClass
@@ -48,6 +49,7 @@ import kotlin.reflect.KClass
 @Serializable data object QuizRoute
 @Serializable data object QuizStatisticsRoute
 @Serializable data object SettingsRoute
+@Serializable data object PrivacyPolicyRoute
 
 private data class TopLevelDestination(
     val graph: Any,
@@ -125,7 +127,12 @@ fun PeriodicExplorerNavHost() {
                 }
             }
             navigation<SettingsGraph>(startDestination = SettingsRoute) {
-                composable<SettingsRoute> { SettingsScreen() }
+                composable<SettingsRoute> {
+                    SettingsScreen(onOpenPrivacyPolicy = { navController.navigate(PrivacyPolicyRoute) })
+                }
+                composable<PrivacyPolicyRoute> {
+                    PrivacyPolicyScreen(onBack = { navController.popBackStack() })
+                }
             }
         }
     }
