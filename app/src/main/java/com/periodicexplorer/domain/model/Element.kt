@@ -15,10 +15,37 @@ data class Element(
     val electronConfiguration: String,
     val electronegativityPauling: Double?,
     val isPredicted: Boolean,
+    val densityGPerCm3: Double? = null,
+    val meltingPointK: Double? = null,
+    val boilingPointK: Double? = null,
+    val vanDerWaalsRadiusPm: Double? = null,
+    val oxidationStates: List<Int> = emptyList(),
+    val ionizationEnergyEv: Double? = null,
+    val electronAffinityEv: Double? = null,
+    /** Ano de descoberta; [DISCOVERED_IN_ANTIQUITY] para elementos conhecidos desde a Antiguidade. */
+    val yearDiscovered: String? = null,
+    /** Nome em inglês, sempre disponível (a especificação pede nome em português e em inglês). */
+    val englishName: String = name,
+    val texts: ElementTexts = ElementTexts(),
 ) {
+    companion object {
+        const val DISCOVERED_IN_ANTIQUITY = "ancient"
+    }
+
     val electronsPerShell: List<Int> get() = ElectronShells.fromConfiguration(electronConfiguration)
     val tablePosition: TablePosition get() = TablePosition.of(atomicNumber, group, period)
 }
+
+/** Conteúdo educativo no idioma atual (cada campo pode faltar). */
+data class ElementTexts(
+    val appearance: String? = null,
+    val uses: String? = null,
+    val occurrence: String? = null,
+    val industry: String? = null,
+    val natureAndLife: String? = null,
+    val curiosity: String? = null,
+    val everyday: String? = null,
+)
 
 enum class Block { S, P, D, F }
 

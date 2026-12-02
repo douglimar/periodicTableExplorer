@@ -36,6 +36,25 @@ class BundledDataTest {
         }
     }
 
+    @Test fun physicalPropertiesComeFromPubChem() {
+        val seed = elements()
+        val iron = seed.elements.first { it.symbol == "Fe" }
+        assertEquals(7.874, iron.densityGPerCm3!!, 1e-9)
+        assertEquals("pubchem", seed.fieldSources["meltingPointK"])
+        assertEquals(2, seed.dataVersion)
+    }
+
+    @Test fun educationalTextsForAllInBothLanguages() {
+        for (locale in listOf("en", "pt-BR")) {
+            val texts = json.decodeFromString<ElementTextsSeed>(File(assets, "i18n/$locale.json").readText())
+            (1..118).forEach { z ->
+                val t = texts.elements[z.toString()]!!
+                listOf(t.appearance, t.uses, t.occurrence, t.industry, t.natureAndLife, t.curiosity, t.everyday)
+                    .forEach { assertTrue("$locale Z=$z", !it.isNullOrBlank()) }
+            }
+        }
+    }
+
     @Test fun englishAndPortugueseNamesForAll() {
         for (locale in listOf("en", "pt-BR")) {
             val texts = json.decodeFromString<ElementTextsSeed>(File(assets, "i18n/$locale.json").readText())

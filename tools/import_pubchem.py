@@ -16,7 +16,7 @@ from pathlib import Path
 
 URL = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
 TARGET = Path("app/src/main/assets/elements/elements.json")
-FIELDS = ("densityGPerCm3", "meltingPointK", "boilingPointK", "atomicRadiusPm",
+FIELDS = ("densityGPerCm3", "meltingPointK", "boilingPointK", "vanDerWaalsRadiusPm",
           "oxidationStates", "ionizationEnergyEv", "electronAffinityEv", "yearDiscovered")
 
 
@@ -45,11 +45,13 @@ def fetch():
     for row in table["Row"]:
         r = dict(zip(cols, row["Cell"]))
         year = (r.get("YearDiscovered") or "").strip()
+        if year.lower() == "ancient":
+            year = "ancient"
         rows[int(r["AtomicNumber"])] = {
             "densityGPerCm3": num(r.get("Density")),
             "meltingPointK": num(r.get("MeltingPoint")),
             "boilingPointK": num(r.get("BoilingPoint")),
-            "atomicRadiusPm": num(r.get("AtomicRadius")),
+            "vanDerWaalsRadiusPm": num(r.get("AtomicRadius")),
             "oxidationStates": oxidation(r.get("OxidationStates")),
             "ionizationEnergyEv": num(r.get("IonizationEnergy")),
             "electronAffinityEv": num(r.get("ElectronAffinity")),

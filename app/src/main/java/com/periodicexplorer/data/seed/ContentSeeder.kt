@@ -54,7 +54,18 @@ class ContentSeeder @Inject constructor(
             pack.elements.mapNotNull { (key, text) ->
                 val z = key.toIntOrNull() ?: return@mapNotNull null
                 if (z !in known) return@mapNotNull null
-                ElementTextEntity(atomicNumber = z, locale = pack.locale, name = text.name)
+                ElementTextEntity(
+                    atomicNumber = z,
+                    locale = pack.locale,
+                    name = text.name,
+                    appearance = text.appearance,
+                    uses = text.uses,
+                    occurrence = text.occurrence,
+                    industry = text.industry,
+                    natureAndLife = text.natureAndLife,
+                    curiosity = text.curiosity,
+                    everyday = text.everyday,
+                )
             }
         }
         store.replaceContent(
@@ -79,4 +90,12 @@ internal fun ElementSeed.toEntity() = ElementEntity(
     electronConfiguration = electronConfiguration,
     electronegativityPauling = electronegativityPauling,
     isPredicted = predicted,
+    densityGPerCm3 = densityGPerCm3,
+    meltingPointK = meltingPointK,
+    boilingPointK = boilingPointK,
+    vanDerWaalsRadiusPm = vanDerWaalsRadiusPm,
+    oxidationStates = oxidationStates.joinToString(","),
+    ionizationEnergyEv = ionizationEnergyEv,
+    electronAffinityEv = electronAffinityEv,
+    yearDiscovered = yearDiscovered,
 )

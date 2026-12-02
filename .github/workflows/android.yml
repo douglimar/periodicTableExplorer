@@ -43,6 +43,15 @@ jobs:
         run: ./gradlew lintDebug
       - name: APK debug e testes instrumentados (compilação)
         run: ./gradlew assembleDebug assembleDebugAndroidTest
+      - name: Esquema do Room versionado
+        run: |
+          changes=$(git status --porcelain app/schemas)
+          if [ -n "$changes" ]; then
+            echo "Esquema do Room mudou e não foi commitado:"
+            echo "$changes"
+            for f in $(git ls-files --others --modified app/schemas); do echo "::group::$f"; cat "$f"; echo "::endgroup::"; done
+            exit 1
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

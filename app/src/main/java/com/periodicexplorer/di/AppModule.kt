@@ -8,14 +8,19 @@ import androidx.datastore.preferences.preferencesDataStoreFile
 import androidx.room.Room
 import com.periodicexplorer.data.dao.ElementDao
 import com.periodicexplorer.data.dao.FavoriteDao
+import com.periodicexplorer.data.dao.QuizDao
 import com.periodicexplorer.data.database.AppDatabase
 import com.periodicexplorer.data.repository.ElementRepositoryImpl
+import com.periodicexplorer.data.repository.FavoritesRepositoryImpl
+import com.periodicexplorer.data.repository.QuizRepositoryImpl
 import com.periodicexplorer.data.seed.AssetSeedSource
 import com.periodicexplorer.data.seed.ContentStore
 import com.periodicexplorer.data.seed.RoomContentStore
 import com.periodicexplorer.data.seed.SeedSource
 import com.periodicexplorer.data.seed.TimeSource
 import com.periodicexplorer.domain.repository.ElementRepository
+import com.periodicexplorer.domain.repository.FavoritesRepository
+import com.periodicexplorer.domain.repository.QuizRepository
 import dagger.Binds
 import dagger.Module
 import dagger.Provides
@@ -39,13 +44,18 @@ object AppModule {
     @Provides
     @Singleton
     fun provideDatabase(@ApplicationContext context: Context): AppDatabase =
-        Room.databaseBuilder(context, AppDatabase::class.java, AppDatabase.NAME).build()
+        Room.databaseBuilder(context, AppDatabase::class.java, AppDatabase.NAME)
+            .fallbackToDestructiveMigrationFrom(true, *AppDatabase.DESTRUCTIVE_FROM)
+            .build()
 
     @Provides
     fun provideElementDao(db: AppDatabase): ElementDao = db.elementDao()
 
     @Provides
     fun provideFavoriteDao(db: AppDatabase): FavoriteDao = db.favoriteDao()
+
+    @Provides
+    fun provideQuizDao(db: AppDatabase): QuizDao = db.quizDao()
 
     @Provides
     @Singleton
@@ -66,6 +76,12 @@ object AppModule {
 abstract class BindingsModule {
     @Binds
     abstract fun bindElementRepository(impl: ElementRepositoryImpl): ElementRepository
+
+    @Binds
+    abstract fun bindFavoritesRepository(impl: FavoritesRepositoryImpl): FavoritesRepository
+
+    @Binds
+    abstract fun bindQuizRepository(impl: QuizRepositoryImpl): QuizRepository
 
     @Binds
     abstract fun bindSeedSource(impl: AssetSeedSource): SeedSource

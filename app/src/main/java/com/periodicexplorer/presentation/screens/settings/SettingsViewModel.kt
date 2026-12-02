@@ -16,6 +16,7 @@ import javax.inject.Inject
 data class SettingsUiState(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val dataVersion: Int = 0,
+    val quizTimerEnabled: Boolean = true,
 )
 
 @HiltViewModel
@@ -26,8 +27,12 @@ class SettingsViewModel @Inject constructor(
 
     val uiState: StateFlow<SettingsUiState> =
         combine(preferences.preferences, observeDataVersion()) { prefs, version ->
-            SettingsUiState(themeMode = prefs.themeMode, dataVersion = version)
+            SettingsUiState(themeMode = prefs.themeMode, dataVersion = version, quizTimerEnabled = prefs.quizTimerEnabled)
         }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), SettingsUiState())
+
+    fun setQuizTimerEnabled(enabled: Boolean) {
+        viewModelScope.launch { preferences.setQuizTimerEnabled(enabled) }
+    }
 
     fun setThemeMode(mode: ThemeMode) {
         viewModelScope.launch { preferences.setThemeMode(mode) }

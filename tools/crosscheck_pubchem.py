@@ -55,6 +55,12 @@ def main() -> int:
             problems.append(f"Z={z}: PubChem tem eletronegatividade {pen}, nós não")
         elif not pen and e["electronegativityPauling"] is not None:
             problems.append(f"Z={z}: nós temos eletronegatividade {e['electronegativityPauling']}, PubChem não")
+        for ours_key, theirs_key in (("densityGPerCm3", "Density"), ("meltingPointK", "MeltingPoint"),
+                                     ("boilingPointK", "BoilingPoint"), ("vanDerWaalsRadiusPm", "AtomicRadius")):
+            theirs = r.get(theirs_key)
+            mine = e.get(ours_key)
+            if bool(theirs) != (mine is not None) or (theirs and abs(float(theirs) - mine) > 1e-6 * max(1.0, abs(mine))):
+                problems.append(f"Z={z}: {ours_key} {mine} x {theirs}")
         st = STATE_MAP.get(r.get("StandardState", ""))
         if st and e["standardState"] != "unknown" and st != e["standardState"]:
             problems.append(f"Z={z}: estado {e['standardState']} x {st}")
