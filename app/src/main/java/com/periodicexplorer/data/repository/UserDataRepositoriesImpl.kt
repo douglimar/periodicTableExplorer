@@ -27,6 +27,8 @@ class FavoritesRepositoryImpl @Inject constructor(
         if (favorite) dao.upsert(FavoriteElementEntity(atomicNumber, timeSource.nowMs()))
         else dao.delete(atomicNumber)
     }
+
+    override suspend fun clearAll() = dao.deleteAll()
 }
 
 class QuizRepositoryImpl @Inject constructor(
@@ -62,4 +64,6 @@ class QuizRepositoryImpl @Inject constructor(
             ),
         )
     }
+
+    override suspend fun clearAll() = dao.clearAll()
 }

@@ -1,6 +1,8 @@
 package com.periodicexplorer.presentation.screens.quiz_setup
 
+import android.app.Activity
 import androidx.lifecycle.ViewModel
+import com.periodicexplorer.ads.manager.AdsManager
 import androidx.lifecycle.viewModelScope
 import com.periodicexplorer.data.preferences.UserPreferencesRepository
 import com.periodicexplorer.data.seed.TimeSource
@@ -70,6 +72,7 @@ class QuizViewModel @Inject constructor(
     private val preferences: UserPreferencesRepository,
     private val quizRepository: QuizRepository,
     private val timeSource: TimeSource,
+    private val ads: AdsManager,
 ) : ViewModel() {
 
     private val localeTag = MutableStateFlow<String?>(null)
@@ -156,8 +159,17 @@ class QuizViewModel @Inject constructor(
 
     fun backToSetup() = quit()
 
+    /**
+     * Ações da tela de resultado. A partida já terminou, então é uma transição natural:
+     * o AdsManager pode mostrar um intersticial (respeitando frequência e regras para crianças).
+     */
+    fun leaveResult(activity: Activity?, action: () -> Unit) {
+        if (activity == null) action() else ads.maybeShowInterstitial(activity, action)
+    }
+
     private fun finish(p: QuizPhase.Playing) {
         timerJob?.cancel()
+        ads.onGameFinished()
         val duration = timeSource.nowMs() - startedAtMs
         val previousBest = statistics.value?.byDifficulty?.get(p.difficulty)?.bestScore ?: 0
         val previousGames = statistics.value?.byDifficulty?.get(p.difficulty)?.gamesPlayed ?: 0

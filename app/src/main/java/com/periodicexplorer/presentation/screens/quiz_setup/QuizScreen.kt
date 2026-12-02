@@ -26,6 +26,9 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -45,6 +48,8 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.periodicexplorer.R
+import com.periodicexplorer.presentation.components.AdBanner
+import com.periodicexplorer.presentation.components.findActivity
 import com.periodicexplorer.domain.quiz.Difficulty
 import com.periodicexplorer.localization.currentContentLocaleTag
 import com.periodicexplorer.presentation.components.descriptionRes
@@ -71,13 +76,16 @@ fun QuizScreen(
         }
         is QuizPhase.Result -> {
             BackHandler { viewModel.backToSetup() }
+            val activity = LocalContext.current.findActivity()
             QuizResultContent(
                 result = p,
-                onPlayAgain = { viewModel.start(p.difficulty) },
-                onChangeDifficulty = viewModel::backToSetup,
+                onPlayAgain = { viewModel.leaveResult(activity) { viewModel.start(p.difficulty) } },
+                onChangeDifficulty = { viewModel.leaveResult(activity) { viewModel.backToSetup() } },
                 onBackToTable = {
-                    viewModel.backToSetup()
-                    onBackToTable()
+                    viewModel.leaveResult(activity) {
+                        viewModel.backToSetup()
+                        onBackToTable()
+                    }
                 },
             )
         }
@@ -326,7 +334,9 @@ private fun QuizResultContent(
         OutlinedButton(onClick = onBackToTable, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(R.string.result_back_to_table))
         }
-        // Área reservada para um banner de anúncio (etapa 4), fora dos controles do quiz.
+        // Banner só no resultado, abaixo de todos os botões e separado deles.
+        Spacer(Modifier.height(16.dp))
+        AdBanner()
     }
 }
 

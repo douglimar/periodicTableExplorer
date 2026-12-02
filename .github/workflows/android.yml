@@ -52,6 +52,13 @@ jobs:
             for f in $(git ls-files --others --modified app/schemas); do echo "::group::$f"; cat "$f"; echo; echo "::endgroup::"; done
             exit 1
           fi
+      - name: Release (R8) — APK e AAB
+        run: ./gradlew assembleRelease bundleRelease
+      - name: Permissões do release (sem AD_ID nem permissões sensíveis)
+        run: |
+          manifest=$(find app/build/intermediates -path "*release*" -name AndroidManifest.xml | grep -i merged | head -1)
+          echo "Manifesto: $manifest"
+          python3 tools/check_manifest.py "$manifest"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -64,4 +71,11 @@ jobs:
         with:
           name: periodic-explorer-debug-apk
           path: app/build/outputs/apk/debug/*.apk
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: periodic-explorer-release-unsigned
+          path: |
+            app/build/outputs/apk/release/*.apk
+            app/build/outputs/bundle/release/*.aab
           retention-days: 30

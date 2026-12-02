@@ -63,6 +63,7 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.periodicexplorer.R
+import com.periodicexplorer.presentation.components.AdBanner
 import com.periodicexplorer.domain.model.Element
 import com.periodicexplorer.domain.model.ElementCategory
 import com.periodicexplorer.domain.model.StandardState
@@ -86,37 +87,41 @@ fun PeriodicTableScreen(
     LaunchedEffect(tag) { viewModel.onLocaleChanged(tag) }
     val state by viewModel.uiState.collectAsStateWithLifecycle()
 
-    BoxWithConstraints(Modifier.fillMaxSize()) {
-        val twoPane = maxWidth >= TWO_PANE_MIN_WIDTH
-        val onElementClick: (Int) -> Unit = { z -> if (twoPane) viewModel.select(z) else onOpenElement(z) }
-        if (twoPane) {
-            Row(Modifier.fillMaxSize()) {
-                TablePane(state, viewModel, onElementClick, onOpenFavorites, Modifier.weight(1f))
-                VerticalDivider()
-                Box(Modifier.width(400.dp).fillMaxHeight().testTag("detail_pane")) {
-                    val selected = state.selected
-                    if (selected == null) {
-                        Text(
-                            stringResource(R.string.table_select_hint),
-                            modifier = Modifier.align(Alignment.Center).padding(24.dp),
-                            style = MaterialTheme.typography.bodyLarge,
-                        )
-                    } else {
-                        ElementDetailContent(
-                            element = selected,
-                            isFavorite = selected.atomicNumber in state.favorites,
-                            hasPrevious = selected.atomicNumber > 1,
-                            hasNext = selected.atomicNumber < state.elements.size,
-                            onToggleFavorite = { viewModel.toggleFavorite(selected.atomicNumber) },
-                            onPrevious = { viewModel.selectRelative(-1) },
-                            onNext = { viewModel.selectRelative(+1) },
-                        )
+    Column(Modifier.fillMaxSize()) {
+        BoxWithConstraints(Modifier.fillMaxWidth().weight(1f)) {
+            val twoPane = maxWidth >= TWO_PANE_MIN_WIDTH
+            val onElementClick: (Int) -> Unit = { z -> if (twoPane) viewModel.select(z) else onOpenElement(z) }
+            if (twoPane) {
+                Row(Modifier.fillMaxSize()) {
+                    TablePane(state, viewModel, onElementClick, onOpenFavorites, Modifier.weight(1f))
+                    VerticalDivider()
+                    Box(Modifier.width(400.dp).fillMaxHeight().testTag("detail_pane")) {
+                        val selected = state.selected
+                        if (selected == null) {
+                            Text(
+                                stringResource(R.string.table_select_hint),
+                                modifier = Modifier.align(Alignment.Center).padding(24.dp),
+                                style = MaterialTheme.typography.bodyLarge,
+                            )
+                        } else {
+                            ElementDetailContent(
+                                element = selected,
+                                isFavorite = selected.atomicNumber in state.favorites,
+                                hasPrevious = selected.atomicNumber > 1,
+                                hasNext = selected.atomicNumber < state.elements.size,
+                                onToggleFavorite = { viewModel.toggleFavorite(selected.atomicNumber) },
+                                onPrevious = { viewModel.selectRelative(-1) },
+                                onNext = { viewModel.selectRelative(+1) },
+                            )
+                        }
                     }
                 }
+            } else {
+                TablePane(state, viewModel, onElementClick, onOpenFavorites, Modifier.fillMaxSize())
             }
-        } else {
-            TablePane(state, viewModel, onElementClick, onOpenFavorites, Modifier.fillMaxSize())
         }
+        // Banner fora da tabela, com rótulo "Anúncio" e espaço antes da barra de navegação.
+        AdBanner()
     }
 }
 

@@ -38,6 +38,11 @@ class UserPreferencesRepository @Inject constructor(
         dataStore.edit { it[QUIZ_TIMER] = enabled }
     }
 
+    /** Volta às configurações padrão (usado em "Apagar meus dados"). */
+    suspend fun clear() {
+        dataStore.edit { it.clear() }
+    }
+
     private companion object {
         val QUIZ_TIMER = booleanPreferencesKey("quiz_timer_enabled")
         val THEME_MODE = stringPreferencesKey("theme_mode")
