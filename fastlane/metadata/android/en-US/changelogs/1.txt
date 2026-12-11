@@ -1,0 +1,6 @@
+First release of Periodic Explorer!
+• Interactive periodic table with all 118 elements
+• Element cards with properties, uses and curiosities
+• Element Quiz with three levels, explanations and statistics
+• Search, filters and favorites
+• Works offline, in 10 languages, with light and dark themes

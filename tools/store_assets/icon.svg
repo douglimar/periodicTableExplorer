@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+  <!-- Mesmo desenho do ícone adaptativo (res/drawable/ic_launcher_foreground.xml), em tela cheia. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B5C7F"/>
+      <stop offset="1" stop-color="#0B3D5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" fill="url(#bg)"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <ellipse cx="54" cy="54" rx="34" ry="12.5" stroke="#8ACEF2"/>
+    <ellipse cx="54" cy="54" rx="34" ry="12.5" stroke="#FFC857" transform="rotate(60 54 54)"/>
+    <ellipse cx="54" cy="54" rx="34" ry="12.5" stroke="#FF9E8F" transform="rotate(-60 54 54)"/>
+  </g>
+  <circle cx="88" cy="54" r="4.5" fill="#8ACEF2"/>
+  <circle cx="37" cy="24.56" r="4.5" fill="#FFC857"/>
+  <circle cx="37" cy="83.44" r="4.5" fill="#FF9E8F"/>
+  <circle cx="54" cy="54" r="9" fill="#FFFFFF"/>
+  <circle cx="54" cy="54" r="4" fill="#FFC857"/>
+</svg>

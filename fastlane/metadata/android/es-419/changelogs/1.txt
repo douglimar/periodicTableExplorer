@@ -1,0 +1,6 @@
+¡Primera versión de Periodic Explorer!
+• Tabla periódica interactiva con los 118 elementos
+• Fichas con propiedades, usos y curiosidades
+• Quiz de elementos con tres niveles, explicaciones y estadísticas
+• Búsqueda, filtros y favoritos
+• Funciona sin internet, en 10 idiomas, con tema claro y oscuro
