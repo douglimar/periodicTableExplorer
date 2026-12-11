@@ -202,7 +202,7 @@
     <string name="settings_cancel">रद्द करें</string>
     <string name="settings_ok">ठीक है</string>
     <string name="privacy_title">निजता नीति</string>
-    <string name="privacy_intro">Periodic Explorer हर उम्र के लोगों, बच्चों सहित, के लिए एक शैक्षिक ऐप है। यह नीति बताती है कि ऐप इस्तेमाल करते समय डेटा के साथ क्या होता है।</string>
+    <string name="privacy_intro">Periodic Table Explorer हर उम्र के लोगों, बच्चों सहित, के लिए एक शैक्षिक ऐप है। यह नीति बताती है कि ऐप इस्तेमाल करते समय डेटा के साथ क्या होता है।</string>
     <string name="privacy_data_title">आपके डिवाइस पर रखा गया डेटा</string>
     <string name="privacy_data_text">पसंदीदा, क्विज़ के नतीजे, आँकड़े और सेटिंग्स केवल आपके डिवाइस पर रखे जाते हैं। ऐप में कोई खाता नहीं है, यह आपका नाम, उम्र, ईमेल, स्थान या संपर्क नहीं माँगता, और यह जानकारी किसी को नहीं भेजता।</string>
     <string name="privacy_ads_title">विज्ञापन</string>

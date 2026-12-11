@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.PeriodicExplorer" parent="Theme.AppCompat.DayNight.NoActionBar">
+    <style name="Theme.PeriodicTableExplorer" parent="Theme.AppCompat.DayNight.NoActionBar">
         <item name="android:windowBackground">@color/window_background</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
 
     <!-- Splash screen (androidx.core.splashscreen) com o ícone do app. -->
-    <style name="Theme.PeriodicExplorer.Starting" parent="Theme.SplashScreen">
+    <style name="Theme.PeriodicTableExplorer.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/window_background</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
-        <item name="postSplashScreenTheme">@style/Theme.PeriodicExplorer</item>
+        <item name="postSplashScreenTheme">@style/Theme.PeriodicTableExplorer</item>
     </style>
 </resources>

@@ -4,8 +4,8 @@ Este é o caminho do projeto até a loja. Itens marcados com **(você)** depende
 
 ## 1. Antes de gerar o release
 
-- [ ] **(você)** Criar o app no AdMob e os blocos de anúncio *Banner adaptativo* e *Intersticial*. Configurar `admob.appId`, `admob.bannerId` e `admob.interstitialId` (README, seção "Anúncios").
-- [ ] **(você)** No AdMob: *Configurações do app > Configurações de conteúdo para crianças* marcado; *Controles de bloqueio > Conteúdo sensível e categorias gerais* bloqueando tudo que não for adequado a crianças; classificação máxima **G**; anúncios personalizados desligados.
+- [ x ] **(você)** Criar o app no AdMob e os blocos de anúncio *Banner adaptativo* e *Intersticial*. Configurar `admob.appId`, `admob.bannerId` e `admob.interstitialId` (README, seção "Anúncios").
+- [ x ] **(você)** No AdMob: *Configurações do app > Configurações de conteúdo para crianças* marcado; *Controles de bloqueio > Conteúdo sensível e categorias gerais* bloqueando tudo que não for adequado a crianças; classificação máxima **G**; anúncios personalizados desligados.
 - [ ] **(você)** No AdMob: *Privacidade e mensagens* > criar a mensagem do RGPD (Europa) e, se distribuir nos EUA, a de leis estaduais. O app já chama o UMP.
 - [ ] Conferir se a versão de `play-services-ads` em `gradle/libs.versions.toml` está na [lista de SDKs autocertificados para Famílias](https://support.google.com/googleplay/android-developer/answer/12825225). Não adicionar mediação nem outras redes.
 - [ ] **(você)** Criar a chave de upload e configurar `release.*` (README, seção "Release").
@@ -39,8 +39,8 @@ O código aplica o tratamento mais restritivo, mas **conformidade jurídica não
 
 | Pergunta | Resposta |
 |---|---|
-| Coleta ou compartilha dados? | Sim (pelo SDK de anúncios do Google) |
-| Dados coletados pelo app em si | Nenhum dado pessoal sai do aparelho |
+ok | Coleta ou compartilha dados? | Sim (pelo SDK de anúncios do Google) |
+ok | Dados coletados pelo app em si | Nenhum dado pessoal sai do aparelho |
 | Tipos coletados pelo SDK | Localização aproximada (pelo IP), Informações e desempenho do app (diagnóstico), Atividade no app (interações com anúncios), IDs do dispositivo ou outros IDs (ID do conjunto de apps) |
 | Finalidade | Publicidade, prevenção de fraudes, análise do anúncio |
 | Compartilhado com terceiros? | Sim, com o Google, para publicidade |
@@ -50,7 +50,7 @@ O código aplica o tratamento mais restritivo, mas **conformidade jurídica não
 
 **Ficha da loja**
 
-- Nome: `Periodic Explorer`
+- Nome: `Periodic Table Explorer`
 - Descrição curta (pt-BR): `Tabela periódica interativa e quiz de química, offline, em 10 idiomas.`
 - Descrição curta (en): `Interactive periodic table and chemistry quiz, offline, in 10 languages.`
 - Descrição completa (pt-BR):

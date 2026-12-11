@@ -1,4 +1,4 @@
-# Periodic Explorer
+# Periodic Table Explorer
 
 Aplicativo Android educacional, nativo em Kotlin e Jetpack Compose, com tabela periódica interativa e quiz de elementos químicos. Funciona offline: todo o conteúdo educacional vem dentro do app.
 
@@ -36,7 +36,7 @@ minSdk 26 · compileSdk/targetSdk 36 · Java 17.
 ## Estrutura
 
 ```
-app/src/main/java/com/periodicexplorer/
+app/src/main/java/br/com/ddmsoftware/periodictableexplorer/
   data/          Room (entities, dao, database), seed (carga inicial), repository, preferences (DataStore)
   domain/        modelos puros, interfaces de repositório e casos de uso
   presentation/  telas Compose, ViewModels, navegação e tema
@@ -115,7 +115,7 @@ Recomendado: ativar a Assinatura de apps do Google Play e usar essa chave só co
 
 ## Anúncios (AdMob)
 
-Toda a lógica fica em `app/src/main/java/com/periodicexplorer/ads/`, fora das telas:
+Toda a lógica fica em `app/src/main/java/br/com/ddmsoftware/periodictableexplorer/ads/`, fora das telas:
 
 | Peça | Papel |
 |---|---|
