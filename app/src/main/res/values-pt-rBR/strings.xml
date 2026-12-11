@@ -207,7 +207,7 @@
     <string name="settings_cancel">Cancelar</string>
     <string name="settings_ok">OK</string>
     <string name="privacy_title">Política de privacidade</string>
-    <string name="privacy_intro">O Periodic Explorer é um app educativo para pessoas de todas as idades, inclusive crianças. Esta política explica o que acontece com os dados quando você usa o app.</string>
+    <string name="privacy_intro">O Periodic Table Explorer é um app educativo para pessoas de todas as idades, inclusive crianças. Esta política explica o que acontece com os dados quando você usa o app.</string>
     <string name="privacy_data_title">Dados guardados no aparelho</string>
     <string name="privacy_data_text">Favoritos, resultados do quiz, estatísticas e configurações ficam só no seu aparelho. O app não tem contas, não pede nome, idade, e-mail, localização nem contatos, e não envia essas informações a ninguém.</string>
     <string name="privacy_ads_title">Publicidade</string>

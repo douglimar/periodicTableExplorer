@@ -202,7 +202,7 @@
     <string name="settings_cancel">キャンセル</string>
     <string name="settings_ok">OK</string>
     <string name="privacy_title">プライバシーポリシー</string>
-    <string name="privacy_intro">Periodic Explorer は、子どもを含むすべての年齢の人のための学習アプリです。このポリシーでは、アプリを使うときにデータがどう扱われるかを説明します。</string>
+    <string name="privacy_intro">Periodic Table Explorer は、子どもを含むすべての年齢の人のための学習アプリです。このポリシーでは、アプリを使うときにデータがどう扱われるかを説明します。</string>
     <string name="privacy_data_title">端末に保存されるデータ</string>
     <string name="privacy_data_text">お気に入り、クイズの結果、統計、設定は、あなたの端末にだけ保存されます。アプリにはアカウントがなく、名前、年齢、メールアドレス、位置情報、連絡先をたずねることはなく、これらの情報をだれにも送りません。</string>
     <string name="privacy_ads_title">広告</string>

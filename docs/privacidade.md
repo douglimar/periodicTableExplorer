@@ -1,10 +1,10 @@
-# Política de privacidade do Periodic Explorer
+# Política de privacidade do Periodic Table Explorer
 
 _Última atualização: dezembro de 2026_
 
 > Publique este texto numa página pública (por exemplo, GitHub Pages) e informe a URL no Play Console e em `privacy.policyUrl`. Troque **[CONTATO]** pelo e-mail ou formulário de contato do responsável pelo app. O mesmo conteúdo, traduzido em 10 idiomas, está dentro do app em Configurações > Política de privacidade.
 
-O Periodic Explorer é um app educativo para pessoas de todas as idades, inclusive crianças. Esta política explica o que acontece com os dados quando você usa o app.
+O Periodic Table Explorer é um app educativo para pessoas de todas as idades, inclusive crianças. Esta política explica o que acontece com os dados quando você usa o app.
 
 ## Dados guardados no aparelho
 
@@ -52,11 +52,11 @@ Dependendo de onde você mora (por exemplo, LGPD no Brasil, GDPR na União Europ
 
 ---
 
-# Periodic Explorer privacy policy (English)
+# Periodic Table Explorer privacy policy (English)
 
 _Last updated: December 2026_
 
-Periodic Explorer is an educational app for people of all ages, including children.
+Periodic Table Explorer is an educational app for people of all ages, including children.
 
 **Data on your device.** Favorites, quiz results, statistics and settings are stored only on your device. The app has no accounts, does not ask for your name, age, email, location or contacts, and does not send this information to anyone, including the developer.
 

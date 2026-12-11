@@ -34,11 +34,11 @@ val prodConfigured = !prodAppId.isNullOrBlank() && !prodBannerId.isNullOrBlank()
 fun quoted(value: String?) = "\"" + (value ?: "").replace("\"", "") + "\""
 
 android {
-    namespace = "com.periodicexplorer"
+    namespace = "br.com.ddmsoftware.periodictableexplorer"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.periodicexplorer"
+        applicationId = "br.com.ddmsoftware.periodictableexplorer"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

@@ -202,7 +202,7 @@
     <string name="settings_cancel">Annuler</string>
     <string name="settings_ok">OK</string>
     <string name="privacy_title">Politique de confidentialité</string>
-    <string name="privacy_intro">Periodic Explorer est une app éducative pour les personnes de tous âges, y compris les enfants. Cette politique explique ce qu\'il advient des données lorsque vous l\'utilisez.</string>
+    <string name="privacy_intro">Periodic Table Explorer est une app éducative pour les personnes de tous âges, y compris les enfants. Cette politique explique ce qu\'il advient des données lorsque vous l\'utilisez.</string>
     <string name="privacy_data_title">Données stockées sur votre appareil</string>
     <string name="privacy_data_text">Les favoris, les résultats du quiz, les statistiques et les paramètres sont stockés uniquement sur votre appareil. L\'app n\'a pas de comptes, ne demande ni nom, ni âge, ni e-mail, ni localisation, ni contacts, et n\'envoie ces informations à personne.</string>
     <string name="privacy_ads_title">Publicité</string>

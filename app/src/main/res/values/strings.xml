@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Periodic Explorer</string>
+    <string name="app_name" translatable="false">Periodic Table Explorer</string>
 
     <string name="nav_table">Table</string>
     <string name="nav_quiz">Quiz</string>
@@ -209,7 +209,7 @@
     <string name="settings_cancel">Cancel</string>
     <string name="settings_ok">OK</string>
     <string name="privacy_title">Privacy policy</string>
-    <string name="privacy_intro">Periodic Explorer is an educational app for people of all ages, including children. This policy explains what happens to data when you use it.</string>
+    <string name="privacy_intro">Periodic Table Explorer is an educational app for people of all ages, including children. This policy explains what happens to data when you use it.</string>
     <string name="privacy_data_title">Data stored on your device</string>
     <string name="privacy_data_text">Favorites, quiz results, statistics and settings are stored only on your device. The app has no accounts, does not ask for your name, age, email, location or contacts, and does not send this information to anyone.</string>
     <string name="privacy_ads_title">Advertising</string>
