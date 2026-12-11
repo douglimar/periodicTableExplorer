@@ -50,38 +50,9 @@ O código aplica o tratamento mais restritivo, mas **conformidade jurídica não
 
 **Ficha da loja**
 
-- Nome: `Periodic Explorer`
-- Descrição curta (pt-BR): `Tabela periódica interativa e quiz de química, offline, em 10 idiomas.`
-- Descrição curta (en): `Interactive periodic table and chemistry quiz, offline, in 10 languages.`
-- Descrição completa (pt-BR):
+Textos e imagens prontos em [`fastlane/metadata/android`](../fastlane/metadata/android) (en-US, pt-BR, es-ES e es-419), no formato do `fastlane supply`. Veja [fastlane/README.md](../fastlane/README.md) para enviar e para gerar de novo.
 
-  > Explore os 118 elementos químicos numa tabela periódica colorida e interativa. Toque num elemento para ver massa atômica, configuração eletrônica, propriedades físicas e textos sobre onde ele aparece, para que serve e curiosidades do dia a dia.
-  >
-  > Teste o que aprendeu no Quiz dos Elementos, com três níveis, cronômetro opcional, explicação a cada resposta e estatísticas do seu progresso.
-  >
-  > • Funciona sem internet
-  > • 10 idiomas
-  > • Busca por nome, símbolo ou número e filtros por família e estado físico
-  > • Favoritos, tema claro e escuro, layout para tablets
-  > • Dados científicos da IUPAC, do NIST e do PubChem
-  >
-  > Adequado para todas as idades. Os anúncios são sempre não personalizados e adequados para crianças, e nunca aparecem durante as perguntas.
-
-- Descrição completa (en):
-
-  > Explore all 118 chemical elements in a colorful, interactive periodic table. Tap an element to see its atomic mass, electron configuration, physical properties and texts about where it is found, what it is used for and everyday curiosities.
-  >
-  > Test what you learned in the Element Quiz, with three levels, an optional timer, an explanation after every answer and statistics of your progress.
-  >
-  > • Works offline
-  > • 10 languages
-  > • Search by name, symbol or number, and filter by family and state
-  > • Favorites, light and dark themes, tablet layout
-  > • Scientific data from IUPAC, NIST and PubChem
-  >
-  > Suitable for all ages. Ads are always non-personalized and child-appropriate, and never appear during questions.
-
-- [ ] **(você)** Ícone 512×512, imagem de destaque 1024×500 e capturas de tela de celular e tablet (podem ser feitas no emulador com o APK de release).
+- [ ] **(você)** Copiar para o Play Console (ou enviar com `fastlane supply`): nome, descrição curta, descrição completa, ícone 512×512, imagem de destaque 1024×500, 5 capturas de celular e notas da versão.
 - [ ] Categoria: Educação. Marcar "Professor aprovado" só se o app for avaliado pelo programa.
 
 ## 4. Envio

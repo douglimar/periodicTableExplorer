@@ -1,0 +1,92 @@
+{
+  "en-US": {
+    "tagline": "Explore all 118 elements, then test yourself with the quiz!",
+    "chips": [
+      "Works offline",
+      "10 languages",
+      "Element Quiz"
+    ],
+    "shots": {
+      "01_table": [
+        "Explore all 118 elements",
+        "A colorful, interactive periodic table"
+      ],
+      "02_detail": [
+        "Get to know each element",
+        "Properties, uses and everyday curiosities"
+      ],
+      "04_quiz": [
+        "Test what you know",
+        "Element Quiz with an explanation after every answer"
+      ],
+      "03_filters": [
+        "Find elements fast",
+        "Search and filter by family and state"
+      ],
+      "06_table_dark": [
+        "Light and dark themes",
+        "Works offline, in 10 languages"
+      ]
+    }
+  },
+  "pt-BR": {
+    "tagline": "Explore os 118 elementos e depois teste o que aprendeu no quiz!",
+    "chips": [
+      "Funciona offline",
+      "10 idiomas",
+      "Quiz dos Elementos"
+    ],
+    "shots": {
+      "01_table": [
+        "Explore os 118 elementos",
+        "Uma tabela periódica colorida e interativa"
+      ],
+      "02_detail": [
+        "Conheça cada elemento",
+        "Propriedades, usos e curiosidades do dia a dia"
+      ],
+      "04_quiz": [
+        "Teste seus conhecimentos",
+        "Quiz dos Elementos com explicação a cada resposta"
+      ],
+      "03_filters": [
+        "Encontre elementos rápido",
+        "Busque e filtre por família e estado físico"
+      ],
+      "06_table_dark": [
+        "Tema claro e escuro",
+        "Funciona sem internet, em 10 idiomas"
+      ]
+    }
+  },
+  "es-ES": {
+    "tagline": "¡Explora los 118 elementos y luego pon a prueba lo que aprendiste con el quiz!",
+    "chips": [
+      "Funciona sin internet",
+      "10 idiomas",
+      "Quiz de elementos"
+    ],
+    "shots": {
+      "01_table": [
+        "Explora los 118 elementos",
+        "Una tabla periódica colorida e interactiva"
+      ],
+      "02_detail": [
+        "Conoce cada elemento",
+        "Propiedades, usos y curiosidades del día a día"
+      ],
+      "04_quiz": [
+        "Pon a prueba lo que sabes",
+        "Quiz de elementos con una explicación en cada respuesta"
+      ],
+      "03_filters": [
+        "Encuentra elementos rápido",
+        "Busca y filtra por familia y estado físico"
+      ],
+      "06_table_dark": [
+        "Tema claro y oscuro",
+        "Funciona sin internet, en 10 idiomas"
+      ]
+    }
+  }
+}
